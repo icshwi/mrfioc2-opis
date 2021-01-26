@@ -30,16 +30,6 @@
       <width>640</width>
       <height>50</height>
       <resize>2</resize>
-      <rules>
-        <rule name="New Rule" prop_id="border_width" out_exp="false">
-          <exp bool_exp="(pv0 == 0) &amp;&amp; (pv1  == 0) &amp;&amp; (pv2 == 0)">
-            <value>0</value>
-          </exp>
-          <pv_name>$(P)$(R)$(Q)-Evt-Trig0-SP</pv_name>
-          <pv_name>$(P)$(R)$(Q)-Evt-Trig1-SP</pv_name>
-          <pv_name>$(P)$(R)$(Q)-Evt-Trig2-SP</pv_name>
-        </rule>
-      </rules>
       <border_width>10</border_width>
       <border_color>
         <color name="GREEN" red="61" green="216" blue="61">
@@ -58,16 +48,6 @@
       <width>640</width>
       <height>50</height>
       <resize>2</resize>
-      <rules>
-        <rule name="New Rule" prop_id="border_width" out_exp="false">
-          <exp bool_exp="(pv0 == 0) &amp;&amp; (pv1  == 0) &amp;&amp; (pv2 == 0)">
-            <value>0</value>
-          </exp>
-          <pv_name>$(P)$(R)$(Q)-Evt-Trig0-SP</pv_name>
-          <pv_name>$(P)$(R)$(Q)-Evt-Trig1-SP</pv_name>
-          <pv_name>$(P)$(R)$(Q)-Evt-Trig2-SP</pv_name>
-        </rule>
-      </rules>
       <border_width>10</border_width>
       <border_color>
         <color name="YELLOW" red="252" green="242" blue="17">
@@ -86,16 +66,6 @@
       <width>640</width>
       <height>50</height>
       <resize>2</resize>
-      <rules>
-        <rule name="New Rule" prop_id="border_width" out_exp="false">
-          <exp bool_exp="(pv0 == 0) &amp;&amp; (pv1  == 0) &amp;&amp; (pv2 == 0)">
-            <value>0</value>
-          </exp>
-          <pv_name>$(P)$(R)$(Q)-Evt-Trig0-SP</pv_name>
-          <pv_name>$(P)$(R)$(Q)-Evt-Trig1-SP</pv_name>
-          <pv_name>$(P)$(R)$(Q)-Evt-Trig2-SP</pv_name>
-        </rule>
-      </rules>
       <border_width>10</border_width>
       <border_color>
         <color name="ORANGE" red="254" green="194" blue="81">
@@ -114,16 +84,6 @@
       <width>640</width>
       <height>50</height>
       <resize>2</resize>
-      <rules>
-        <rule name="New Rule" prop_id="border_width" out_exp="false">
-          <exp bool_exp="(pv0 == 0) &amp;&amp; (pv1  == 0) &amp;&amp; (pv2 == 0)">
-            <value>0</value>
-          </exp>
-          <pv_name>$(P)$(R)$(Q)-Evt-Trig0-SP</pv_name>
-          <pv_name>$(P)$(R)$(Q)-Evt-Trig1-SP</pv_name>
-          <pv_name>$(P)$(R)$(Q)-Evt-Trig2-SP</pv_name>
-        </rule>
-      </rules>
       <border_width>10</border_width>
       <border_color>
         <color name="RED" red="252" green="13" blue="27">
@@ -142,16 +102,6 @@
       <width>640</width>
       <height>50</height>
       <resize>2</resize>
-      <rules>
-        <rule name="New Rule" prop_id="border_width" out_exp="false">
-          <exp bool_exp="(pv0 == 0) &amp;&amp; (pv1  == 0) &amp;&amp; (pv2 == 0)">
-            <value>0</value>
-          </exp>
-          <pv_name>$(P)$(R)$(Q)-Evt-Trig0-SP</pv_name>
-          <pv_name>$(P)$(R)$(Q)-Evt-Trig1-SP</pv_name>
-          <pv_name>$(P)$(R)$(Q)-Evt-Trig2-SP</pv_name>
-        </rule>
-      </rules>
       <border_width>10</border_width>
       <border_color>
         <color name="MAGENTA" red="211" green="45" blue="156">
@@ -170,16 +120,6 @@
       <width>640</width>
       <height>50</height>
       <resize>2</resize>
-      <rules>
-        <rule name="New Rule" prop_id="border_width" out_exp="false">
-          <exp bool_exp="(pv0 == 0) &amp;&amp; (pv1  == 0) &amp;&amp; (pv2 == 0)">
-            <value>0</value>
-          </exp>
-          <pv_name>$(P)$(R)$(Q)-Evt-Trig0-SP</pv_name>
-          <pv_name>$(P)$(R)$(Q)-Evt-Trig1-SP</pv_name>
-          <pv_name>$(P)$(R)$(Q)-Evt-Trig2-SP</pv_name>
-        </rule>
-      </rules>
       <border_width>10</border_width>
       <border_color>
         <color name="BLUE" red="79" green="228" blue="250">
@@ -198,16 +138,6 @@
       <width>640</width>
       <height>50</height>
       <resize>2</resize>
-      <rules>
-        <rule name="New Rule" prop_id="border_width" out_exp="false">
-          <exp bool_exp="(pv0 == 0) &amp;&amp; (pv1  == 0) &amp;&amp; (pv2 == 0)">
-            <value>0</value>
-          </exp>
-          <pv_name>$(P)$(R)$(Q)-Evt-Trig0-SP</pv_name>
-          <pv_name>$(P)$(R)$(Q)-Evt-Trig1-SP</pv_name>
-          <pv_name>$(P)$(R)$(Q)-Evt-Trig2-SP</pv_name>
-        </rule>
-      </rules>
       <border_width>10</border_width>
       <border_color>
         <color name="GRAY" red="169" green="169" blue="169">
@@ -226,16 +156,6 @@
       <width>640</width>
       <height>50</height>
       <resize>2</resize>
-      <rules>
-        <rule name="New Rule" prop_id="border_width" out_exp="false">
-          <exp bool_exp="(pv0 == 0) &amp;&amp; (pv1  == 0) &amp;&amp; (pv2 == 0)">
-            <value>0</value>
-          </exp>
-          <pv_name>$(P)$(R)$(Q)-Evt-Trig0-SP</pv_name>
-          <pv_name>$(P)$(R)$(Q)-Evt-Trig1-SP</pv_name>
-          <pv_name>$(P)$(R)$(Q)-Evt-Trig2-SP</pv_name>
-        </rule>
-      </rules>
       <border_width>10</border_width>
       <border_color>
         <color name="ORANGE-BORDER" red="153" green="117" blue="49">
@@ -248,7 +168,7 @@
     <x>706</x>
     <y>160</y>
     <width>509</width>
-    <height>284</height>
+    <height>290</height>
     <style>1</style>
     <font>
       <font family="Source Sans Pro" style="BOLD_ITALIC" size="16.0">
@@ -265,106 +185,11 @@
         <O>FP0</O>
       </macros>
       <file>_evroutput.bob</file>
-      <x>9</x>
-      <y>22</y>
-      <width>480</width>
-      <height>50</height>
+      <x>10</x>
+      <y>20</y>
+      <width>490</width>
+      <height>60</height>
       <resize>2</resize>
-      <scripts>
-        <script file="EmbeddedPy">
-          <text><![CDATA[from org.csstudio.display.builder.runtime.script import PVUtil
-from org.csstudio.display.builder.model.properties import WidgetColor
-
-# Trigger selections
-pv0 = PVUtil.getString(pvs[0])
-
-#pv1 = PVUtil.getDouble(pvs[1])
-#pv2 = PVUtil.getDouble(pvs[2])
-#pv3 = PVUtil.getDouble(pvs[3])
-
-## Define Colors
-colorCurrent = WidgetColor(255, 255, 255, 255)
-
-color_white  = WidgetColor(255, 255, 255, 255)
-color_yellow = WidgetColor(252, 242, 17, 255)
-color_orange = WidgetColor(254, 194, 81, 255)
-color_red = WidgetColor(252, 13, 27, 255)
-color_magenta = WidgetColor(211, 45, 156, 255)
-color_blue = WidgetColor(79, 228, 250, 255)
-color_green = WidgetColor(61, 216, 61, 255)
-color_brown = WidgetColor(153, 117, 49, 255)
-color_gray = WidgetColor(169, 169, 169, 255)
-color_black = WidgetColor(0, 0, 0, 255)
-
-## Script Body
-if (pv0 == 'Pulser 0'):
-	widget.setPropertyValue('border_color', color_white)
-	widget.setPropertyValue('border_width', 5)
-elif pv0 == 'Pulser 1':
-	widget.setPropertyValue('border_color', color_yellow)
-	widget.setPropertyValue('border_width', 5)
-elif pv0 == 'Pulser 2':
-	widget.setPropertyValue('border_color', color_orange)
-	widget.setPropertyValue('border_width', 5)
-elif pv0 == 'Pulser 3':
-	widget.setPropertyValue('border_color', color_red)
-	widget.setPropertyValue('border_width', 5)
-elif pv0 == 'Pulser 4':
-	widget.setPropertyValue('border_color', color_magenta)
-	widget.setPropertyValue('border_width', 5)
-elif pv0 == 'Pulser 5':
-	widget.setPropertyValue('border_color', color_blue)
-	widget.setPropertyValue('border_width', 5)
-elif pv0 == 'Pulser 6':
-	widget.setPropertyValue('border_color', color_green)
-	widget.setPropertyValue('border_width', 5)
-elif pv0 == 'Pulser 7':
-	widget.setPropertyValue('border_color', color_brown)
-	widget.setPropertyValue('border_width', 5)
-elif pv0 == 'Pulser 8':
-	widget.setPropertyValue('border_color', color_gray)
-	widget.setPropertyValue('border_width', 5)
-elif pv0 == 'Pulser 9':
-	widget.setPropertyValue('border_color', color_black)
-	widget.setPropertyValue('border_width', 5)
-else:
-	widget.setPropertyValue('border_color', colorCurrent)
-	widget.setPropertyValue('border_width', 0)
-]]></text>
-          <pv_name>$(P)$(R)Out$(O)-Src-RB</pv_name>
-          <pv_name>$(P)$(R)DlyGen0-Evt-Trig0-SP</pv_name>
-          <pv_name>$(P)$(R)DlyGen0-Evt-Trig1-SP</pv_name>
-          <pv_name>$(P)$(R)DlyGen0-Evt-Trig2-SP</pv_name>
-          <pv_name>$(P)$(R)DlyGen1-Evt-Trig0-SP</pv_name>
-          <pv_name>$(P)$(R)DlyGen1-Evt-Trig1-SP</pv_name>
-          <pv_name>$(P)$(R)DlyGen1-Evt-Trig2-SP</pv_name>
-          <pv_name>$(P)$(R)DlyGen2-Evt-Trig0-SP</pv_name>
-          <pv_name>$(P)$(R)DlyGen2-Evt-Trig1-SP</pv_name>
-          <pv_name>$(P)$(R)DlyGen2-Evt-Trig2-SP</pv_name>
-          <pv_name>$(P)$(R)DlyGen3-Evt-Trig0-SP</pv_name>
-          <pv_name>$(P)$(R)DlyGen3-Evt-Trig1-SP</pv_name>
-          <pv_name>$(P)$(R)DlyGen3-Evt-Trig2-SP</pv_name>
-          <pv_name>$(P)$(R)DlyGen4-Evt-Trig0-SP</pv_name>
-          <pv_name>$(P)$(R)DlyGen4-Evt-Trig1-SP</pv_name>
-          <pv_name>$(P)$(R)DlyGen4-Evt-Trig2-SP</pv_name>
-          <pv_name>$(P)$(R)DlyGen5-Evt-Trig0-SP</pv_name>
-          <pv_name>$(P)$(R)DlyGen5-Evt-Trig1-SP</pv_name>
-          <pv_name>$(P)$(R)DlyGen5-Evt-Trig2-SP</pv_name>
-          <pv_name>$(P)$(R)DlyGen6-Evt-Trig0-SP</pv_name>
-          <pv_name>$(P)$(R)DlyGen6-Evt-Trig1-SP</pv_name>
-          <pv_name>$(P)$(R)DlyGen6-Evt-Trig2-SP</pv_name>
-          <pv_name>$(P)$(R)DlyGen7-Evt-Trig0-SP</pv_name>
-          <pv_name>$(P)$(R)DlyGen7-Evt-Trig1-SP</pv_name>
-          <pv_name>$(P)$(R)DlyGen7-Evt-Trig2-SP</pv_name>
-          <pv_name>$(P)$(R)DlyGen8-Evt-Trig0-SP</pv_name>
-          <pv_name>$(P)$(R)DlyGen8-Evt-Trig1-SP</pv_name>
-          <pv_name>$(P)$(R)DlyGen8-Evt-Trig2-SP</pv_name>
-          <pv_name>$(P)$(R)DlyGen9-Evt-Trig0-SP</pv_name>
-          <pv_name>$(P)$(R)DlyGen9-Evt-Trig1-SP</pv_name>
-          <pv_name>$(P)$(R)DlyGen9-Evt-Trig2-SP</pv_name>
-        </script>
-      </scripts>
-      <border_width>5</border_width>
       <border_color>
         <color name="WHITE" red="255" green="255" blue="255">
         </color>
@@ -376,106 +201,11 @@ else:
         <O>FP1</O>
       </macros>
       <file>_evroutput.bob</file>
-      <x>9</x>
-      <y>82</y>
-      <width>480</width>
-      <height>50</height>
+      <x>10</x>
+      <y>80</y>
+      <width>490</width>
+      <height>60</height>
       <resize>2</resize>
-      <scripts>
-        <script file="EmbeddedPy">
-          <text><![CDATA[from org.csstudio.display.builder.runtime.script import PVUtil
-from org.csstudio.display.builder.model.properties import WidgetColor
-
-# Trigger selections
-pv0 = PVUtil.getString(pvs[0])
-
-#pv1 = PVUtil.getDouble(pvs[1])
-#pv2 = PVUtil.getDouble(pvs[2])
-#pv3 = PVUtil.getDouble(pvs[3])
-
-## Define Colors
-colorCurrent = WidgetColor(255, 255, 255, 255)
-
-color_white  = WidgetColor(255, 255, 255, 255)
-color_yellow = WidgetColor(252, 242, 17, 255)
-color_orange = WidgetColor(254, 194, 81, 255)
-color_red = WidgetColor(252, 13, 27, 255)
-color_magenta = WidgetColor(211, 45, 156, 255)
-color_blue = WidgetColor(79, 228, 250, 255)
-color_green = WidgetColor(61, 216, 61, 255)
-color_brown = WidgetColor(153, 117, 49, 255)
-color_gray = WidgetColor(169, 169, 169, 255)
-color_black = WidgetColor(0, 0, 0, 255)
-
-## Script Body
-if (pv0 == 'Pulser 0'):
-	widget.setPropertyValue('border_color', color_white)
-	widget.setPropertyValue('border_width', 5)
-elif pv0 == 'Pulser 1':
-	widget.setPropertyValue('border_color', color_yellow)
-	widget.setPropertyValue('border_width', 5)
-elif pv0 == 'Pulser 2':
-	widget.setPropertyValue('border_color', color_orange)
-	widget.setPropertyValue('border_width', 5)
-elif pv0 == 'Pulser 3':
-	widget.setPropertyValue('border_color', color_red)
-	widget.setPropertyValue('border_width', 5)
-elif pv0 == 'Pulser 4':
-	widget.setPropertyValue('border_color', color_magenta)
-	widget.setPropertyValue('border_width', 5)
-elif pv0 == 'Pulser 5':
-	widget.setPropertyValue('border_color', color_blue)
-	widget.setPropertyValue('border_width', 5)
-elif pv0 == 'Pulser 6':
-	widget.setPropertyValue('border_color', color_green)
-	widget.setPropertyValue('border_width', 5)
-elif pv0 == 'Pulser 7':
-	widget.setPropertyValue('border_color', color_brown)
-	widget.setPropertyValue('border_width', 5)
-elif pv0 == 'Pulser 8':
-	widget.setPropertyValue('border_color', color_gray)
-	widget.setPropertyValue('border_width', 5)
-elif pv0 == 'Pulser 9':
-	widget.setPropertyValue('border_color', color_black)
-	widget.setPropertyValue('border_width', 5)
-else:
-	widget.setPropertyValue('border_color', colorCurrent)
-	widget.setPropertyValue('border_width', 0)
-]]></text>
-          <pv_name>$(P)$(R)Out$(O)-Src-RB</pv_name>
-          <pv_name>$(P)$(R)DlyGen0-Evt-Trig0-SP</pv_name>
-          <pv_name>$(P)$(R)DlyGen0-Evt-Trig1-SP</pv_name>
-          <pv_name>$(P)$(R)DlyGen0-Evt-Trig2-SP</pv_name>
-          <pv_name>$(P)$(R)DlyGen1-Evt-Trig0-SP</pv_name>
-          <pv_name>$(P)$(R)DlyGen1-Evt-Trig1-SP</pv_name>
-          <pv_name>$(P)$(R)DlyGen1-Evt-Trig2-SP</pv_name>
-          <pv_name>$(P)$(R)DlyGen2-Evt-Trig0-SP</pv_name>
-          <pv_name>$(P)$(R)DlyGen2-Evt-Trig1-SP</pv_name>
-          <pv_name>$(P)$(R)DlyGen2-Evt-Trig2-SP</pv_name>
-          <pv_name>$(P)$(R)DlyGen3-Evt-Trig0-SP</pv_name>
-          <pv_name>$(P)$(R)DlyGen3-Evt-Trig1-SP</pv_name>
-          <pv_name>$(P)$(R)DlyGen3-Evt-Trig2-SP</pv_name>
-          <pv_name>$(P)$(R)DlyGen4-Evt-Trig0-SP</pv_name>
-          <pv_name>$(P)$(R)DlyGen4-Evt-Trig1-SP</pv_name>
-          <pv_name>$(P)$(R)DlyGen4-Evt-Trig2-SP</pv_name>
-          <pv_name>$(P)$(R)DlyGen5-Evt-Trig0-SP</pv_name>
-          <pv_name>$(P)$(R)DlyGen5-Evt-Trig1-SP</pv_name>
-          <pv_name>$(P)$(R)DlyGen5-Evt-Trig2-SP</pv_name>
-          <pv_name>$(P)$(R)DlyGen6-Evt-Trig0-SP</pv_name>
-          <pv_name>$(P)$(R)DlyGen6-Evt-Trig1-SP</pv_name>
-          <pv_name>$(P)$(R)DlyGen6-Evt-Trig2-SP</pv_name>
-          <pv_name>$(P)$(R)DlyGen7-Evt-Trig0-SP</pv_name>
-          <pv_name>$(P)$(R)DlyGen7-Evt-Trig1-SP</pv_name>
-          <pv_name>$(P)$(R)DlyGen7-Evt-Trig2-SP</pv_name>
-          <pv_name>$(P)$(R)DlyGen8-Evt-Trig0-SP</pv_name>
-          <pv_name>$(P)$(R)DlyGen8-Evt-Trig1-SP</pv_name>
-          <pv_name>$(P)$(R)DlyGen8-Evt-Trig2-SP</pv_name>
-          <pv_name>$(P)$(R)DlyGen9-Evt-Trig0-SP</pv_name>
-          <pv_name>$(P)$(R)DlyGen9-Evt-Trig1-SP</pv_name>
-          <pv_name>$(P)$(R)DlyGen9-Evt-Trig2-SP</pv_name>
-        </script>
-      </scripts>
-      <border_width>5</border_width>
       <border_color>
         <color name="WHITE" red="255" green="255" blue="255">
         </color>
@@ -487,106 +217,11 @@ else:
         <O>FP2</O>
       </macros>
       <file>_evroutput.bob</file>
-      <x>9</x>
-      <y>141</y>
-      <width>480</width>
-      <height>50</height>
+      <x>10</x>
+      <y>140</y>
+      <width>490</width>
+      <height>60</height>
       <resize>2</resize>
-      <scripts>
-        <script file="EmbeddedPy">
-          <text><![CDATA[from org.csstudio.display.builder.runtime.script import PVUtil
-from org.csstudio.display.builder.model.properties import WidgetColor
-
-# Trigger selections
-pv0 = PVUtil.getString(pvs[0])
-
-#pv1 = PVUtil.getDouble(pvs[1])
-#pv2 = PVUtil.getDouble(pvs[2])
-#pv3 = PVUtil.getDouble(pvs[3])
-
-## Define Colors
-colorCurrent = WidgetColor(255, 255, 255, 255)
-
-color_white  = WidgetColor(255, 255, 255, 255)
-color_yellow = WidgetColor(252, 242, 17, 255)
-color_orange = WidgetColor(254, 194, 81, 255)
-color_red = WidgetColor(252, 13, 27, 255)
-color_magenta = WidgetColor(211, 45, 156, 255)
-color_blue = WidgetColor(79, 228, 250, 255)
-color_green = WidgetColor(61, 216, 61, 255)
-color_brown = WidgetColor(153, 117, 49, 255)
-color_gray = WidgetColor(169, 169, 169, 255)
-color_black = WidgetColor(0, 0, 0, 255)
-
-## Script Body
-if (pv0 == 'Pulser 0'):
-	widget.setPropertyValue('border_color', color_white)
-	widget.setPropertyValue('border_width', 5)
-elif pv0 == 'Pulser 1':
-	widget.setPropertyValue('border_color', color_yellow)
-	widget.setPropertyValue('border_width', 5)
-elif pv0 == 'Pulser 2':
-	widget.setPropertyValue('border_color', color_orange)
-	widget.setPropertyValue('border_width', 5)
-elif pv0 == 'Pulser 3':
-	widget.setPropertyValue('border_color', color_red)
-	widget.setPropertyValue('border_width', 5)
-elif pv0 == 'Pulser 4':
-	widget.setPropertyValue('border_color', color_magenta)
-	widget.setPropertyValue('border_width', 5)
-elif pv0 == 'Pulser 5':
-	widget.setPropertyValue('border_color', color_blue)
-	widget.setPropertyValue('border_width', 5)
-elif pv0 == 'Pulser 6':
-	widget.setPropertyValue('border_color', color_green)
-	widget.setPropertyValue('border_width', 5)
-elif pv0 == 'Pulser 7':
-	widget.setPropertyValue('border_color', color_brown)
-	widget.setPropertyValue('border_width', 5)
-elif pv0 == 'Pulser 8':
-	widget.setPropertyValue('border_color', color_gray)
-	widget.setPropertyValue('border_width', 5)
-elif pv0 == 'Pulser 9':
-	widget.setPropertyValue('border_color', color_black)
-	widget.setPropertyValue('border_width', 5)
-else:
-	widget.setPropertyValue('border_color', colorCurrent)
-	widget.setPropertyValue('border_width', 0)
-]]></text>
-          <pv_name>$(P)$(R)Out$(O)-Src-RB</pv_name>
-          <pv_name>$(P)$(R)DlyGen0-Evt-Trig0-SP</pv_name>
-          <pv_name>$(P)$(R)DlyGen0-Evt-Trig1-SP</pv_name>
-          <pv_name>$(P)$(R)DlyGen0-Evt-Trig2-SP</pv_name>
-          <pv_name>$(P)$(R)DlyGen1-Evt-Trig0-SP</pv_name>
-          <pv_name>$(P)$(R)DlyGen1-Evt-Trig1-SP</pv_name>
-          <pv_name>$(P)$(R)DlyGen1-Evt-Trig2-SP</pv_name>
-          <pv_name>$(P)$(R)DlyGen2-Evt-Trig0-SP</pv_name>
-          <pv_name>$(P)$(R)DlyGen2-Evt-Trig1-SP</pv_name>
-          <pv_name>$(P)$(R)DlyGen2-Evt-Trig2-SP</pv_name>
-          <pv_name>$(P)$(R)DlyGen3-Evt-Trig0-SP</pv_name>
-          <pv_name>$(P)$(R)DlyGen3-Evt-Trig1-SP</pv_name>
-          <pv_name>$(P)$(R)DlyGen3-Evt-Trig2-SP</pv_name>
-          <pv_name>$(P)$(R)DlyGen4-Evt-Trig0-SP</pv_name>
-          <pv_name>$(P)$(R)DlyGen4-Evt-Trig1-SP</pv_name>
-          <pv_name>$(P)$(R)DlyGen4-Evt-Trig2-SP</pv_name>
-          <pv_name>$(P)$(R)DlyGen5-Evt-Trig0-SP</pv_name>
-          <pv_name>$(P)$(R)DlyGen5-Evt-Trig1-SP</pv_name>
-          <pv_name>$(P)$(R)DlyGen5-Evt-Trig2-SP</pv_name>
-          <pv_name>$(P)$(R)DlyGen6-Evt-Trig0-SP</pv_name>
-          <pv_name>$(P)$(R)DlyGen6-Evt-Trig1-SP</pv_name>
-          <pv_name>$(P)$(R)DlyGen6-Evt-Trig2-SP</pv_name>
-          <pv_name>$(P)$(R)DlyGen7-Evt-Trig0-SP</pv_name>
-          <pv_name>$(P)$(R)DlyGen7-Evt-Trig1-SP</pv_name>
-          <pv_name>$(P)$(R)DlyGen7-Evt-Trig2-SP</pv_name>
-          <pv_name>$(P)$(R)DlyGen8-Evt-Trig0-SP</pv_name>
-          <pv_name>$(P)$(R)DlyGen8-Evt-Trig1-SP</pv_name>
-          <pv_name>$(P)$(R)DlyGen8-Evt-Trig2-SP</pv_name>
-          <pv_name>$(P)$(R)DlyGen9-Evt-Trig0-SP</pv_name>
-          <pv_name>$(P)$(R)DlyGen9-Evt-Trig1-SP</pv_name>
-          <pv_name>$(P)$(R)DlyGen9-Evt-Trig2-SP</pv_name>
-        </script>
-      </scripts>
-      <border_width>5</border_width>
       <border_color>
         <color name="WHITE" red="255" green="255" blue="255">
         </color>
@@ -598,106 +233,11 @@ else:
         <O>FP3</O>
       </macros>
       <file>_evroutput.bob</file>
-      <x>9</x>
-      <y>201</y>
-      <width>480</width>
-      <height>50</height>
+      <x>10</x>
+      <y>200</y>
+      <width>490</width>
+      <height>60</height>
       <resize>2</resize>
-      <scripts>
-        <script file="EmbeddedPy">
-          <text><![CDATA[from org.csstudio.display.builder.runtime.script import PVUtil
-from org.csstudio.display.builder.model.properties import WidgetColor
-
-# Trigger selections
-pv0 = PVUtil.getString(pvs[0])
-
-#pv1 = PVUtil.getDouble(pvs[1])
-#pv2 = PVUtil.getDouble(pvs[2])
-#pv3 = PVUtil.getDouble(pvs[3])
-
-## Define Colors
-colorCurrent = WidgetColor(255, 255, 255, 255)
-
-color_white  = WidgetColor(255, 255, 255, 255)
-color_yellow = WidgetColor(252, 242, 17, 255)
-color_orange = WidgetColor(254, 194, 81, 255)
-color_red = WidgetColor(252, 13, 27, 255)
-color_magenta = WidgetColor(211, 45, 156, 255)
-color_blue = WidgetColor(79, 228, 250, 255)
-color_green = WidgetColor(61, 216, 61, 255)
-color_brown = WidgetColor(153, 117, 49, 255)
-color_gray = WidgetColor(169, 169, 169, 255)
-color_black = WidgetColor(0, 0, 0, 255)
-
-## Script Body
-if (pv0 == 'Pulser 0'):
-	widget.setPropertyValue('border_color', color_white)
-	widget.setPropertyValue('border_width', 5)
-elif pv0 == 'Pulser 1':
-	widget.setPropertyValue('border_color', color_yellow)
-	widget.setPropertyValue('border_width', 5)
-elif pv0 == 'Pulser 2':
-	widget.setPropertyValue('border_color', color_orange)
-	widget.setPropertyValue('border_width', 5)
-elif pv0 == 'Pulser 3':
-	widget.setPropertyValue('border_color', color_red)
-	widget.setPropertyValue('border_width', 5)
-elif pv0 == 'Pulser 4':
-	widget.setPropertyValue('border_color', color_magenta)
-	widget.setPropertyValue('border_width', 5)
-elif pv0 == 'Pulser 5':
-	widget.setPropertyValue('border_color', color_blue)
-	widget.setPropertyValue('border_width', 5)
-elif pv0 == 'Pulser 6':
-	widget.setPropertyValue('border_color', color_green)
-	widget.setPropertyValue('border_width', 5)
-elif pv0 == 'Pulser 7':
-	widget.setPropertyValue('border_color', color_brown)
-	widget.setPropertyValue('border_width', 5)
-elif pv0 == 'Pulser 8':
-	widget.setPropertyValue('border_color', color_gray)
-	widget.setPropertyValue('border_width', 5)
-elif pv0 == 'Pulser 9':
-	widget.setPropertyValue('border_color', color_black)
-	widget.setPropertyValue('border_width', 5)
-else:
-	widget.setPropertyValue('border_color', colorCurrent)
-	widget.setPropertyValue('border_width', 0)
-]]></text>
-          <pv_name>$(P)$(R)Out$(O)-Src-RB</pv_name>
-          <pv_name>$(P)$(R)DlyGen0-Evt-Trig0-SP</pv_name>
-          <pv_name>$(P)$(R)DlyGen0-Evt-Trig1-SP</pv_name>
-          <pv_name>$(P)$(R)DlyGen0-Evt-Trig2-SP</pv_name>
-          <pv_name>$(P)$(R)DlyGen1-Evt-Trig0-SP</pv_name>
-          <pv_name>$(P)$(R)DlyGen1-Evt-Trig1-SP</pv_name>
-          <pv_name>$(P)$(R)DlyGen1-Evt-Trig2-SP</pv_name>
-          <pv_name>$(P)$(R)DlyGen2-Evt-Trig0-SP</pv_name>
-          <pv_name>$(P)$(R)DlyGen2-Evt-Trig1-SP</pv_name>
-          <pv_name>$(P)$(R)DlyGen2-Evt-Trig2-SP</pv_name>
-          <pv_name>$(P)$(R)DlyGen3-Evt-Trig0-SP</pv_name>
-          <pv_name>$(P)$(R)DlyGen3-Evt-Trig1-SP</pv_name>
-          <pv_name>$(P)$(R)DlyGen3-Evt-Trig2-SP</pv_name>
-          <pv_name>$(P)$(R)DlyGen4-Evt-Trig0-SP</pv_name>
-          <pv_name>$(P)$(R)DlyGen4-Evt-Trig1-SP</pv_name>
-          <pv_name>$(P)$(R)DlyGen4-Evt-Trig2-SP</pv_name>
-          <pv_name>$(P)$(R)DlyGen5-Evt-Trig0-SP</pv_name>
-          <pv_name>$(P)$(R)DlyGen5-Evt-Trig1-SP</pv_name>
-          <pv_name>$(P)$(R)DlyGen5-Evt-Trig2-SP</pv_name>
-          <pv_name>$(P)$(R)DlyGen6-Evt-Trig0-SP</pv_name>
-          <pv_name>$(P)$(R)DlyGen6-Evt-Trig1-SP</pv_name>
-          <pv_name>$(P)$(R)DlyGen6-Evt-Trig2-SP</pv_name>
-          <pv_name>$(P)$(R)DlyGen7-Evt-Trig0-SP</pv_name>
-          <pv_name>$(P)$(R)DlyGen7-Evt-Trig1-SP</pv_name>
-          <pv_name>$(P)$(R)DlyGen7-Evt-Trig2-SP</pv_name>
-          <pv_name>$(P)$(R)DlyGen8-Evt-Trig0-SP</pv_name>
-          <pv_name>$(P)$(R)DlyGen8-Evt-Trig1-SP</pv_name>
-          <pv_name>$(P)$(R)DlyGen8-Evt-Trig2-SP</pv_name>
-          <pv_name>$(P)$(R)DlyGen9-Evt-Trig0-SP</pv_name>
-          <pv_name>$(P)$(R)DlyGen9-Evt-Trig1-SP</pv_name>
-          <pv_name>$(P)$(R)DlyGen9-Evt-Trig2-SP</pv_name>
-        </script>
-      </scripts>
-      <border_width>5</border_width>
       <border_color>
         <color name="WHITE" red="255" green="255" blue="255">
         </color>
@@ -709,7 +249,7 @@ else:
     <x>706</x>
     <y>460</y>
     <width>509</width>
-    <height>520</height>
+    <height>530</height>
     <style>1</style>
     <font>
       <font family="Source Sans Pro" style="BOLD_ITALIC" size="16.0">
@@ -728,104 +268,9 @@ else:
       <file>_evroutput.bob</file>
       <x>9</x>
       <y>19</y>
-      <width>480</width>
-      <height>50</height>
+      <width>490</width>
+      <height>60</height>
       <resize>2</resize>
-      <scripts>
-        <script file="EmbeddedPy">
-          <text><![CDATA[from org.csstudio.display.builder.runtime.script import PVUtil
-from org.csstudio.display.builder.model.properties import WidgetColor
-
-# Trigger selections
-pv0 = PVUtil.getString(pvs[0])
-
-#pv1 = PVUtil.getDouble(pvs[1])
-#pv2 = PVUtil.getDouble(pvs[2])
-#pv3 = PVUtil.getDouble(pvs[3])
-
-## Define Colors
-colorCurrent = WidgetColor(255, 255, 255, 255)
-
-color_white  = WidgetColor(255, 255, 255, 255)
-color_yellow = WidgetColor(252, 242, 17, 255)
-color_orange = WidgetColor(254, 194, 81, 255)
-color_red = WidgetColor(252, 13, 27, 255)
-color_magenta = WidgetColor(211, 45, 156, 255)
-color_blue = WidgetColor(79, 228, 250, 255)
-color_green = WidgetColor(61, 216, 61, 255)
-color_brown = WidgetColor(153, 117, 49, 255)
-color_gray = WidgetColor(169, 169, 169, 255)
-color_black = WidgetColor(0, 0, 0, 255)
-
-## Script Body
-if (pv0 == 'Pulser 0'):
-	widget.setPropertyValue('border_color', color_white)
-	widget.setPropertyValue('border_width', 5)
-elif pv0 == 'Pulser 1':
-	widget.setPropertyValue('border_color', color_yellow)
-	widget.setPropertyValue('border_width', 5)
-elif pv0 == 'Pulser 2':
-	widget.setPropertyValue('border_color', color_orange)
-	widget.setPropertyValue('border_width', 5)
-elif pv0 == 'Pulser 3':
-	widget.setPropertyValue('border_color', color_red)
-	widget.setPropertyValue('border_width', 5)
-elif pv0 == 'Pulser 4':
-	widget.setPropertyValue('border_color', color_magenta)
-	widget.setPropertyValue('border_width', 5)
-elif pv0 == 'Pulser 5':
-	widget.setPropertyValue('border_color', color_blue)
-	widget.setPropertyValue('border_width', 5)
-elif pv0 == 'Pulser 6':
-	widget.setPropertyValue('border_color', color_green)
-	widget.setPropertyValue('border_width', 5)
-elif pv0 == 'Pulser 7':
-	widget.setPropertyValue('border_color', color_brown)
-	widget.setPropertyValue('border_width', 5)
-elif pv0 == 'Pulser 8':
-	widget.setPropertyValue('border_color', color_gray)
-	widget.setPropertyValue('border_width', 5)
-elif pv0 == 'Pulser 9':
-	widget.setPropertyValue('border_color', color_black)
-	widget.setPropertyValue('border_width', 5)
-else:
-	widget.setPropertyValue('border_color', colorCurrent)
-	widget.setPropertyValue('border_width', 0)
-]]></text>
-          <pv_name>$(P)$(R)Out$(O)-Src-RB</pv_name>
-          <pv_name>$(P)$(R)DlyGen0-Evt-Trig0-SP</pv_name>
-          <pv_name>$(P)$(R)DlyGen0-Evt-Trig1-SP</pv_name>
-          <pv_name>$(P)$(R)DlyGen0-Evt-Trig2-SP</pv_name>
-          <pv_name>$(P)$(R)DlyGen1-Evt-Trig0-SP</pv_name>
-          <pv_name>$(P)$(R)DlyGen1-Evt-Trig1-SP</pv_name>
-          <pv_name>$(P)$(R)DlyGen1-Evt-Trig2-SP</pv_name>
-          <pv_name>$(P)$(R)DlyGen2-Evt-Trig0-SP</pv_name>
-          <pv_name>$(P)$(R)DlyGen2-Evt-Trig1-SP</pv_name>
-          <pv_name>$(P)$(R)DlyGen2-Evt-Trig2-SP</pv_name>
-          <pv_name>$(P)$(R)DlyGen3-Evt-Trig0-SP</pv_name>
-          <pv_name>$(P)$(R)DlyGen3-Evt-Trig1-SP</pv_name>
-          <pv_name>$(P)$(R)DlyGen3-Evt-Trig2-SP</pv_name>
-          <pv_name>$(P)$(R)DlyGen4-Evt-Trig0-SP</pv_name>
-          <pv_name>$(P)$(R)DlyGen4-Evt-Trig1-SP</pv_name>
-          <pv_name>$(P)$(R)DlyGen4-Evt-Trig2-SP</pv_name>
-          <pv_name>$(P)$(R)DlyGen5-Evt-Trig0-SP</pv_name>
-          <pv_name>$(P)$(R)DlyGen5-Evt-Trig1-SP</pv_name>
-          <pv_name>$(P)$(R)DlyGen5-Evt-Trig2-SP</pv_name>
-          <pv_name>$(P)$(R)DlyGen6-Evt-Trig0-SP</pv_name>
-          <pv_name>$(P)$(R)DlyGen6-Evt-Trig1-SP</pv_name>
-          <pv_name>$(P)$(R)DlyGen6-Evt-Trig2-SP</pv_name>
-          <pv_name>$(P)$(R)DlyGen7-Evt-Trig0-SP</pv_name>
-          <pv_name>$(P)$(R)DlyGen7-Evt-Trig1-SP</pv_name>
-          <pv_name>$(P)$(R)DlyGen7-Evt-Trig2-SP</pv_name>
-          <pv_name>$(P)$(R)DlyGen8-Evt-Trig0-SP</pv_name>
-          <pv_name>$(P)$(R)DlyGen8-Evt-Trig1-SP</pv_name>
-          <pv_name>$(P)$(R)DlyGen8-Evt-Trig2-SP</pv_name>
-          <pv_name>$(P)$(R)DlyGen9-Evt-Trig0-SP</pv_name>
-          <pv_name>$(P)$(R)DlyGen9-Evt-Trig1-SP</pv_name>
-          <pv_name>$(P)$(R)DlyGen9-Evt-Trig2-SP</pv_name>
-        </script>
-      </scripts>
-      <border_width>5</border_width>
       <border_color>
         <color name="WHITE" red="255" green="255" blue="255">
         </color>
@@ -839,104 +284,9 @@ else:
       <file>_evroutput.bob</file>
       <x>9</x>
       <y>79</y>
-      <width>480</width>
-      <height>50</height>
+      <width>490</width>
+      <height>60</height>
       <resize>2</resize>
-      <scripts>
-        <script file="EmbeddedPy">
-          <text><![CDATA[from org.csstudio.display.builder.runtime.script import PVUtil
-from org.csstudio.display.builder.model.properties import WidgetColor
-
-# Trigger selections
-pv0 = PVUtil.getString(pvs[0])
-
-#pv1 = PVUtil.getDouble(pvs[1])
-#pv2 = PVUtil.getDouble(pvs[2])
-#pv3 = PVUtil.getDouble(pvs[3])
-
-## Define Colors
-colorCurrent = WidgetColor(255, 255, 255, 255)
-
-color_white  = WidgetColor(255, 255, 255, 255)
-color_yellow = WidgetColor(252, 242, 17, 255)
-color_orange = WidgetColor(254, 194, 81, 255)
-color_red = WidgetColor(252, 13, 27, 255)
-color_magenta = WidgetColor(211, 45, 156, 255)
-color_blue = WidgetColor(79, 228, 250, 255)
-color_green = WidgetColor(61, 216, 61, 255)
-color_brown = WidgetColor(153, 117, 49, 255)
-color_gray = WidgetColor(169, 169, 169, 255)
-color_black = WidgetColor(0, 0, 0, 255)
-
-## Script Body
-if (pv0 == 'Pulser 0'):
-	widget.setPropertyValue('border_color', color_white)
-	widget.setPropertyValue('border_width', 5)
-elif pv0 == 'Pulser 1':
-	widget.setPropertyValue('border_color', color_yellow)
-	widget.setPropertyValue('border_width', 5)
-elif pv0 == 'Pulser 2':
-	widget.setPropertyValue('border_color', color_orange)
-	widget.setPropertyValue('border_width', 5)
-elif pv0 == 'Pulser 3':
-	widget.setPropertyValue('border_color', color_red)
-	widget.setPropertyValue('border_width', 5)
-elif pv0 == 'Pulser 4':
-	widget.setPropertyValue('border_color', color_magenta)
-	widget.setPropertyValue('border_width', 5)
-elif pv0 == 'Pulser 5':
-	widget.setPropertyValue('border_color', color_blue)
-	widget.setPropertyValue('border_width', 5)
-elif pv0 == 'Pulser 6':
-	widget.setPropertyValue('border_color', color_green)
-	widget.setPropertyValue('border_width', 5)
-elif pv0 == 'Pulser 7':
-	widget.setPropertyValue('border_color', color_brown)
-	widget.setPropertyValue('border_width', 5)
-elif pv0 == 'Pulser 8':
-	widget.setPropertyValue('border_color', color_gray)
-	widget.setPropertyValue('border_width', 5)
-elif pv0 == 'Pulser 9':
-	widget.setPropertyValue('border_color', color_black)
-	widget.setPropertyValue('border_width', 5)
-else:
-	widget.setPropertyValue('border_color', colorCurrent)
-	widget.setPropertyValue('border_width', 0)
-]]></text>
-          <pv_name>$(P)$(R)Out$(O)-Src-RB</pv_name>
-          <pv_name>$(P)$(R)DlyGen0-Evt-Trig0-SP</pv_name>
-          <pv_name>$(P)$(R)DlyGen0-Evt-Trig1-SP</pv_name>
-          <pv_name>$(P)$(R)DlyGen0-Evt-Trig2-SP</pv_name>
-          <pv_name>$(P)$(R)DlyGen1-Evt-Trig0-SP</pv_name>
-          <pv_name>$(P)$(R)DlyGen1-Evt-Trig1-SP</pv_name>
-          <pv_name>$(P)$(R)DlyGen1-Evt-Trig2-SP</pv_name>
-          <pv_name>$(P)$(R)DlyGen2-Evt-Trig0-SP</pv_name>
-          <pv_name>$(P)$(R)DlyGen2-Evt-Trig1-SP</pv_name>
-          <pv_name>$(P)$(R)DlyGen2-Evt-Trig2-SP</pv_name>
-          <pv_name>$(P)$(R)DlyGen3-Evt-Trig0-SP</pv_name>
-          <pv_name>$(P)$(R)DlyGen3-Evt-Trig1-SP</pv_name>
-          <pv_name>$(P)$(R)DlyGen3-Evt-Trig2-SP</pv_name>
-          <pv_name>$(P)$(R)DlyGen4-Evt-Trig0-SP</pv_name>
-          <pv_name>$(P)$(R)DlyGen4-Evt-Trig1-SP</pv_name>
-          <pv_name>$(P)$(R)DlyGen4-Evt-Trig2-SP</pv_name>
-          <pv_name>$(P)$(R)DlyGen5-Evt-Trig0-SP</pv_name>
-          <pv_name>$(P)$(R)DlyGen5-Evt-Trig1-SP</pv_name>
-          <pv_name>$(P)$(R)DlyGen5-Evt-Trig2-SP</pv_name>
-          <pv_name>$(P)$(R)DlyGen6-Evt-Trig0-SP</pv_name>
-          <pv_name>$(P)$(R)DlyGen6-Evt-Trig1-SP</pv_name>
-          <pv_name>$(P)$(R)DlyGen6-Evt-Trig2-SP</pv_name>
-          <pv_name>$(P)$(R)DlyGen7-Evt-Trig0-SP</pv_name>
-          <pv_name>$(P)$(R)DlyGen7-Evt-Trig1-SP</pv_name>
-          <pv_name>$(P)$(R)DlyGen7-Evt-Trig2-SP</pv_name>
-          <pv_name>$(P)$(R)DlyGen8-Evt-Trig0-SP</pv_name>
-          <pv_name>$(P)$(R)DlyGen8-Evt-Trig1-SP</pv_name>
-          <pv_name>$(P)$(R)DlyGen8-Evt-Trig2-SP</pv_name>
-          <pv_name>$(P)$(R)DlyGen9-Evt-Trig0-SP</pv_name>
-          <pv_name>$(P)$(R)DlyGen9-Evt-Trig1-SP</pv_name>
-          <pv_name>$(P)$(R)DlyGen9-Evt-Trig2-SP</pv_name>
-        </script>
-      </scripts>
-      <border_width>5</border_width>
       <border_color>
         <color name="WHITE" red="255" green="255" blue="255">
         </color>
@@ -950,104 +300,9 @@ else:
       <file>_evroutput.bob</file>
       <x>9</x>
       <y>138</y>
-      <width>480</width>
-      <height>50</height>
+      <width>490</width>
+      <height>60</height>
       <resize>2</resize>
-      <scripts>
-        <script file="EmbeddedPy">
-          <text><![CDATA[from org.csstudio.display.builder.runtime.script import PVUtil
-from org.csstudio.display.builder.model.properties import WidgetColor
-
-# Trigger selections
-pv0 = PVUtil.getString(pvs[0])
-
-#pv1 = PVUtil.getDouble(pvs[1])
-#pv2 = PVUtil.getDouble(pvs[2])
-#pv3 = PVUtil.getDouble(pvs[3])
-
-## Define Colors
-colorCurrent = WidgetColor(255, 255, 255, 255)
-
-color_white  = WidgetColor(255, 255, 255, 255)
-color_yellow = WidgetColor(252, 242, 17, 255)
-color_orange = WidgetColor(254, 194, 81, 255)
-color_red = WidgetColor(252, 13, 27, 255)
-color_magenta = WidgetColor(211, 45, 156, 255)
-color_blue = WidgetColor(79, 228, 250, 255)
-color_green = WidgetColor(61, 216, 61, 255)
-color_brown = WidgetColor(153, 117, 49, 255)
-color_gray = WidgetColor(169, 169, 169, 255)
-color_black = WidgetColor(0, 0, 0, 255)
-
-## Script Body
-if (pv0 == 'Pulser 0'):
-	widget.setPropertyValue('border_color', color_white)
-	widget.setPropertyValue('border_width', 5)
-elif pv0 == 'Pulser 1':
-	widget.setPropertyValue('border_color', color_yellow)
-	widget.setPropertyValue('border_width', 5)
-elif pv0 == 'Pulser 2':
-	widget.setPropertyValue('border_color', color_orange)
-	widget.setPropertyValue('border_width', 5)
-elif pv0 == 'Pulser 3':
-	widget.setPropertyValue('border_color', color_red)
-	widget.setPropertyValue('border_width', 5)
-elif pv0 == 'Pulser 4':
-	widget.setPropertyValue('border_color', color_magenta)
-	widget.setPropertyValue('border_width', 5)
-elif pv0 == 'Pulser 5':
-	widget.setPropertyValue('border_color', color_blue)
-	widget.setPropertyValue('border_width', 5)
-elif pv0 == 'Pulser 6':
-	widget.setPropertyValue('border_color', color_green)
-	widget.setPropertyValue('border_width', 5)
-elif pv0 == 'Pulser 7':
-	widget.setPropertyValue('border_color', color_brown)
-	widget.setPropertyValue('border_width', 5)
-elif pv0 == 'Pulser 8':
-	widget.setPropertyValue('border_color', color_gray)
-	widget.setPropertyValue('border_width', 5)
-elif pv0 == 'Pulser 9':
-	widget.setPropertyValue('border_color', color_black)
-	widget.setPropertyValue('border_width', 5)
-else:
-	widget.setPropertyValue('border_color', colorCurrent)
-	widget.setPropertyValue('border_width', 0)
-]]></text>
-          <pv_name>$(P)$(R)Out$(O)-Src-RB</pv_name>
-          <pv_name>$(P)$(R)DlyGen0-Evt-Trig0-SP</pv_name>
-          <pv_name>$(P)$(R)DlyGen0-Evt-Trig1-SP</pv_name>
-          <pv_name>$(P)$(R)DlyGen0-Evt-Trig2-SP</pv_name>
-          <pv_name>$(P)$(R)DlyGen1-Evt-Trig0-SP</pv_name>
-          <pv_name>$(P)$(R)DlyGen1-Evt-Trig1-SP</pv_name>
-          <pv_name>$(P)$(R)DlyGen1-Evt-Trig2-SP</pv_name>
-          <pv_name>$(P)$(R)DlyGen2-Evt-Trig0-SP</pv_name>
-          <pv_name>$(P)$(R)DlyGen2-Evt-Trig1-SP</pv_name>
-          <pv_name>$(P)$(R)DlyGen2-Evt-Trig2-SP</pv_name>
-          <pv_name>$(P)$(R)DlyGen3-Evt-Trig0-SP</pv_name>
-          <pv_name>$(P)$(R)DlyGen3-Evt-Trig1-SP</pv_name>
-          <pv_name>$(P)$(R)DlyGen3-Evt-Trig2-SP</pv_name>
-          <pv_name>$(P)$(R)DlyGen4-Evt-Trig0-SP</pv_name>
-          <pv_name>$(P)$(R)DlyGen4-Evt-Trig1-SP</pv_name>
-          <pv_name>$(P)$(R)DlyGen4-Evt-Trig2-SP</pv_name>
-          <pv_name>$(P)$(R)DlyGen5-Evt-Trig0-SP</pv_name>
-          <pv_name>$(P)$(R)DlyGen5-Evt-Trig1-SP</pv_name>
-          <pv_name>$(P)$(R)DlyGen5-Evt-Trig2-SP</pv_name>
-          <pv_name>$(P)$(R)DlyGen6-Evt-Trig0-SP</pv_name>
-          <pv_name>$(P)$(R)DlyGen6-Evt-Trig1-SP</pv_name>
-          <pv_name>$(P)$(R)DlyGen6-Evt-Trig2-SP</pv_name>
-          <pv_name>$(P)$(R)DlyGen7-Evt-Trig0-SP</pv_name>
-          <pv_name>$(P)$(R)DlyGen7-Evt-Trig1-SP</pv_name>
-          <pv_name>$(P)$(R)DlyGen7-Evt-Trig2-SP</pv_name>
-          <pv_name>$(P)$(R)DlyGen8-Evt-Trig0-SP</pv_name>
-          <pv_name>$(P)$(R)DlyGen8-Evt-Trig1-SP</pv_name>
-          <pv_name>$(P)$(R)DlyGen8-Evt-Trig2-SP</pv_name>
-          <pv_name>$(P)$(R)DlyGen9-Evt-Trig0-SP</pv_name>
-          <pv_name>$(P)$(R)DlyGen9-Evt-Trig1-SP</pv_name>
-          <pv_name>$(P)$(R)DlyGen9-Evt-Trig2-SP</pv_name>
-        </script>
-      </scripts>
-      <border_width>5</border_width>
       <border_color>
         <color name="WHITE" red="255" green="255" blue="255">
         </color>
@@ -1061,104 +316,9 @@ else:
       <file>_evroutput.bob</file>
       <x>9</x>
       <y>198</y>
-      <width>480</width>
-      <height>50</height>
+      <width>490</width>
+      <height>60</height>
       <resize>2</resize>
-      <scripts>
-        <script file="EmbeddedPy">
-          <text><![CDATA[from org.csstudio.display.builder.runtime.script import PVUtil
-from org.csstudio.display.builder.model.properties import WidgetColor
-
-# Trigger selections
-pv0 = PVUtil.getString(pvs[0])
-
-#pv1 = PVUtil.getDouble(pvs[1])
-#pv2 = PVUtil.getDouble(pvs[2])
-#pv3 = PVUtil.getDouble(pvs[3])
-
-## Define Colors
-colorCurrent = WidgetColor(255, 255, 255, 255)
-
-color_white  = WidgetColor(255, 255, 255, 255)
-color_yellow = WidgetColor(252, 242, 17, 255)
-color_orange = WidgetColor(254, 194, 81, 255)
-color_red = WidgetColor(252, 13, 27, 255)
-color_magenta = WidgetColor(211, 45, 156, 255)
-color_blue = WidgetColor(79, 228, 250, 255)
-color_green = WidgetColor(61, 216, 61, 255)
-color_brown = WidgetColor(153, 117, 49, 255)
-color_gray = WidgetColor(169, 169, 169, 255)
-color_black = WidgetColor(0, 0, 0, 255)
-
-## Script Body
-if (pv0 == 'Pulser 0'):
-	widget.setPropertyValue('border_color', color_white)
-	widget.setPropertyValue('border_width', 5)
-elif pv0 == 'Pulser 1':
-	widget.setPropertyValue('border_color', color_yellow)
-	widget.setPropertyValue('border_width', 5)
-elif pv0 == 'Pulser 2':
-	widget.setPropertyValue('border_color', color_orange)
-	widget.setPropertyValue('border_width', 5)
-elif pv0 == 'Pulser 3':
-	widget.setPropertyValue('border_color', color_red)
-	widget.setPropertyValue('border_width', 5)
-elif pv0 == 'Pulser 4':
-	widget.setPropertyValue('border_color', color_magenta)
-	widget.setPropertyValue('border_width', 5)
-elif pv0 == 'Pulser 5':
-	widget.setPropertyValue('border_color', color_blue)
-	widget.setPropertyValue('border_width', 5)
-elif pv0 == 'Pulser 6':
-	widget.setPropertyValue('border_color', color_green)
-	widget.setPropertyValue('border_width', 5)
-elif pv0 == 'Pulser 7':
-	widget.setPropertyValue('border_color', color_brown)
-	widget.setPropertyValue('border_width', 5)
-elif pv0 == 'Pulser 8':
-	widget.setPropertyValue('border_color', color_gray)
-	widget.setPropertyValue('border_width', 5)
-elif pv0 == 'Pulser 9':
-	widget.setPropertyValue('border_color', color_black)
-	widget.setPropertyValue('border_width', 5)
-else:
-	widget.setPropertyValue('border_color', colorCurrent)
-	widget.setPropertyValue('border_width', 0)
-]]></text>
-          <pv_name>$(P)$(R)Out$(O)-Src-RB</pv_name>
-          <pv_name>$(P)$(R)DlyGen0-Evt-Trig0-SP</pv_name>
-          <pv_name>$(P)$(R)DlyGen0-Evt-Trig1-SP</pv_name>
-          <pv_name>$(P)$(R)DlyGen0-Evt-Trig2-SP</pv_name>
-          <pv_name>$(P)$(R)DlyGen1-Evt-Trig0-SP</pv_name>
-          <pv_name>$(P)$(R)DlyGen1-Evt-Trig1-SP</pv_name>
-          <pv_name>$(P)$(R)DlyGen1-Evt-Trig2-SP</pv_name>
-          <pv_name>$(P)$(R)DlyGen2-Evt-Trig0-SP</pv_name>
-          <pv_name>$(P)$(R)DlyGen2-Evt-Trig1-SP</pv_name>
-          <pv_name>$(P)$(R)DlyGen2-Evt-Trig2-SP</pv_name>
-          <pv_name>$(P)$(R)DlyGen3-Evt-Trig0-SP</pv_name>
-          <pv_name>$(P)$(R)DlyGen3-Evt-Trig1-SP</pv_name>
-          <pv_name>$(P)$(R)DlyGen3-Evt-Trig2-SP</pv_name>
-          <pv_name>$(P)$(R)DlyGen4-Evt-Trig0-SP</pv_name>
-          <pv_name>$(P)$(R)DlyGen4-Evt-Trig1-SP</pv_name>
-          <pv_name>$(P)$(R)DlyGen4-Evt-Trig2-SP</pv_name>
-          <pv_name>$(P)$(R)DlyGen5-Evt-Trig0-SP</pv_name>
-          <pv_name>$(P)$(R)DlyGen5-Evt-Trig1-SP</pv_name>
-          <pv_name>$(P)$(R)DlyGen5-Evt-Trig2-SP</pv_name>
-          <pv_name>$(P)$(R)DlyGen6-Evt-Trig0-SP</pv_name>
-          <pv_name>$(P)$(R)DlyGen6-Evt-Trig1-SP</pv_name>
-          <pv_name>$(P)$(R)DlyGen6-Evt-Trig2-SP</pv_name>
-          <pv_name>$(P)$(R)DlyGen7-Evt-Trig0-SP</pv_name>
-          <pv_name>$(P)$(R)DlyGen7-Evt-Trig1-SP</pv_name>
-          <pv_name>$(P)$(R)DlyGen7-Evt-Trig2-SP</pv_name>
-          <pv_name>$(P)$(R)DlyGen8-Evt-Trig0-SP</pv_name>
-          <pv_name>$(P)$(R)DlyGen8-Evt-Trig1-SP</pv_name>
-          <pv_name>$(P)$(R)DlyGen8-Evt-Trig2-SP</pv_name>
-          <pv_name>$(P)$(R)DlyGen9-Evt-Trig0-SP</pv_name>
-          <pv_name>$(P)$(R)DlyGen9-Evt-Trig1-SP</pv_name>
-          <pv_name>$(P)$(R)DlyGen9-Evt-Trig2-SP</pv_name>
-        </script>
-      </scripts>
-      <border_width>5</border_width>
       <border_color>
         <color name="WHITE" red="255" green="255" blue="255">
         </color>
@@ -1172,104 +332,9 @@ else:
       <file>_evroutput.bob</file>
       <x>9</x>
       <y>258</y>
-      <width>480</width>
-      <height>50</height>
+      <width>490</width>
+      <height>60</height>
       <resize>2</resize>
-      <scripts>
-        <script file="EmbeddedPy">
-          <text><![CDATA[from org.csstudio.display.builder.runtime.script import PVUtil
-from org.csstudio.display.builder.model.properties import WidgetColor
-
-# Trigger selections
-pv0 = PVUtil.getString(pvs[0])
-
-#pv1 = PVUtil.getDouble(pvs[1])
-#pv2 = PVUtil.getDouble(pvs[2])
-#pv3 = PVUtil.getDouble(pvs[3])
-
-## Define Colors
-colorCurrent = WidgetColor(255, 255, 255, 255)
-
-color_white  = WidgetColor(255, 255, 255, 255)
-color_yellow = WidgetColor(252, 242, 17, 255)
-color_orange = WidgetColor(254, 194, 81, 255)
-color_red = WidgetColor(252, 13, 27, 255)
-color_magenta = WidgetColor(211, 45, 156, 255)
-color_blue = WidgetColor(79, 228, 250, 255)
-color_green = WidgetColor(61, 216, 61, 255)
-color_brown = WidgetColor(153, 117, 49, 255)
-color_gray = WidgetColor(169, 169, 169, 255)
-color_black = WidgetColor(0, 0, 0, 255)
-
-## Script Body
-if (pv0 == 'Pulser 0'):
-	widget.setPropertyValue('border_color', color_white)
-	widget.setPropertyValue('border_width', 5)
-elif pv0 == 'Pulser 1':
-	widget.setPropertyValue('border_color', color_yellow)
-	widget.setPropertyValue('border_width', 5)
-elif pv0 == 'Pulser 2':
-	widget.setPropertyValue('border_color', color_orange)
-	widget.setPropertyValue('border_width', 5)
-elif pv0 == 'Pulser 3':
-	widget.setPropertyValue('border_color', color_red)
-	widget.setPropertyValue('border_width', 5)
-elif pv0 == 'Pulser 4':
-	widget.setPropertyValue('border_color', color_magenta)
-	widget.setPropertyValue('border_width', 5)
-elif pv0 == 'Pulser 5':
-	widget.setPropertyValue('border_color', color_blue)
-	widget.setPropertyValue('border_width', 5)
-elif pv0 == 'Pulser 6':
-	widget.setPropertyValue('border_color', color_green)
-	widget.setPropertyValue('border_width', 5)
-elif pv0 == 'Pulser 7':
-	widget.setPropertyValue('border_color', color_brown)
-	widget.setPropertyValue('border_width', 5)
-elif pv0 == 'Pulser 8':
-	widget.setPropertyValue('border_color', color_gray)
-	widget.setPropertyValue('border_width', 5)
-elif pv0 == 'Pulser 9':
-	widget.setPropertyValue('border_color', color_black)
-	widget.setPropertyValue('border_width', 5)
-else:
-	widget.setPropertyValue('border_color', colorCurrent)
-	widget.setPropertyValue('border_width', 0)
-]]></text>
-          <pv_name>$(P)$(R)Out$(O)-Src-RB</pv_name>
-          <pv_name>$(P)$(R)DlyGen0-Evt-Trig0-SP</pv_name>
-          <pv_name>$(P)$(R)DlyGen0-Evt-Trig1-SP</pv_name>
-          <pv_name>$(P)$(R)DlyGen0-Evt-Trig2-SP</pv_name>
-          <pv_name>$(P)$(R)DlyGen1-Evt-Trig0-SP</pv_name>
-          <pv_name>$(P)$(R)DlyGen1-Evt-Trig1-SP</pv_name>
-          <pv_name>$(P)$(R)DlyGen1-Evt-Trig2-SP</pv_name>
-          <pv_name>$(P)$(R)DlyGen2-Evt-Trig0-SP</pv_name>
-          <pv_name>$(P)$(R)DlyGen2-Evt-Trig1-SP</pv_name>
-          <pv_name>$(P)$(R)DlyGen2-Evt-Trig2-SP</pv_name>
-          <pv_name>$(P)$(R)DlyGen3-Evt-Trig0-SP</pv_name>
-          <pv_name>$(P)$(R)DlyGen3-Evt-Trig1-SP</pv_name>
-          <pv_name>$(P)$(R)DlyGen3-Evt-Trig2-SP</pv_name>
-          <pv_name>$(P)$(R)DlyGen4-Evt-Trig0-SP</pv_name>
-          <pv_name>$(P)$(R)DlyGen4-Evt-Trig1-SP</pv_name>
-          <pv_name>$(P)$(R)DlyGen4-Evt-Trig2-SP</pv_name>
-          <pv_name>$(P)$(R)DlyGen5-Evt-Trig0-SP</pv_name>
-          <pv_name>$(P)$(R)DlyGen5-Evt-Trig1-SP</pv_name>
-          <pv_name>$(P)$(R)DlyGen5-Evt-Trig2-SP</pv_name>
-          <pv_name>$(P)$(R)DlyGen6-Evt-Trig0-SP</pv_name>
-          <pv_name>$(P)$(R)DlyGen6-Evt-Trig1-SP</pv_name>
-          <pv_name>$(P)$(R)DlyGen6-Evt-Trig2-SP</pv_name>
-          <pv_name>$(P)$(R)DlyGen7-Evt-Trig0-SP</pv_name>
-          <pv_name>$(P)$(R)DlyGen7-Evt-Trig1-SP</pv_name>
-          <pv_name>$(P)$(R)DlyGen7-Evt-Trig2-SP</pv_name>
-          <pv_name>$(P)$(R)DlyGen8-Evt-Trig0-SP</pv_name>
-          <pv_name>$(P)$(R)DlyGen8-Evt-Trig1-SP</pv_name>
-          <pv_name>$(P)$(R)DlyGen8-Evt-Trig2-SP</pv_name>
-          <pv_name>$(P)$(R)DlyGen9-Evt-Trig0-SP</pv_name>
-          <pv_name>$(P)$(R)DlyGen9-Evt-Trig1-SP</pv_name>
-          <pv_name>$(P)$(R)DlyGen9-Evt-Trig2-SP</pv_name>
-        </script>
-      </scripts>
-      <border_width>5</border_width>
       <border_color>
         <color name="WHITE" red="255" green="255" blue="255">
         </color>
@@ -1283,104 +348,9 @@ else:
       <file>_evroutput.bob</file>
       <x>9</x>
       <y>318</y>
-      <width>480</width>
-      <height>50</height>
+      <width>490</width>
+      <height>60</height>
       <resize>2</resize>
-      <scripts>
-        <script file="EmbeddedPy">
-          <text><![CDATA[from org.csstudio.display.builder.runtime.script import PVUtil
-from org.csstudio.display.builder.model.properties import WidgetColor
-
-# Trigger selections
-pv0 = PVUtil.getString(pvs[0])
-
-#pv1 = PVUtil.getDouble(pvs[1])
-#pv2 = PVUtil.getDouble(pvs[2])
-#pv3 = PVUtil.getDouble(pvs[3])
-
-## Define Colors
-colorCurrent = WidgetColor(255, 255, 255, 255)
-
-color_white  = WidgetColor(255, 255, 255, 255)
-color_yellow = WidgetColor(252, 242, 17, 255)
-color_orange = WidgetColor(254, 194, 81, 255)
-color_red = WidgetColor(252, 13, 27, 255)
-color_magenta = WidgetColor(211, 45, 156, 255)
-color_blue = WidgetColor(79, 228, 250, 255)
-color_green = WidgetColor(61, 216, 61, 255)
-color_brown = WidgetColor(153, 117, 49, 255)
-color_gray = WidgetColor(169, 169, 169, 255)
-color_black = WidgetColor(0, 0, 0, 255)
-
-## Script Body
-if (pv0 == 'Pulser 0'):
-	widget.setPropertyValue('border_color', color_white)
-	widget.setPropertyValue('border_width', 5)
-elif pv0 == 'Pulser 1':
-	widget.setPropertyValue('border_color', color_yellow)
-	widget.setPropertyValue('border_width', 5)
-elif pv0 == 'Pulser 2':
-	widget.setPropertyValue('border_color', color_orange)
-	widget.setPropertyValue('border_width', 5)
-elif pv0 == 'Pulser 3':
-	widget.setPropertyValue('border_color', color_red)
-	widget.setPropertyValue('border_width', 5)
-elif pv0 == 'Pulser 4':
-	widget.setPropertyValue('border_color', color_magenta)
-	widget.setPropertyValue('border_width', 5)
-elif pv0 == 'Pulser 5':
-	widget.setPropertyValue('border_color', color_blue)
-	widget.setPropertyValue('border_width', 5)
-elif pv0 == 'Pulser 6':
-	widget.setPropertyValue('border_color', color_green)
-	widget.setPropertyValue('border_width', 5)
-elif pv0 == 'Pulser 7':
-	widget.setPropertyValue('border_color', color_brown)
-	widget.setPropertyValue('border_width', 5)
-elif pv0 == 'Pulser 8':
-	widget.setPropertyValue('border_color', color_gray)
-	widget.setPropertyValue('border_width', 5)
-elif pv0 == 'Pulser 9':
-	widget.setPropertyValue('border_color', color_black)
-	widget.setPropertyValue('border_width', 5)
-else:
-	widget.setPropertyValue('border_color', colorCurrent)
-	widget.setPropertyValue('border_width', 0)
-]]></text>
-          <pv_name>$(P)$(R)Out$(O)-Src-RB</pv_name>
-          <pv_name>$(P)$(R)DlyGen0-Evt-Trig0-SP</pv_name>
-          <pv_name>$(P)$(R)DlyGen0-Evt-Trig1-SP</pv_name>
-          <pv_name>$(P)$(R)DlyGen0-Evt-Trig2-SP</pv_name>
-          <pv_name>$(P)$(R)DlyGen1-Evt-Trig0-SP</pv_name>
-          <pv_name>$(P)$(R)DlyGen1-Evt-Trig1-SP</pv_name>
-          <pv_name>$(P)$(R)DlyGen1-Evt-Trig2-SP</pv_name>
-          <pv_name>$(P)$(R)DlyGen2-Evt-Trig0-SP</pv_name>
-          <pv_name>$(P)$(R)DlyGen2-Evt-Trig1-SP</pv_name>
-          <pv_name>$(P)$(R)DlyGen2-Evt-Trig2-SP</pv_name>
-          <pv_name>$(P)$(R)DlyGen3-Evt-Trig0-SP</pv_name>
-          <pv_name>$(P)$(R)DlyGen3-Evt-Trig1-SP</pv_name>
-          <pv_name>$(P)$(R)DlyGen3-Evt-Trig2-SP</pv_name>
-          <pv_name>$(P)$(R)DlyGen4-Evt-Trig0-SP</pv_name>
-          <pv_name>$(P)$(R)DlyGen4-Evt-Trig1-SP</pv_name>
-          <pv_name>$(P)$(R)DlyGen4-Evt-Trig2-SP</pv_name>
-          <pv_name>$(P)$(R)DlyGen5-Evt-Trig0-SP</pv_name>
-          <pv_name>$(P)$(R)DlyGen5-Evt-Trig1-SP</pv_name>
-          <pv_name>$(P)$(R)DlyGen5-Evt-Trig2-SP</pv_name>
-          <pv_name>$(P)$(R)DlyGen6-Evt-Trig0-SP</pv_name>
-          <pv_name>$(P)$(R)DlyGen6-Evt-Trig1-SP</pv_name>
-          <pv_name>$(P)$(R)DlyGen6-Evt-Trig2-SP</pv_name>
-          <pv_name>$(P)$(R)DlyGen7-Evt-Trig0-SP</pv_name>
-          <pv_name>$(P)$(R)DlyGen7-Evt-Trig1-SP</pv_name>
-          <pv_name>$(P)$(R)DlyGen7-Evt-Trig2-SP</pv_name>
-          <pv_name>$(P)$(R)DlyGen8-Evt-Trig0-SP</pv_name>
-          <pv_name>$(P)$(R)DlyGen8-Evt-Trig1-SP</pv_name>
-          <pv_name>$(P)$(R)DlyGen8-Evt-Trig2-SP</pv_name>
-          <pv_name>$(P)$(R)DlyGen9-Evt-Trig0-SP</pv_name>
-          <pv_name>$(P)$(R)DlyGen9-Evt-Trig1-SP</pv_name>
-          <pv_name>$(P)$(R)DlyGen9-Evt-Trig2-SP</pv_name>
-        </script>
-      </scripts>
-      <border_width>5</border_width>
       <border_color>
         <color name="WHITE" red="255" green="255" blue="255">
         </color>
@@ -1394,104 +364,9 @@ else:
       <file>_evroutput.bob</file>
       <x>9</x>
       <y>377</y>
-      <width>480</width>
-      <height>50</height>
+      <width>490</width>
+      <height>60</height>
       <resize>2</resize>
-      <scripts>
-        <script file="EmbeddedPy">
-          <text><![CDATA[from org.csstudio.display.builder.runtime.script import PVUtil
-from org.csstudio.display.builder.model.properties import WidgetColor
-
-# Trigger selections
-pv0 = PVUtil.getString(pvs[0])
-
-#pv1 = PVUtil.getDouble(pvs[1])
-#pv2 = PVUtil.getDouble(pvs[2])
-#pv3 = PVUtil.getDouble(pvs[3])
-
-## Define Colors
-colorCurrent = WidgetColor(255, 255, 255, 255)
-
-color_white  = WidgetColor(255, 255, 255, 255)
-color_yellow = WidgetColor(252, 242, 17, 255)
-color_orange = WidgetColor(254, 194, 81, 255)
-color_red = WidgetColor(252, 13, 27, 255)
-color_magenta = WidgetColor(211, 45, 156, 255)
-color_blue = WidgetColor(79, 228, 250, 255)
-color_green = WidgetColor(61, 216, 61, 255)
-color_brown = WidgetColor(153, 117, 49, 255)
-color_gray = WidgetColor(169, 169, 169, 255)
-color_black = WidgetColor(0, 0, 0, 255)
-
-## Script Body
-if (pv0 == 'Pulser 0'):
-	widget.setPropertyValue('border_color', color_white)
-	widget.setPropertyValue('border_width', 5)
-elif pv0 == 'Pulser 1':
-	widget.setPropertyValue('border_color', color_yellow)
-	widget.setPropertyValue('border_width', 5)
-elif pv0 == 'Pulser 2':
-	widget.setPropertyValue('border_color', color_orange)
-	widget.setPropertyValue('border_width', 5)
-elif pv0 == 'Pulser 3':
-	widget.setPropertyValue('border_color', color_red)
-	widget.setPropertyValue('border_width', 5)
-elif pv0 == 'Pulser 4':
-	widget.setPropertyValue('border_color', color_magenta)
-	widget.setPropertyValue('border_width', 5)
-elif pv0 == 'Pulser 5':
-	widget.setPropertyValue('border_color', color_blue)
-	widget.setPropertyValue('border_width', 5)
-elif pv0 == 'Pulser 6':
-	widget.setPropertyValue('border_color', color_green)
-	widget.setPropertyValue('border_width', 5)
-elif pv0 == 'Pulser 7':
-	widget.setPropertyValue('border_color', color_brown)
-	widget.setPropertyValue('border_width', 5)
-elif pv0 == 'Pulser 8':
-	widget.setPropertyValue('border_color', color_gray)
-	widget.setPropertyValue('border_width', 5)
-elif pv0 == 'Pulser 9':
-	widget.setPropertyValue('border_color', color_black)
-	widget.setPropertyValue('border_width', 5)
-else:
-	widget.setPropertyValue('border_color', colorCurrent)
-	widget.setPropertyValue('border_width', 0)
-]]></text>
-          <pv_name>$(P)$(R)Out$(O)-Src-RB</pv_name>
-          <pv_name>$(P)$(R)DlyGen0-Evt-Trig0-SP</pv_name>
-          <pv_name>$(P)$(R)DlyGen0-Evt-Trig1-SP</pv_name>
-          <pv_name>$(P)$(R)DlyGen0-Evt-Trig2-SP</pv_name>
-          <pv_name>$(P)$(R)DlyGen1-Evt-Trig0-SP</pv_name>
-          <pv_name>$(P)$(R)DlyGen1-Evt-Trig1-SP</pv_name>
-          <pv_name>$(P)$(R)DlyGen1-Evt-Trig2-SP</pv_name>
-          <pv_name>$(P)$(R)DlyGen2-Evt-Trig0-SP</pv_name>
-          <pv_name>$(P)$(R)DlyGen2-Evt-Trig1-SP</pv_name>
-          <pv_name>$(P)$(R)DlyGen2-Evt-Trig2-SP</pv_name>
-          <pv_name>$(P)$(R)DlyGen3-Evt-Trig0-SP</pv_name>
-          <pv_name>$(P)$(R)DlyGen3-Evt-Trig1-SP</pv_name>
-          <pv_name>$(P)$(R)DlyGen3-Evt-Trig2-SP</pv_name>
-          <pv_name>$(P)$(R)DlyGen4-Evt-Trig0-SP</pv_name>
-          <pv_name>$(P)$(R)DlyGen4-Evt-Trig1-SP</pv_name>
-          <pv_name>$(P)$(R)DlyGen4-Evt-Trig2-SP</pv_name>
-          <pv_name>$(P)$(R)DlyGen5-Evt-Trig0-SP</pv_name>
-          <pv_name>$(P)$(R)DlyGen5-Evt-Trig1-SP</pv_name>
-          <pv_name>$(P)$(R)DlyGen5-Evt-Trig2-SP</pv_name>
-          <pv_name>$(P)$(R)DlyGen6-Evt-Trig0-SP</pv_name>
-          <pv_name>$(P)$(R)DlyGen6-Evt-Trig1-SP</pv_name>
-          <pv_name>$(P)$(R)DlyGen6-Evt-Trig2-SP</pv_name>
-          <pv_name>$(P)$(R)DlyGen7-Evt-Trig0-SP</pv_name>
-          <pv_name>$(P)$(R)DlyGen7-Evt-Trig1-SP</pv_name>
-          <pv_name>$(P)$(R)DlyGen7-Evt-Trig2-SP</pv_name>
-          <pv_name>$(P)$(R)DlyGen8-Evt-Trig0-SP</pv_name>
-          <pv_name>$(P)$(R)DlyGen8-Evt-Trig1-SP</pv_name>
-          <pv_name>$(P)$(R)DlyGen8-Evt-Trig2-SP</pv_name>
-          <pv_name>$(P)$(R)DlyGen9-Evt-Trig0-SP</pv_name>
-          <pv_name>$(P)$(R)DlyGen9-Evt-Trig1-SP</pv_name>
-          <pv_name>$(P)$(R)DlyGen9-Evt-Trig2-SP</pv_name>
-        </script>
-      </scripts>
-      <border_width>5</border_width>
       <border_color>
         <color name="WHITE" red="255" green="255" blue="255">
         </color>
@@ -1505,104 +380,9 @@ else:
       <file>_evroutput.bob</file>
       <x>9</x>
       <y>437</y>
-      <width>480</width>
-      <height>50</height>
+      <width>490</width>
+      <height>60</height>
       <resize>2</resize>
-      <scripts>
-        <script file="EmbeddedPy">
-          <text><![CDATA[from org.csstudio.display.builder.runtime.script import PVUtil
-from org.csstudio.display.builder.model.properties import WidgetColor
-
-# Trigger selections
-pv0 = PVUtil.getString(pvs[0])
-
-#pv1 = PVUtil.getDouble(pvs[1])
-#pv2 = PVUtil.getDouble(pvs[2])
-#pv3 = PVUtil.getDouble(pvs[3])
-
-## Define Colors
-colorCurrent = WidgetColor(255, 255, 255, 255)
-
-color_white  = WidgetColor(255, 255, 255, 255)
-color_yellow = WidgetColor(252, 242, 17, 255)
-color_orange = WidgetColor(254, 194, 81, 255)
-color_red = WidgetColor(252, 13, 27, 255)
-color_magenta = WidgetColor(211, 45, 156, 255)
-color_blue = WidgetColor(79, 228, 250, 255)
-color_green = WidgetColor(61, 216, 61, 255)
-color_brown = WidgetColor(153, 117, 49, 255)
-color_gray = WidgetColor(169, 169, 169, 255)
-color_black = WidgetColor(0, 0, 0, 255)
-
-## Script Body
-if (pv0 == 'Pulser 0'):
-	widget.setPropertyValue('border_color', color_white)
-	widget.setPropertyValue('border_width', 5)
-elif pv0 == 'Pulser 1':
-	widget.setPropertyValue('border_color', color_yellow)
-	widget.setPropertyValue('border_width', 5)
-elif pv0 == 'Pulser 2':
-	widget.setPropertyValue('border_color', color_orange)
-	widget.setPropertyValue('border_width', 5)
-elif pv0 == 'Pulser 3':
-	widget.setPropertyValue('border_color', color_red)
-	widget.setPropertyValue('border_width', 5)
-elif pv0 == 'Pulser 4':
-	widget.setPropertyValue('border_color', color_magenta)
-	widget.setPropertyValue('border_width', 5)
-elif pv0 == 'Pulser 5':
-	widget.setPropertyValue('border_color', color_blue)
-	widget.setPropertyValue('border_width', 5)
-elif pv0 == 'Pulser 6':
-	widget.setPropertyValue('border_color', color_green)
-	widget.setPropertyValue('border_width', 5)
-elif pv0 == 'Pulser 7':
-	widget.setPropertyValue('border_color', color_brown)
-	widget.setPropertyValue('border_width', 5)
-elif pv0 == 'Pulser 8':
-	widget.setPropertyValue('border_color', color_gray)
-	widget.setPropertyValue('border_width', 5)
-elif pv0 == 'Pulser 9':
-	widget.setPropertyValue('border_color', color_black)
-	widget.setPropertyValue('border_width', 5)
-else:
-	widget.setPropertyValue('border_color', colorCurrent)
-	widget.setPropertyValue('border_width', 0)
-]]></text>
-          <pv_name>$(P)$(R)Out$(O)-Src-RB</pv_name>
-          <pv_name>$(P)$(R)DlyGen0-Evt-Trig0-SP</pv_name>
-          <pv_name>$(P)$(R)DlyGen0-Evt-Trig1-SP</pv_name>
-          <pv_name>$(P)$(R)DlyGen0-Evt-Trig2-SP</pv_name>
-          <pv_name>$(P)$(R)DlyGen1-Evt-Trig0-SP</pv_name>
-          <pv_name>$(P)$(R)DlyGen1-Evt-Trig1-SP</pv_name>
-          <pv_name>$(P)$(R)DlyGen1-Evt-Trig2-SP</pv_name>
-          <pv_name>$(P)$(R)DlyGen2-Evt-Trig0-SP</pv_name>
-          <pv_name>$(P)$(R)DlyGen2-Evt-Trig1-SP</pv_name>
-          <pv_name>$(P)$(R)DlyGen2-Evt-Trig2-SP</pv_name>
-          <pv_name>$(P)$(R)DlyGen3-Evt-Trig0-SP</pv_name>
-          <pv_name>$(P)$(R)DlyGen3-Evt-Trig1-SP</pv_name>
-          <pv_name>$(P)$(R)DlyGen3-Evt-Trig2-SP</pv_name>
-          <pv_name>$(P)$(R)DlyGen4-Evt-Trig0-SP</pv_name>
-          <pv_name>$(P)$(R)DlyGen4-Evt-Trig1-SP</pv_name>
-          <pv_name>$(P)$(R)DlyGen4-Evt-Trig2-SP</pv_name>
-          <pv_name>$(P)$(R)DlyGen5-Evt-Trig0-SP</pv_name>
-          <pv_name>$(P)$(R)DlyGen5-Evt-Trig1-SP</pv_name>
-          <pv_name>$(P)$(R)DlyGen5-Evt-Trig2-SP</pv_name>
-          <pv_name>$(P)$(R)DlyGen6-Evt-Trig0-SP</pv_name>
-          <pv_name>$(P)$(R)DlyGen6-Evt-Trig1-SP</pv_name>
-          <pv_name>$(P)$(R)DlyGen6-Evt-Trig2-SP</pv_name>
-          <pv_name>$(P)$(R)DlyGen7-Evt-Trig0-SP</pv_name>
-          <pv_name>$(P)$(R)DlyGen7-Evt-Trig1-SP</pv_name>
-          <pv_name>$(P)$(R)DlyGen7-Evt-Trig2-SP</pv_name>
-          <pv_name>$(P)$(R)DlyGen8-Evt-Trig0-SP</pv_name>
-          <pv_name>$(P)$(R)DlyGen8-Evt-Trig1-SP</pv_name>
-          <pv_name>$(P)$(R)DlyGen8-Evt-Trig2-SP</pv_name>
-          <pv_name>$(P)$(R)DlyGen9-Evt-Trig0-SP</pv_name>
-          <pv_name>$(P)$(R)DlyGen9-Evt-Trig1-SP</pv_name>
-          <pv_name>$(P)$(R)DlyGen9-Evt-Trig2-SP</pv_name>
-        </script>
-      </scripts>
-      <border_width>5</border_width>
       <border_color>
         <color name="WHITE" red="255" green="255" blue="255">
         </color>
@@ -1612,7 +392,7 @@ else:
   <widget type="group" version="2.0.0">
     <name>Front-panel Inputs</name>
     <x>10</x>
-    <y>820</y>
+    <y>790</y>
     <width>680</width>
     <height>150</height>
     <style>1</style>
@@ -1828,7 +608,7 @@ else:
     <pv_name>$(P)$(R)Link-Clk-I</pv_name>
     <x>1150</x>
     <y>113</y>
-    <width>150</width>
+    <width>65</width>
     <font>
       <font family="Source Sans Pro" style="REGULAR" size="11.0">
       </font>

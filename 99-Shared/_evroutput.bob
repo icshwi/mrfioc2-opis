@@ -2,12 +2,87 @@
 <display version="2.0.0">
   <name>EVR Output</name>
   <width>480</width>
-  <height>50</height>
+  <height>60</height>
   <actions>
   </actions>
   <widget type="rectangle" version="2.0.0">
-    <name>Rectangle</name>
+    <name>Rectangle_1</name>
     <width>480</width>
+    <height>60</height>
+    <line_width>5</line_width>
+    <line_color>
+      <color name="BACKGROUND" red="220" green="225" blue="221">
+      </color>
+    </line_color>
+    <background_color>
+      <color name="BACKGROUND" red="220" green="225" blue="221">
+      </color>
+    </background_color>
+    <transparent>true</transparent>
+    <scripts>
+      <script file="EmbeddedPy">
+        <text><![CDATA[from org.csstudio.display.builder.runtime.script import PVUtil
+from org.csstudio.display.builder.model.properties import WidgetColor
+
+# Trigger selections
+pv0 = PVUtil.getString(pvs[0])
+
+#pv1 = PVUtil.getDouble(pvs[1])
+#pv2 = PVUtil.getDouble(pvs[2])
+#pv3 = PVUtil.getDouble(pvs[3])
+
+## Define Colors
+colorCurrent = WidgetColor(255, 255, 255, 255)
+
+color_white  = WidgetColor(255, 255, 255, 255)
+color_yellow = WidgetColor(252, 242, 17, 255)
+color_orange = WidgetColor(254, 194, 81, 255)
+color_red = WidgetColor(252, 13, 27, 255)
+color_magenta = WidgetColor(211, 45, 156, 255)
+color_blue = WidgetColor(79, 228, 250, 255)
+color_green = WidgetColor(61, 216, 61, 255)
+color_brown = WidgetColor(153, 117, 49, 255)
+color_gray = WidgetColor(169, 169, 169, 255)
+color_black = WidgetColor(0, 0, 0, 255)
+
+## Script Body
+if (pv0 == 'Pulser 0'):
+	widget.setPropertyValue('line_color', color_green)
+	widget.setPropertyValue('line_width', 5)
+elif pv0 == 'Pulser 1':
+	widget.setPropertyValue('line_color', color_yellow)
+	widget.setPropertyValue('line_width', 5)
+elif pv0 == 'Pulser 2':
+	widget.setPropertyValue('line_color', color_orange)
+	widget.setPropertyValue('line_width', 5)
+elif pv0 == 'Pulser 3':
+	widget.setPropertyValue('line_color', color_red)
+	widget.setPropertyValue('line_width', 5)
+elif pv0 == 'Pulser 4':
+	widget.setPropertyValue('line_color', color_magenta)
+	widget.setPropertyValue('line_width', 5)
+elif pv0 == 'Pulser 5':
+	widget.setPropertyValue('line_color', color_blue)
+	widget.setPropertyValue('line_width', 5)
+elif pv0 == 'Pulser 6':
+	widget.setPropertyValue('line_color', color_gray)
+	widget.setPropertyValue('line_width', 5)
+elif pv0 == 'Pulser 7':
+	widget.setPropertyValue('line_color', color_brown)
+	widget.setPropertyValue('line_width', 5)
+else:
+	widget.setPropertyValue('line_color', colorCurrent)
+	widget.setPropertyValue('line_width', 0)
+]]></text>
+        <pv_name>$(P)$(R)Out$(O)-Src-RB</pv_name>
+      </script>
+    </scripts>
+  </widget>
+  <widget type="rectangle" version="2.0.0">
+    <name>Rectangle</name>
+    <x>5</x>
+    <y>5</y>
+    <width>470</width>
     <height>50</height>
     <line_width>1</line_width>
     <line_color>
@@ -22,8 +97,8 @@
   <widget type="combo" version="2.0.0">
     <name>Menu Button</name>
     <pv_name>$(P)$(R)Out$(O)-Src-Pulse-SP</pv_name>
-    <x>150</x>
-    <y>5</y>
+    <x>160</x>
+    <y>10</y>
     <height>20</height>
     <font>
       <font family="Source Sans Pro" style="REGULAR" size="14.0">
@@ -65,8 +140,8 @@ else:
   <widget type="textupdate" version="2.0.0">
     <name>Text Update_3</name>
     <pv_name>$(P)$(R)Out$(O)-Src-SP.DESC</pv_name>
-    <x>3</x>
-    <y>2</y>
+    <x>13</x>
+    <y>7</y>
     <width>134</width>
     <height>25</height>
     <font>
@@ -88,8 +163,8 @@ else:
   <widget type="combo" version="2.0.0">
     <name>Menu Button_3</name>
     <pv_name>$(P)$(R)Out$(O)-Src-DBus-SP</pv_name>
-    <x>250</x>
-    <y>5</y>
+    <x>260</x>
+    <y>10</y>
     <height>20</height>
     <font>
       <font family="Source Sans Pro" style="REGULAR" size="14.0">
@@ -130,8 +205,8 @@ else:
   <widget type="combo" version="2.0.0">
     <name>Menu Button_4</name>
     <pv_name>$(P)$(R)Out$(O)-Src-Scale-SP</pv_name>
-    <x>150</x>
-    <y>26</y>
+    <x>160</x>
+    <y>31</y>
     <height>20</height>
     <font>
       <font family="Source Sans Pro" style="REGULAR" size="14.0">
@@ -173,8 +248,8 @@ else:
   <widget type="textentry" version="3.0.0">
     <name>Text Input_6</name>
     <pv_name>$(P)$(R)Out$(O)-Label-I</pv_name>
-    <x>3</x>
-    <y>26</y>
+    <x>13</x>
+    <y>31</y>
     <width>134</width>
     <font>
       <font family="Source Sans Pro" style="REGULAR" size="14.0">
@@ -193,7 +268,7 @@ else:
     <name>Text Update_1</name>
     <pv_name>$(P)$(R)Out$(O)-Src-RB</pv_name>
     <x>370</x>
-    <y>20</y>
+    <y>25</y>
     <font>
       <font family="Sans" style="BOLD" size="12.0">
       </font>
@@ -216,8 +291,8 @@ else:
     </actions>
     <pv_name>$(P)$(R)Out$(O)-Src-Scale-SP</pv_name>
     <text>High</text>
-    <x>250</x>
-    <y>26</y>
+    <x>260</x>
+    <y>31</y>
     <width>33</width>
     <height>20</height>
     <font>
@@ -237,8 +312,8 @@ else:
     </actions>
     <pv_name>$(P)$(R)Out$(O)-Src-Scale-SP</pv_name>
     <text>Low</text>
-    <x>283</x>
-    <y>26</y>
+    <x>293</x>
+    <y>31</y>
     <width>33</width>
     <height>20</height>
     <font>
@@ -252,14 +327,14 @@ else:
     <actions>
       <action type="write_pv">
         <pv_name>$(pv_name)</pv_name>
-        <value>Force Low</value>
+        <value>Tri-state</value>
         <description>Write PV</description>
       </action>
     </actions>
     <pv_name>$(P)$(R)Out$(O)-Src-Scale-SP</pv_name>
     <text>Tri.</text>
-    <x>316</x>
-    <y>26</y>
+    <x>326</x>
+    <y>31</y>
     <width>33</width>
     <height>20</height>
     <font>
@@ -272,7 +347,7 @@ else:
     <name>Label_3</name>
     <text>Output Setting</text>
     <x>370</x>
-    <y>3</y>
+    <y>8</y>
     <height>15</height>
     <font>
       <font family="Source Sans Pro" style="REGULAR" size="12.0">

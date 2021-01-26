@@ -1,0 +1,70 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<display version="2.0.0">
+  <name>Display</name>
+  <width>920</width>
+  <height>300</height>
+  <widget type="embedded" version="2.0.0">
+    <name>Embedded Display</name>
+    <macros>
+      <O>FP0</O>
+    </macros>
+    <file>_evroutput.bob</file>
+    <x>530</x>
+    <y>300</y>
+    <width>480</width>
+    <height>60</height>
+    <resize>2</resize>
+    <border_color>
+      <color name="WHITE" red="255" green="255" blue="255">
+      </color>
+    </border_color>
+  </widget>
+  <widget type="embedded" version="2.0.0">
+    <name>Embedded Display_3</name>
+    <macros>
+      <O>FP1</O>
+    </macros>
+    <file>_evroutput.bob</file>
+    <x>530</x>
+    <y>360</y>
+    <width>480</width>
+    <height>60</height>
+    <resize>2</resize>
+    <border_color>
+      <color name="WHITE" red="255" green="255" blue="255">
+      </color>
+    </border_color>
+  </widget>
+  <widget type="embedded" version="2.0.0">
+    <name>Embedded Display_4</name>
+    <macros>
+      <O>FP2</O>
+    </macros>
+    <file>_evroutput.bob</file>
+    <x>530</x>
+    <y>420</y>
+    <width>480</width>
+    <height>60</height>
+    <resize>2</resize>
+    <border_color>
+      <color name="WHITE" red="255" green="255" blue="255">
+      </color>
+    </border_color>
+  </widget>
+  <widget type="embedded" version="2.0.0">
+    <name>Embedded Display_5</name>
+    <macros>
+      <O>FP3</O>
+    </macros>
+    <file>_evroutput.bob</file>
+    <x>530</x>
+    <y>480</y>
+    <width>480</width>
+    <height>60</height>
+    <resize>2</resize>
+    <border_color>
+      <color name="WHITE" red="255" green="255" blue="255">
+      </color>
+    </border_color>
+  </widget>
+</display>
