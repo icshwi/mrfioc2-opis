@@ -30,7 +30,7 @@
     </actions>
     <widget type="combo" version="2.0.0">
       <name>Menu Button</name>
-      <pv_name>$(P)$(R):Ena-Sel</pv_name>
+      <pv_name>$(P)$(R)Ena-Sel</pv_name>
       <x>93</x>
       <y>24</y>
       <width>195</width>
@@ -74,7 +74,7 @@
     </widget>
     <widget type="textupdate" version="2.0.0">
       <name>Text Update</name>
-      <pv_name>$(P)$(R):Link-Clk-I</pv_name>
+      <pv_name>$(P)$(R)Link-Clk-I</pv_name>
       <x>94</x>
       <y>87</y>
       <width>194</width>
@@ -90,7 +90,7 @@
     </widget>
     <widget type="textentry" version="3.0.0">
       <name>Text Input</name>
-      <pv_name>$(P)$(R):Link-Clk-SP</pv_name>
+      <pv_name>$(P)$(R)Link-Clk-SP</pv_name>
       <x>93</x>
       <y>55</y>
       <width>195</width>
@@ -162,7 +162,7 @@
     </widget>
     <widget type="combo" version="2.0.0">
       <name>Menu Button</name>
-      <pv_name>$(P)$(R):ExtInhib-Sel</pv_name>
+      <pv_name>$(P)$(R)ExtInhib-Sel</pv_name>
       <x>93</x>
       <y>115</y>
       <width>195</width>
@@ -207,7 +207,7 @@
     </widget>
     <widget type="textupdate" version="2.0.0">
       <name>Text Update_1</name>
-      <pv_name>$(P)$(R):Time-I</pv_name>
+      <pv_name>$(P)$(R)Time-I</pv_name>
       <x>10</x>
       <y>158</y>
       <width>278</width>
@@ -268,7 +268,7 @@
     </widget>
     <widget type="textupdate" version="2.0.0">
       <name>Text Update_1</name>
-      <pv_name>$(P)$(R):Ena-Sel</pv_name>
+      <pv_name>$(P)$(R)Ena-Sel</pv_name>
       <x>91</x>
       <y>15</y>
       <width>128</width>
@@ -309,7 +309,7 @@
     </widget>
     <widget type="textupdate" version="2.0.0">
       <name>Text Update_1</name>
-      <pv_name>$(P)$(R):Link-Sts</pv_name>
+      <pv_name>$(P)$(R)Link-Sts</pv_name>
       <x>91</x>
       <y>39</y>
       <width>128</width>
@@ -350,7 +350,7 @@
     </widget>
     <widget type="textupdate" version="2.0.0">
       <name>Text Update_1</name>
-      <pv_name>$(P)$(R):Pll-Sts</pv_name>
+      <pv_name>$(P)$(R)Pll-Sts</pv_name>
       <x>91</x>
       <y>63</y>
       <width>128</width>
@@ -391,7 +391,7 @@
     </widget>
     <widget type="textupdate" version="2.0.0">
       <name>Text Update_1</name>
-      <pv_name>$(P)$(R):Cnt-RxErr-I</pv_name>
+      <pv_name>$(P)$(R)Cnt-RxErr-I</pv_name>
       <x>91</x>
       <y>111</y>
       <width>128</width>
@@ -432,7 +432,7 @@
     </widget>
     <widget type="textupdate" version="2.0.0">
       <name>Text Update_1</name>
-      <pv_name>$(P)$(R):Cnt-LinkTimo-I</pv_name>
+      <pv_name>$(P)$(R)Cnt-LinkTimo-I</pv_name>
       <x>91</x>
       <y>135</y>
       <width>128</width>
@@ -473,7 +473,7 @@
     </widget>
     <widget type="textupdate" version="2.0.0">
       <name>Text Update_1</name>
-      <pv_name>$(P)$(R):Time-Valid-Sts</pv_name>
+      <pv_name>$(P)$(R)Time-Valid-Sts</pv_name>
       <x>91</x>
       <y>87</y>
       <width>128</width>
@@ -514,7 +514,7 @@
     </widget>
     <widget type="textupdate" version="2.0.0">
       <name>Text Update_1</name>
-      <pv_name>$(P)$(R):FwVer-I</pv_name>
+      <pv_name>$(P)$(R)FwVer-I</pv_name>
       <x>91</x>
       <y>159</y>
       <width>128</width>
@@ -553,7 +553,7 @@
     </widget>
     <widget type="textupdate" version="2.0.0">
       <name>Text Update_1</name>
-      <pv_name>$(P)$(R):SwVer-I</pv_name>
+      <pv_name>$(P)$(R)SwVer-I</pv_name>
       <x>6</x>
       <y>218</y>
       <width>223</width>
@@ -593,7 +593,7 @@
     </widget>
     <widget type="textupdate" version="2.0.0">
       <name>Text Update_1</name>
-      <pv_name>$(P)$(R):HwType-I</pv_name>
+      <pv_name>$(P)$(R)HwType-I</pv_name>
       <x>7</x>
       <y>263</y>
       <width>222</width>
@@ -633,7 +633,7 @@
     </widget>
     <widget type="textupdate" version="2.0.0">
       <name>Text Update_1</name>
-      <pv_name>$(P)$(R):Pos-I</pv_name>
+      <pv_name>$(P)$(R)Pos-I</pv_name>
       <x>112</x>
       <y>288</y>
       <width>89</width>
@@ -692,7 +692,7 @@
     </widget>
     <widget type="textupdate" version="2.0.0">
       <name>Text Update_1</name>
-      <pv_name>$(P)$(R):SFP-Pwr-RX-I</pv_name>
+      <pv_name>$(P)$(R)SFP-Pwr-RX-I</pv_name>
       <x>85</x>
       <y>15</y>
       <width>110</width>
@@ -732,7 +732,7 @@
     </widget>
     <widget type="textupdate" version="2.0.0">
       <name>Text Update_1</name>
-      <pv_name>$(P)$(R):SFP-Pwr-TX-I</pv_name>
+      <pv_name>$(P)$(R)SFP-Pwr-TX-I</pv_name>
       <x>85</x>
       <y>38</y>
       <width>110</width>
@@ -772,7 +772,7 @@
     </widget>
     <widget type="textupdate" version="2.0.0">
       <name>Text Update_2</name>
-      <pv_name>$(P)$(R):SFP-T-I</pv_name>
+      <pv_name>$(P)$(R)SFP-T-I</pv_name>
       <x>85</x>
       <y>61</y>
       <width>110</width>
@@ -812,7 +812,7 @@
     </widget>
     <widget type="textupdate" version="2.0.0">
       <name>Text Update_3</name>
-      <pv_name>$(P)$(R):SFP-Speed-Link-I</pv_name>
+      <pv_name>$(P)$(R)SFP-Speed-Link-I</pv_name>
       <x>85</x>
       <y>84</y>
       <width>110</width>
@@ -852,7 +852,7 @@
     </widget>
     <widget type="textupdate" version="2.0.0">
       <name>Text Update_4</name>
-      <pv_name>$(P)$(R):SFP-Vendor-I</pv_name>
+      <pv_name>$(P)$(R)SFP-Vendor-I</pv_name>
       <x>85</x>
       <y>107</y>
       <width>110</width>
@@ -892,7 +892,7 @@
     </widget>
     <widget type="textupdate" version="2.0.0">
       <name>Text Update_5</name>
-      <pv_name>$(P)$(R):SFP-Part-I</pv_name>
+      <pv_name>$(P)$(R)SFP-Part-I</pv_name>
       <x>85</x>
       <y>130</y>
       <width>110</width>
@@ -932,7 +932,7 @@
     </widget>
     <widget type="textupdate" version="2.0.0">
       <name>Text Update_4</name>
-      <pv_name>$(P)$(R):SFP-Serial-I</pv_name>
+      <pv_name>$(P)$(R)SFP-Serial-I</pv_name>
       <x>85</x>
       <y>153</y>
       <width>110</width>
@@ -972,7 +972,7 @@
     </widget>
     <widget type="textupdate" version="2.0.0">
       <name>Text Update_4</name>
-      <pv_name>$(P)$(R):SFP-Date-Manu-I</pv_name>
+      <pv_name>$(P)$(R)SFP-Date-Manu-I</pv_name>
       <x>85</x>
       <y>176</y>
       <width>110</width>
@@ -1006,7 +1006,7 @@
     </actions>
     <widget type="textentry" version="3.0.0">
       <name>Text Input_3</name>
-      <pv_name>$(P)$(R):EvtH-SP.OUT</pv_name>
+      <pv_name>$(P)$(R)EvtH-SP.OUT</pv_name>
       <x>10</x>
       <y>230</y>
       <width>199</width>
@@ -1024,7 +1024,7 @@
     </widget>
     <widget type="textentry" version="3.0.0">
       <name>Text Input</name>
-      <pv_name>$(P)$(R):EvtB-SP.OUT</pv_name>
+      <pv_name>$(P)$(R)EvtB-SP.OUT</pv_name>
       <x>10</x>
       <y>50</y>
       <width>199</width>
@@ -1042,7 +1042,7 @@
     </widget>
     <widget type="textentry" version="3.0.0">
       <name>Text Input</name>
-      <pv_name>$(P)$(R):EvtA-SP.OUT</pv_name>
+      <pv_name>$(P)$(R)EvtA-SP.OUT</pv_name>
       <x>10</x>
       <y>20</y>
       <width>199</width>
@@ -1060,7 +1060,7 @@
     </widget>
     <widget type="textentry" version="3.0.0">
       <name>Text Input</name>
-      <pv_name>$(P)$(R):EvtC-SP.OUT</pv_name>
+      <pv_name>$(P)$(R)EvtC-SP.OUT</pv_name>
       <x>10</x>
       <y>80</y>
       <width>199</width>
@@ -1078,7 +1078,7 @@
     </widget>
     <widget type="textentry" version="3.0.0">
       <name>Text Input_1</name>
-      <pv_name>$(P)$(R):EvtD-SP.OUT</pv_name>
+      <pv_name>$(P)$(R)EvtD-SP.OUT</pv_name>
       <x>10</x>
       <y>110</y>
       <width>199</width>
@@ -1096,7 +1096,7 @@
     </widget>
     <widget type="textentry" version="3.0.0">
       <name>Text Input</name>
-      <pv_name>$(P)$(R):EvtE-SP.OUT</pv_name>
+      <pv_name>$(P)$(R)EvtE-SP.OUT</pv_name>
       <x>10</x>
       <y>140</y>
       <width>199</width>
@@ -1114,7 +1114,7 @@
     </widget>
     <widget type="textentry" version="3.0.0">
       <name>Text Input_2</name>
-      <pv_name>$(P)$(R):EvtG-SP.OUT</pv_name>
+      <pv_name>$(P)$(R)EvtG-SP.OUT</pv_name>
       <x>10</x>
       <y>200</y>
       <width>199</width>
@@ -1132,7 +1132,7 @@
     </widget>
     <widget type="textentry" version="3.0.0">
       <name>Text Input_1</name>
-      <pv_name>$(P)$(R):EvtF-SP.OUT</pv_name>
+      <pv_name>$(P)$(R)EvtF-SP.OUT</pv_name>
       <x>10</x>
       <y>170</y>
       <width>199</width>
@@ -1150,7 +1150,7 @@
     </widget>
     <widget type="textupdate" version="2.0.0">
       <name>Text Update</name>
-      <pv_name>$(P)$(R):EvtACnt-I</pv_name>
+      <pv_name>$(P)$(R)EvtACnt-I</pv_name>
       <x>219</x>
       <y>20</y>
       <width>70</width>
@@ -1167,7 +1167,7 @@
     </widget>
     <widget type="textupdate" version="2.0.0">
       <name>Text Update</name>
-      <pv_name>$(P)$(R):EvtBCnt-I</pv_name>
+      <pv_name>$(P)$(R)EvtBCnt-I</pv_name>
       <x>219</x>
       <y>50</y>
       <width>70</width>
@@ -1184,7 +1184,7 @@
     </widget>
     <widget type="textupdate" version="2.0.0">
       <name>Text Update</name>
-      <pv_name>$(P)$(R):EvtCCnt-I</pv_name>
+      <pv_name>$(P)$(R)EvtCCnt-I</pv_name>
       <x>219</x>
       <y>80</y>
       <width>70</width>
@@ -1201,7 +1201,7 @@
     </widget>
     <widget type="textupdate" version="2.0.0">
       <name>Text Update_1</name>
-      <pv_name>$(P)$(R):EvtDCnt-I</pv_name>
+      <pv_name>$(P)$(R)EvtDCnt-I</pv_name>
       <x>219</x>
       <y>110</y>
       <width>70</width>
@@ -1218,7 +1218,7 @@
     </widget>
     <widget type="textupdate" version="2.0.0">
       <name>Text Update</name>
-      <pv_name>$(P)$(R):EvtECnt-I</pv_name>
+      <pv_name>$(P)$(R)EvtECnt-I</pv_name>
       <x>219</x>
       <y>140</y>
       <width>70</width>
@@ -1235,7 +1235,7 @@
     </widget>
     <widget type="textupdate" version="2.0.0">
       <name>Text Update_1</name>
-      <pv_name>$(P)$(R):EvtFCnt-I</pv_name>
+      <pv_name>$(P)$(R)EvtFCnt-I</pv_name>
       <x>219</x>
       <y>170</y>
       <width>70</width>
@@ -1252,7 +1252,7 @@
     </widget>
     <widget type="textupdate" version="2.0.0">
       <name>Text Update_2</name>
-      <pv_name>$(P)$(R):EvtGCnt-I</pv_name>
+      <pv_name>$(P)$(R)EvtGCnt-I</pv_name>
       <x>219</x>
       <y>200</y>
       <width>70</width>
@@ -1269,7 +1269,7 @@
     </widget>
     <widget type="textupdate" version="2.0.0">
       <name>Text Update_3</name>
-      <pv_name>$(P)$(R):EvtHCnt-I</pv_name>
+      <pv_name>$(P)$(R)EvtHCnt-I</pv_name>
       <x>219</x>
       <y>230</y>
       <width>70</width>
@@ -1305,7 +1305,7 @@
     </actions>
     <widget type="textentry" version="3.0.0">
       <name>Text Input</name>
-      <pv_name>$(P)$(R):Evt-Blink0-SP</pv_name>
+      <pv_name>$(P)$(R)Evt-Blink0-SP</pv_name>
       <x>73</x>
       <y>10</y>
       <width>67</width>
@@ -1349,7 +1349,7 @@
     </widget>
     <widget type="textentry" version="3.0.0">
       <name>Text Input</name>
-      <pv_name>$(P)$(R):Evt-Blink1-SP</pv_name>
+      <pv_name>$(P)$(R)Evt-Blink1-SP</pv_name>
       <x>151</x>
       <y>10</y>
       <width>67</width>
@@ -1367,7 +1367,7 @@
     </widget>
     <widget type="textentry" version="3.0.0">
       <name>Text Input</name>
-      <pv_name>$(P)$(R):Evt-ResetPS-SP</pv_name>
+      <pv_name>$(P)$(R)Evt-ResetPS-SP</pv_name>
       <x>73</x>
       <y>39</y>
       <width>67</width>
@@ -1430,7 +1430,7 @@
     </actions>
     <widget type="textentry" version="3.0.0">
       <name>Text Input</name>
-      <pv_name>$(P)$(R):DC-Tgt-SP</pv_name>
+      <pv_name>$(P)$(R)DC-Tgt-SP</pv_name>
       <x>105</x>
       <y>50</y>
       <width>91</width>
@@ -1517,7 +1517,7 @@
     </widget>
     <widget type="textupdate" version="2.0.0">
       <name>Text Update_1</name>
-      <pv_name>$(P)$(R):DC-Msrd-I</pv_name>
+      <pv_name>$(P)$(R)DC-Msrd-I</pv_name>
       <x>106</x>
       <y>105</y>
       <width>90</width>
@@ -1533,7 +1533,7 @@
     </widget>
     <widget type="textupdate" version="2.0.0">
       <name>Text Update_1</name>
-      <pv_name>$(P)$(R):DC-Corr-I</pv_name>
+      <pv_name>$(P)$(R)DC-Corr-I</pv_name>
       <x>106</x>
       <y>133</y>
       <width>90</width>
@@ -1572,7 +1572,7 @@
     </widget>
     <widget type="textupdate" version="2.0.0">
       <name>Text Update_1</name>
-      <pv_name>$(P)$(R):DC-LckTrk-Sts</pv_name>
+      <pv_name>$(P)$(R)DC-LckTrk-Sts</pv_name>
       <x>106</x>
       <y>161</y>
       <width>90</width>
@@ -1611,7 +1611,7 @@
     </widget>
     <widget type="textupdate" version="2.0.0">
       <name>Text Update_1</name>
-      <pv_name>$(P)$(R):DC-LckDat-Sts</pv_name>
+      <pv_name>$(P)$(R)DC-LckDat-Sts</pv_name>
       <x>106</x>
       <y>189</y>
       <width>90</width>
@@ -1627,7 +1627,7 @@
     </widget>
     <widget type="combo" version="2.0.0">
       <name>Menu Button</name>
-      <pv_name>$(P)$(R):DC-Ena-Sel</pv_name>
+      <pv_name>$(P)$(R)DC-Ena-Sel</pv_name>
       <x>105</x>
       <y>20</y>
       <width>91</width>
@@ -1686,7 +1686,7 @@
     </widget>
     <widget type="textupdate" version="2.0.0">
       <name>Text Update_1</name>
-      <pv_name>$(P)$(R):DC-Lck-Sts</pv_name>
+      <pv_name>$(P)$(R)DC-Lck-Sts</pv_name>
       <x>106</x>
       <y>77</y>
       <width>90</width>
@@ -1725,7 +1725,7 @@
     </widget>
     <widget type="textupdate" version="2.0.0">
       <name>Text Update_1</name>
-      <pv_name>$(P)$(R):DC-ID-I</pv_name>
+      <pv_name>$(P)$(R)DC-ID-I</pv_name>
       <x>106</x>
       <y>221</y>
       <width>90</width>
@@ -1761,7 +1761,7 @@
     </actions>
     <widget type="textentry" version="3.0.0">
       <name>Text Input</name>
-      <pv_name>$(P)$(R):EvtCode-SP</pv_name>
+      <pv_name>$(P)$(R)EvtCode-SP</pv_name>
       <x>112</x>
       <y>15</y>
       <width>111</width>
@@ -1831,7 +1831,7 @@
     </widget>
     <widget type="combo" version="2.0.0">
       <name>Menu Button</name>
-      <pv_name>$(P)$(R):TimeSrc-Sel</pv_name>
+      <pv_name>$(P)$(R)TimeSrc-Sel</pv_name>
       <x>112</x>
       <y>45</y>
       <width>117</width>

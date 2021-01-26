@@ -1,12 +1,12 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <display version="2.0.0">
-  <name>Display</name>
-  <width>600</width>
-  <height>65</height>
+  <name>EVR DlyGen</name>
+  <width>640</width>
+  <height>50</height>
   <widget type="rectangle" version="2.0.0">
     <name>Rectangle</name>
-    <width>600</width>
-    <height>65</height>
+    <width>640</width>
+    <height>50</height>
     <line_width>1</line_width>
     <line_color>
       <color name="GRAY-BORDER" red="121" green="121" blue="121">
@@ -19,10 +19,10 @@
   </widget>
   <widget type="textentry" version="3.0.0">
     <name>Text Input</name>
-    <pv_name>$(P)$(R):$(Q)-Prescaler-SP</pv_name>
-    <x>130</x>
-    <y>10</y>
-    <width>40</width>
+    <pv_name>$(P)$(R)$(Q)-Prescaler-SP</pv_name>
+    <x>285</x>
+    <y>20</y>
+    <width>50</width>
     <font>
       <font family="Source Sans Pro" style="REGULAR" size="14.0">
       </font>
@@ -38,9 +38,10 @@
   </widget>
   <widget type="textentry" version="3.0.0">
     <name>Text Input_1</name>
-    <pv_name>$(P)$(R):$(Q)-Delay-SP</pv_name>
-    <x>190</x>
-    <y>10</y>
+    <pv_name>$(P)$(R)$(Q)-Delay-SP</pv_name>
+    <x>345</x>
+    <y>20</y>
+    <width>65</width>
     <font>
       <font family="Source Sans Pro" style="REGULAR" size="14.0">
       </font>
@@ -56,10 +57,10 @@
   </widget>
   <widget type="textentry" version="3.0.0">
     <name>Text Input_2</name>
-    <pv_name>$(P)$(R):$(Q)-Width-SP</pv_name>
-    <x>340</x>
-    <y>10</y>
-    <width>80</width>
+    <pv_name>$(P)$(R)$(Q)-Width-SP</pv_name>
+    <x>435</x>
+    <y>20</y>
+    <width>65</width>
     <font>
       <font family="Source Sans Pro" style="REGULAR" size="14.0">
       </font>
@@ -76,8 +77,9 @@
   <widget type="label" version="2.0.0">
     <name>Label</name>
     <text>$(N)</text>
-    <width>45</width>
-    <height>65</height>
+    <x>5</x>
+    <width>30</width>
+    <height>50</height>
     <font>
       <font family="Source Sans Pro" style="BOLD" size="14.0">
       </font>
@@ -101,9 +103,9 @@
   </widget>
   <widget type="textentry" version="3.0.0">
     <name>Text Input_3</name>
-    <pv_name>$(P)$(R):$(Q)-Evt-Trig0-SP</pv_name>
-    <x>470</x>
-    <y>10</y>
+    <pv_name>$(P)$(R)$(Q)-Evt-Trig0-SP</pv_name>
+    <x>525</x>
+    <y>20</y>
     <width>30</width>
     <font>
       <font family="Source Sans Pro" style="REGULAR" size="14.0">
@@ -120,9 +122,9 @@
   </widget>
   <widget type="textentry" version="3.0.0">
     <name>Text Input_4</name>
-    <pv_name>$(P)$(R):$(Q)-Evt-Trig1-SP</pv_name>
-    <x>510</x>
-    <y>10</y>
+    <pv_name>$(P)$(R)$(Q)-Evt-Trig1-SP</pv_name>
+    <x>560</x>
+    <y>20</y>
     <width>30</width>
     <font>
       <font family="Source Sans Pro" style="REGULAR" size="14.0">
@@ -139,9 +141,9 @@
   </widget>
   <widget type="textentry" version="3.0.0">
     <name>Text Input_5</name>
-    <pv_name>$(P)$(R):$(Q)-Evt-Trig2-SP</pv_name>
-    <x>550</x>
-    <y>10</y>
+    <pv_name>$(P)$(R)$(Q)-Evt-Trig2-SP</pv_name>
+    <x>595</x>
+    <y>20</y>
     <width>30</width>
     <font>
       <font family="Source Sans Pro" style="REGULAR" size="14.0">
@@ -158,22 +160,23 @@
   </widget>
   <widget type="bool_button" version="2.0.0">
     <name>Boolean Button</name>
-    <pv_name>$(P)$(R):$(Q)-Polarity-Sel</pv_name>
+    <pv_name>$(P)$(R)$(Q)-Polarity-Sel</pv_name>
     <bit>-1</bit>
-    <x>40</x>
-    <y>35</y>
-    <width>80</width>
+    <x>95</x>
+    <y>20</y>
+    <width>65</width>
     <height>20</height>
     <off_label>Normal</off_label>
     <off_color>
-      <color red="0" green="255" blue="0">
+      <color name="Button_Background" red="236" green="236" blue="236">
       </color>
     </off_color>
     <on_label>Invert</on_label>
     <on_color>
-      <color name="LED-YELLOW-ON" red="255" green="235" blue="17">
+      <color name="RED-BACKGROUND" red="225" green="192" blue="188">
       </color>
     </on_color>
+    <show_led>false</show_led>
     <font>
       <font family="Source Sans Pro" style="REGULAR" size="14.0">
       </font>
@@ -182,21 +185,17 @@
       <color red="0" green="0" blue="0">
       </color>
     </foreground_color>
-    <background_color>
-      <color name="ButtonFG" red="180" green="180" blue="180">
-      </color>
-    </background_color>
     <actions>
     </actions>
     <border_alarm_sensitive>false</border_alarm_sensitive>
   </widget>
   <widget type="bool_button" version="2.0.0">
     <name>Boolean Button_1</name>
-    <pv_name>$(P)$(R):$(Q)-Ena-Sel</pv_name>
+    <pv_name>$(P)$(R)$(Q)-Ena-Sel</pv_name>
     <bit>-1</bit>
     <x>40</x>
-    <y>10</y>
-    <width>80</width>
+    <y>20</y>
+    <width>50</width>
     <height>20</height>
     <off_color>
       <color name="OFF" red="90" green="110" blue="90">
@@ -214,22 +213,18 @@
       <color red="0" green="0" blue="0">
       </color>
     </foreground_color>
-    <background_color>
-      <color name="ButtonFG" red="180" green="180" blue="180">
-      </color>
-    </background_color>
     <actions>
     </actions>
     <border_alarm_sensitive>false</border_alarm_sensitive>
   </widget>
   <widget type="textentry" version="3.0.0">
     <name>Text Input_6</name>
-    <pv_name>$(P)$(R):$(Q)-Label-I</pv_name>
-    <x>130</x>
-    <y>35</y>
-    <width>450</width>
+    <pv_name>$(P)$(R)$(Q)-Label-I</pv_name>
+    <x>170</x>
+    <y>20</y>
+    <width>105</width>
     <font>
-      <font family="Source Sans Pro" style="REGULAR" size="14.0">
+      <font family="Source Sans Pro" style="REGULAR" size="12.0">
       </font>
     </font>
     <format>6</format>
@@ -243,10 +238,10 @@
   </widget>
   <widget type="textupdate" version="2.0.0">
     <name>Text Update_2</name>
-    <pv_name>$(P)$(R):$(Q)-Width-SP.EGU</pv_name>
-    <x>420</x>
-    <y>10</y>
-    <width>30</width>
+    <pv_name>$(P)$(R)$(Q)-Width-SP.EGU</pv_name>
+    <x>500</x>
+    <y>20</y>
+    <width>20</width>
     <font>
       <font family="Source Sans Pro" style="REGULAR" size="14.0">
       </font>
@@ -261,10 +256,10 @@
   </widget>
   <widget type="textupdate" version="2.0.0">
     <name>Text Update_3</name>
-    <pv_name>$(P)$(R):$(Q)-Delay-SP.EGU</pv_name>
-    <x>290</x>
-    <y>10</y>
-    <width>30</width>
+    <pv_name>$(P)$(R)$(Q)-Delay-SP.EGU</pv_name>
+    <x>410</x>
+    <y>20</y>
+    <width>20</width>
     <font>
       <font family="Source Sans Pro" style="REGULAR" size="14.0">
       </font>
@@ -276,5 +271,116 @@
     <horizontal_alignment>1</horizontal_alignment>
     <vertical_alignment>1</vertical_alignment>
     <border_alarm_sensitive>false</border_alarm_sensitive>
+  </widget>
+  <widget type="label" version="2.0.0">
+    <name>Label_1</name>
+    <text>On/Off</text>
+    <x>40</x>
+    <y>4</y>
+    <width>50</width>
+    <height>15</height>
+    <font>
+      <font family="Source Sans Pro" style="REGULAR" size="12.0">
+      </font>
+    </font>
+    <foreground_color>
+      <color name="GRAY-BORDER" red="121" green="121" blue="121">
+      </color>
+    </foreground_color>
+  </widget>
+  <widget type="label" version="2.0.0">
+    <name>Label_2</name>
+    <text>Polarity</text>
+    <x>95</x>
+    <y>4</y>
+    <width>80</width>
+    <height>15</height>
+    <font>
+      <font family="Source Sans Pro" style="REGULAR" size="12.0">
+      </font>
+    </font>
+    <foreground_color>
+      <color name="GRAY-BORDER" red="121" green="121" blue="121">
+      </color>
+    </foreground_color>
+  </widget>
+  <widget type="label" version="2.0.0">
+    <name>Label_3</name>
+    <text>Label</text>
+    <x>170</x>
+    <y>4</y>
+    <width>105</width>
+    <height>15</height>
+    <font>
+      <font family="Source Sans Pro" style="REGULAR" size="12.0">
+      </font>
+    </font>
+    <foreground_color>
+      <color name="GRAY-BORDER" red="121" green="121" blue="121">
+      </color>
+    </foreground_color>
+  </widget>
+  <widget type="label" version="2.0.0">
+    <name>Label_4</name>
+    <text>Prescaler</text>
+    <x>285</x>
+    <y>4</y>
+    <width>50</width>
+    <height>15</height>
+    <font>
+      <font family="Source Sans Pro" style="REGULAR" size="12.0">
+      </font>
+    </font>
+    <foreground_color>
+      <color name="GRAY-BORDER" red="121" green="121" blue="121">
+      </color>
+    </foreground_color>
+  </widget>
+  <widget type="label" version="2.0.0">
+    <name>Label_5</name>
+    <text>Delay</text>
+    <x>345</x>
+    <y>4</y>
+    <height>15</height>
+    <font>
+      <font family="Source Sans Pro" style="REGULAR" size="12.0">
+      </font>
+    </font>
+    <foreground_color>
+      <color name="GRAY-BORDER" red="121" green="121" blue="121">
+      </color>
+    </foreground_color>
+  </widget>
+  <widget type="label" version="2.0.0">
+    <name>Label_6</name>
+    <text>Width</text>
+    <x>435</x>
+    <y>4</y>
+    <width>110</width>
+    <height>15</height>
+    <font>
+      <font family="Source Sans Pro" style="REGULAR" size="12.0">
+      </font>
+    </font>
+    <foreground_color>
+      <color name="GRAY-BORDER" red="121" green="121" blue="121">
+      </color>
+    </foreground_color>
+  </widget>
+  <widget type="label" version="2.0.0">
+    <name>Label_7</name>
+    <text>Trigger Events</text>
+    <x>525</x>
+    <y>4</y>
+    <width>92</width>
+    <height>15</height>
+    <font>
+      <font family="Source Sans Pro" style="REGULAR" size="12.0">
+      </font>
+    </font>
+    <foreground_color>
+      <color name="GRAY-BORDER" red="121" green="121" blue="121">
+      </color>
+    </foreground_color>
   </widget>
 </display>

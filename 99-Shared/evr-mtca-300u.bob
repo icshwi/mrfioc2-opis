@@ -1,14 +1,14 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <display version="2.0.0">
   <name>MRF EVR-MTCA-300U - $(P)$(R)</name>
-  <width>1235</width>
+  <width>1270</width>
   <height>1140</height>
   <widget type="group" version="2.0.0">
     <name>Delay Generators (Pulsers)</name>
     <x>10</x>
     <y>160</y>
-    <width>640</width>
-    <height>970</height>
+    <width>680</width>
+    <height>620</height>
     <style>1</style>
     <font>
       <font family="Source Sans Pro" style="BOLD_ITALIC" size="16.0">
@@ -25,24 +25,24 @@
         <Q>DlyGen0</Q>
       </macros>
       <file>_evrdlygen.bob</file>
-      <x>19</x>
-      <y>78</y>
-      <width>600</width>
-      <height>65</height>
+      <x>20</x>
+      <y>30</y>
+      <width>640</width>
+      <height>50</height>
       <resize>2</resize>
       <rules>
         <rule name="New Rule" prop_id="border_width" out_exp="false">
           <exp bool_exp="(pv0 == 0) &amp;&amp; (pv1  == 0) &amp;&amp; (pv2 == 0)">
             <value>0</value>
           </exp>
-          <pv_name>$(P)$(R):$(Q)-Evt-Trig0-SP</pv_name>
-          <pv_name>$(P)$(R):$(Q)-Evt-Trig1-SP</pv_name>
-          <pv_name>$(P)$(R):$(Q)-Evt-Trig2-SP</pv_name>
+          <pv_name>$(P)$(R)$(Q)-Evt-Trig0-SP</pv_name>
+          <pv_name>$(P)$(R)$(Q)-Evt-Trig1-SP</pv_name>
+          <pv_name>$(P)$(R)$(Q)-Evt-Trig2-SP</pv_name>
         </rule>
       </rules>
       <border_width>10</border_width>
       <border_color>
-        <color name="WHITE" red="255" green="255" blue="255">
+        <color name="GREEN" red="61" green="216" blue="61">
         </color>
       </border_color>
     </widget>
@@ -53,19 +53,19 @@
         <Q>DlyGen1</Q>
       </macros>
       <file>_evrdlygen.bob</file>
-      <x>19</x>
-      <y>163</y>
-      <width>600</width>
-      <height>65</height>
+      <x>20</x>
+      <y>100</y>
+      <width>640</width>
+      <height>50</height>
       <resize>2</resize>
       <rules>
         <rule name="New Rule" prop_id="border_width" out_exp="false">
           <exp bool_exp="(pv0 == 0) &amp;&amp; (pv1  == 0) &amp;&amp; (pv2 == 0)">
             <value>0</value>
           </exp>
-          <pv_name>$(P)$(R):$(Q)-Evt-Trig0-SP</pv_name>
-          <pv_name>$(P)$(R):$(Q)-Evt-Trig1-SP</pv_name>
-          <pv_name>$(P)$(R):$(Q)-Evt-Trig2-SP</pv_name>
+          <pv_name>$(P)$(R)$(Q)-Evt-Trig0-SP</pv_name>
+          <pv_name>$(P)$(R)$(Q)-Evt-Trig1-SP</pv_name>
+          <pv_name>$(P)$(R)$(Q)-Evt-Trig2-SP</pv_name>
         </rule>
       </rules>
       <border_width>10</border_width>
@@ -81,19 +81,19 @@
         <Q>DlyGen2</Q>
       </macros>
       <file>_evrdlygen.bob</file>
-      <x>19</x>
-      <y>248</y>
-      <width>600</width>
-      <height>65</height>
+      <x>20</x>
+      <y>170</y>
+      <width>640</width>
+      <height>50</height>
       <resize>2</resize>
       <rules>
         <rule name="New Rule" prop_id="border_width" out_exp="false">
           <exp bool_exp="(pv0 == 0) &amp;&amp; (pv1  == 0) &amp;&amp; (pv2 == 0)">
             <value>0</value>
           </exp>
-          <pv_name>$(P)$(R):$(Q)-Evt-Trig0-SP</pv_name>
-          <pv_name>$(P)$(R):$(Q)-Evt-Trig1-SP</pv_name>
-          <pv_name>$(P)$(R):$(Q)-Evt-Trig2-SP</pv_name>
+          <pv_name>$(P)$(R)$(Q)-Evt-Trig0-SP</pv_name>
+          <pv_name>$(P)$(R)$(Q)-Evt-Trig1-SP</pv_name>
+          <pv_name>$(P)$(R)$(Q)-Evt-Trig2-SP</pv_name>
         </rule>
       </rules>
       <border_width>10</border_width>
@@ -109,19 +109,19 @@
         <Q>DlyGen3</Q>
       </macros>
       <file>_evrdlygen.bob</file>
-      <x>19</x>
-      <y>333</y>
-      <width>600</width>
-      <height>65</height>
+      <x>20</x>
+      <y>240</y>
+      <width>640</width>
+      <height>50</height>
       <resize>2</resize>
       <rules>
         <rule name="New Rule" prop_id="border_width" out_exp="false">
           <exp bool_exp="(pv0 == 0) &amp;&amp; (pv1  == 0) &amp;&amp; (pv2 == 0)">
             <value>0</value>
           </exp>
-          <pv_name>$(P)$(R):$(Q)-Evt-Trig0-SP</pv_name>
-          <pv_name>$(P)$(R):$(Q)-Evt-Trig1-SP</pv_name>
-          <pv_name>$(P)$(R):$(Q)-Evt-Trig2-SP</pv_name>
+          <pv_name>$(P)$(R)$(Q)-Evt-Trig0-SP</pv_name>
+          <pv_name>$(P)$(R)$(Q)-Evt-Trig1-SP</pv_name>
+          <pv_name>$(P)$(R)$(Q)-Evt-Trig2-SP</pv_name>
         </rule>
       </rules>
       <border_width>10</border_width>
@@ -137,19 +137,19 @@
         <Q>DlyGen4</Q>
       </macros>
       <file>_evrdlygen.bob</file>
-      <x>19</x>
-      <y>418</y>
-      <width>600</width>
-      <height>65</height>
+      <x>20</x>
+      <y>310</y>
+      <width>640</width>
+      <height>50</height>
       <resize>2</resize>
       <rules>
         <rule name="New Rule" prop_id="border_width" out_exp="false">
           <exp bool_exp="(pv0 == 0) &amp;&amp; (pv1  == 0) &amp;&amp; (pv2 == 0)">
             <value>0</value>
           </exp>
-          <pv_name>$(P)$(R):$(Q)-Evt-Trig0-SP</pv_name>
-          <pv_name>$(P)$(R):$(Q)-Evt-Trig1-SP</pv_name>
-          <pv_name>$(P)$(R):$(Q)-Evt-Trig2-SP</pv_name>
+          <pv_name>$(P)$(R)$(Q)-Evt-Trig0-SP</pv_name>
+          <pv_name>$(P)$(R)$(Q)-Evt-Trig1-SP</pv_name>
+          <pv_name>$(P)$(R)$(Q)-Evt-Trig2-SP</pv_name>
         </rule>
       </rules>
       <border_width>10</border_width>
@@ -165,19 +165,19 @@
         <Q>DlyGen5</Q>
       </macros>
       <file>_evrdlygen.bob</file>
-      <x>19</x>
-      <y>503</y>
-      <width>600</width>
-      <height>65</height>
+      <x>20</x>
+      <y>380</y>
+      <width>640</width>
+      <height>50</height>
       <resize>2</resize>
       <rules>
         <rule name="New Rule" prop_id="border_width" out_exp="false">
           <exp bool_exp="(pv0 == 0) &amp;&amp; (pv1  == 0) &amp;&amp; (pv2 == 0)">
             <value>0</value>
           </exp>
-          <pv_name>$(P)$(R):$(Q)-Evt-Trig0-SP</pv_name>
-          <pv_name>$(P)$(R):$(Q)-Evt-Trig1-SP</pv_name>
-          <pv_name>$(P)$(R):$(Q)-Evt-Trig2-SP</pv_name>
+          <pv_name>$(P)$(R)$(Q)-Evt-Trig0-SP</pv_name>
+          <pv_name>$(P)$(R)$(Q)-Evt-Trig1-SP</pv_name>
+          <pv_name>$(P)$(R)$(Q)-Evt-Trig2-SP</pv_name>
         </rule>
       </rules>
       <border_width>10</border_width>
@@ -193,24 +193,24 @@
         <Q>DlyGen6</Q>
       </macros>
       <file>_evrdlygen.bob</file>
-      <x>19</x>
-      <y>588</y>
-      <width>600</width>
-      <height>65</height>
+      <x>20</x>
+      <y>450</y>
+      <width>640</width>
+      <height>50</height>
       <resize>2</resize>
       <rules>
         <rule name="New Rule" prop_id="border_width" out_exp="false">
           <exp bool_exp="(pv0 == 0) &amp;&amp; (pv1  == 0) &amp;&amp; (pv2 == 0)">
             <value>0</value>
           </exp>
-          <pv_name>$(P)$(R):$(Q)-Evt-Trig0-SP</pv_name>
-          <pv_name>$(P)$(R):$(Q)-Evt-Trig1-SP</pv_name>
-          <pv_name>$(P)$(R):$(Q)-Evt-Trig2-SP</pv_name>
+          <pv_name>$(P)$(R)$(Q)-Evt-Trig0-SP</pv_name>
+          <pv_name>$(P)$(R)$(Q)-Evt-Trig1-SP</pv_name>
+          <pv_name>$(P)$(R)$(Q)-Evt-Trig2-SP</pv_name>
         </rule>
       </rules>
       <border_width>10</border_width>
       <border_color>
-        <color name="GREEN" red="61" green="216" blue="61">
+        <color name="GRAY" red="169" green="169" blue="169">
         </color>
       </border_color>
     </widget>
@@ -221,19 +221,19 @@
         <Q>DlyGen7</Q>
       </macros>
       <file>_evrdlygen.bob</file>
-      <x>19</x>
-      <y>673</y>
-      <width>600</width>
-      <height>65</height>
+      <x>20</x>
+      <y>520</y>
+      <width>640</width>
+      <height>50</height>
       <resize>2</resize>
       <rules>
         <rule name="New Rule" prop_id="border_width" out_exp="false">
           <exp bool_exp="(pv0 == 0) &amp;&amp; (pv1  == 0) &amp;&amp; (pv2 == 0)">
             <value>0</value>
           </exp>
-          <pv_name>$(P)$(R):$(Q)-Evt-Trig0-SP</pv_name>
-          <pv_name>$(P)$(R):$(Q)-Evt-Trig1-SP</pv_name>
-          <pv_name>$(P)$(R):$(Q)-Evt-Trig2-SP</pv_name>
+          <pv_name>$(P)$(R)$(Q)-Evt-Trig0-SP</pv_name>
+          <pv_name>$(P)$(R)$(Q)-Evt-Trig1-SP</pv_name>
+          <pv_name>$(P)$(R)$(Q)-Evt-Trig2-SP</pv_name>
         </rule>
       </rules>
       <border_width>10</border_width>
@@ -242,142 +242,12 @@
         </color>
       </border_color>
     </widget>
-    <widget type="embedded" version="2.0.0">
-      <name>Embedded Display_19</name>
-      <macros>
-        <N>8</N>
-        <Q>DlyGen8</Q>
-      </macros>
-      <file>_evrdlygen.bob</file>
-      <x>19</x>
-      <y>758</y>
-      <width>600</width>
-      <height>65</height>
-      <resize>2</resize>
-      <rules>
-        <rule name="New Rule" prop_id="border_width" out_exp="false">
-          <exp bool_exp="(pv0 == 0) &amp;&amp; (pv1  == 0) &amp;&amp; (pv2 == 0)">
-            <value>0</value>
-          </exp>
-          <pv_name>$(P)$(R):$(Q)-Evt-Trig0-SP</pv_name>
-          <pv_name>$(P)$(R):$(Q)-Evt-Trig1-SP</pv_name>
-          <pv_name>$(P)$(R):$(Q)-Evt-Trig2-SP</pv_name>
-        </rule>
-      </rules>
-      <border_width>10</border_width>
-      <border_color>
-        <color name="GRAY" red="169" green="169" blue="169">
-        </color>
-      </border_color>
-    </widget>
-    <widget type="embedded" version="2.0.0">
-      <name>Embedded Display_20</name>
-      <macros>
-        <N>9</N>
-        <Q>DlyGen9</Q>
-      </macros>
-      <file>_evrdlygen.bob</file>
-      <x>19</x>
-      <y>843</y>
-      <width>600</width>
-      <height>65</height>
-      <resize>2</resize>
-      <rules>
-        <rule name="New Rule" prop_id="border_width" out_exp="false">
-          <exp bool_exp="(pv0 == 0) &amp;&amp; (pv1  == 0) &amp;&amp; (pv2 == 0)">
-            <value>0</value>
-          </exp>
-          <pv_name>$(P)$(R):$(Q)-Evt-Trig0-SP</pv_name>
-          <pv_name>$(P)$(R):$(Q)-Evt-Trig1-SP</pv_name>
-          <pv_name>$(P)$(R):$(Q)-Evt-Trig2-SP</pv_name>
-        </rule>
-      </rules>
-      <border_width>10</border_width>
-      <border_color>
-        <color name="BLACK" red="0" green="0" blue="0">
-        </color>
-      </border_color>
-    </widget>
-    <widget type="label" version="2.0.0">
-      <name>Label</name>
-      <text>Enable</text>
-      <x>63</x>
-      <y>22</y>
-      <width>72</width>
-      <font>
-        <font family="Source Sans Pro" style="BOLD" size="14.0">
-        </font>
-      </font>
-      <horizontal_alignment>1</horizontal_alignment>
-    </widget>
-    <widget type="label" version="2.0.0">
-      <name>Label_1</name>
-      <text>Polarity</text>
-      <x>59</x>
-      <y>42</y>
-      <width>80</width>
-      <font>
-        <font family="Source Sans Pro" style="BOLD" size="14.0">
-        </font>
-      </font>
-      <horizontal_alignment>1</horizontal_alignment>
-    </widget>
-    <widget type="label" version="2.0.0">
-      <name>Label_2</name>
-      <text>Prescaler</text>
-      <x>149</x>
-      <y>42</y>
-      <width>59</width>
-      <height>21</height>
-      <font>
-        <font family="Source Sans Pro" style="BOLD" size="14.0">
-        </font>
-      </font>
-      <auto_size>true</auto_size>
-    </widget>
-    <widget type="label" version="2.0.0">
-      <name>Label_3</name>
-      <text>Delay</text>
-      <x>229</x>
-      <y>42</y>
-      <width>36</width>
-      <height>21</height>
-      <font>
-        <font family="Source Sans Pro" style="BOLD" size="14.0">
-        </font>
-      </font>
-      <auto_size>true</auto_size>
-    </widget>
-    <widget type="label" version="2.0.0">
-      <name>Label_4</name>
-      <text>Width</text>
-      <x>359</x>
-      <y>42</y>
-      <width>37</width>
-      <height>21</height>
-      <font>
-        <font family="Source Sans Pro" style="BOLD" size="14.0">
-        </font>
-      </font>
-      <auto_size>true</auto_size>
-    </widget>
-    <widget type="label" version="2.0.0">
-      <name>Label_5</name>
-      <text>Triggering Events</text>
-      <x>489</x>
-      <y>42</y>
-      <width>110</width>
-      <font>
-        <font family="Source Sans Pro" style="BOLD" size="14.0">
-        </font>
-      </font>
-    </widget>
   </widget>
   <widget type="group" version="2.0.0">
     <name>Front-panel Outputs</name>
-    <x>670</x>
+    <x>706</x>
     <y>160</y>
-    <width>560</width>
+    <width>509</width>
     <height>284</height>
     <style>1</style>
     <font>
@@ -397,7 +267,7 @@
       <file>_evroutput.bob</file>
       <x>9</x>
       <y>22</y>
-      <width>540</width>
+      <width>480</width>
       <height>50</height>
       <resize>2</resize>
       <scripts>
@@ -461,37 +331,37 @@ else:
 	widget.setPropertyValue('border_color', colorCurrent)
 	widget.setPropertyValue('border_width', 0)
 ]]></text>
-          <pv_name>$(P)$(R):Out$(O)-Src-RB</pv_name>
-          <pv_name>$(P)$(R):DlyGen0-Evt-Trig0-SP</pv_name>
-          <pv_name>$(P)$(R):DlyGen0-Evt-Trig1-SP</pv_name>
-          <pv_name>$(P)$(R):DlyGen0-Evt-Trig2-SP</pv_name>
-          <pv_name>$(P)$(R):DlyGen1-Evt-Trig0-SP</pv_name>
-          <pv_name>$(P)$(R):DlyGen1-Evt-Trig1-SP</pv_name>
-          <pv_name>$(P)$(R):DlyGen1-Evt-Trig2-SP</pv_name>
-          <pv_name>$(P)$(R):DlyGen2-Evt-Trig0-SP</pv_name>
-          <pv_name>$(P)$(R):DlyGen2-Evt-Trig1-SP</pv_name>
-          <pv_name>$(P)$(R):DlyGen2-Evt-Trig2-SP</pv_name>
-          <pv_name>$(P)$(R):DlyGen3-Evt-Trig0-SP</pv_name>
-          <pv_name>$(P)$(R):DlyGen3-Evt-Trig1-SP</pv_name>
-          <pv_name>$(P)$(R):DlyGen3-Evt-Trig2-SP</pv_name>
-          <pv_name>$(P)$(R):DlyGen4-Evt-Trig0-SP</pv_name>
-          <pv_name>$(P)$(R):DlyGen4-Evt-Trig1-SP</pv_name>
-          <pv_name>$(P)$(R):DlyGen4-Evt-Trig2-SP</pv_name>
-          <pv_name>$(P)$(R):DlyGen5-Evt-Trig0-SP</pv_name>
-          <pv_name>$(P)$(R):DlyGen5-Evt-Trig1-SP</pv_name>
-          <pv_name>$(P)$(R):DlyGen5-Evt-Trig2-SP</pv_name>
-          <pv_name>$(P)$(R):DlyGen6-Evt-Trig0-SP</pv_name>
-          <pv_name>$(P)$(R):DlyGen6-Evt-Trig1-SP</pv_name>
-          <pv_name>$(P)$(R):DlyGen6-Evt-Trig2-SP</pv_name>
-          <pv_name>$(P)$(R):DlyGen7-Evt-Trig0-SP</pv_name>
-          <pv_name>$(P)$(R):DlyGen7-Evt-Trig1-SP</pv_name>
-          <pv_name>$(P)$(R):DlyGen7-Evt-Trig2-SP</pv_name>
-          <pv_name>$(P)$(R):DlyGen8-Evt-Trig0-SP</pv_name>
-          <pv_name>$(P)$(R):DlyGen8-Evt-Trig1-SP</pv_name>
-          <pv_name>$(P)$(R):DlyGen8-Evt-Trig2-SP</pv_name>
-          <pv_name>$(P)$(R):DlyGen9-Evt-Trig0-SP</pv_name>
-          <pv_name>$(P)$(R):DlyGen9-Evt-Trig1-SP</pv_name>
-          <pv_name>$(P)$(R):DlyGen9-Evt-Trig2-SP</pv_name>
+          <pv_name>$(P)$(R)Out$(O)-Src-RB</pv_name>
+          <pv_name>$(P)$(R)DlyGen0-Evt-Trig0-SP</pv_name>
+          <pv_name>$(P)$(R)DlyGen0-Evt-Trig1-SP</pv_name>
+          <pv_name>$(P)$(R)DlyGen0-Evt-Trig2-SP</pv_name>
+          <pv_name>$(P)$(R)DlyGen1-Evt-Trig0-SP</pv_name>
+          <pv_name>$(P)$(R)DlyGen1-Evt-Trig1-SP</pv_name>
+          <pv_name>$(P)$(R)DlyGen1-Evt-Trig2-SP</pv_name>
+          <pv_name>$(P)$(R)DlyGen2-Evt-Trig0-SP</pv_name>
+          <pv_name>$(P)$(R)DlyGen2-Evt-Trig1-SP</pv_name>
+          <pv_name>$(P)$(R)DlyGen2-Evt-Trig2-SP</pv_name>
+          <pv_name>$(P)$(R)DlyGen3-Evt-Trig0-SP</pv_name>
+          <pv_name>$(P)$(R)DlyGen3-Evt-Trig1-SP</pv_name>
+          <pv_name>$(P)$(R)DlyGen3-Evt-Trig2-SP</pv_name>
+          <pv_name>$(P)$(R)DlyGen4-Evt-Trig0-SP</pv_name>
+          <pv_name>$(P)$(R)DlyGen4-Evt-Trig1-SP</pv_name>
+          <pv_name>$(P)$(R)DlyGen4-Evt-Trig2-SP</pv_name>
+          <pv_name>$(P)$(R)DlyGen5-Evt-Trig0-SP</pv_name>
+          <pv_name>$(P)$(R)DlyGen5-Evt-Trig1-SP</pv_name>
+          <pv_name>$(P)$(R)DlyGen5-Evt-Trig2-SP</pv_name>
+          <pv_name>$(P)$(R)DlyGen6-Evt-Trig0-SP</pv_name>
+          <pv_name>$(P)$(R)DlyGen6-Evt-Trig1-SP</pv_name>
+          <pv_name>$(P)$(R)DlyGen6-Evt-Trig2-SP</pv_name>
+          <pv_name>$(P)$(R)DlyGen7-Evt-Trig0-SP</pv_name>
+          <pv_name>$(P)$(R)DlyGen7-Evt-Trig1-SP</pv_name>
+          <pv_name>$(P)$(R)DlyGen7-Evt-Trig2-SP</pv_name>
+          <pv_name>$(P)$(R)DlyGen8-Evt-Trig0-SP</pv_name>
+          <pv_name>$(P)$(R)DlyGen8-Evt-Trig1-SP</pv_name>
+          <pv_name>$(P)$(R)DlyGen8-Evt-Trig2-SP</pv_name>
+          <pv_name>$(P)$(R)DlyGen9-Evt-Trig0-SP</pv_name>
+          <pv_name>$(P)$(R)DlyGen9-Evt-Trig1-SP</pv_name>
+          <pv_name>$(P)$(R)DlyGen9-Evt-Trig2-SP</pv_name>
         </script>
       </scripts>
       <border_width>5</border_width>
@@ -508,7 +378,7 @@ else:
       <file>_evroutput.bob</file>
       <x>9</x>
       <y>82</y>
-      <width>540</width>
+      <width>480</width>
       <height>50</height>
       <resize>2</resize>
       <scripts>
@@ -572,37 +442,37 @@ else:
 	widget.setPropertyValue('border_color', colorCurrent)
 	widget.setPropertyValue('border_width', 0)
 ]]></text>
-          <pv_name>$(P)$(R):Out$(O)-Src-RB</pv_name>
-          <pv_name>$(P)$(R):DlyGen0-Evt-Trig0-SP</pv_name>
-          <pv_name>$(P)$(R):DlyGen0-Evt-Trig1-SP</pv_name>
-          <pv_name>$(P)$(R):DlyGen0-Evt-Trig2-SP</pv_name>
-          <pv_name>$(P)$(R):DlyGen1-Evt-Trig0-SP</pv_name>
-          <pv_name>$(P)$(R):DlyGen1-Evt-Trig1-SP</pv_name>
-          <pv_name>$(P)$(R):DlyGen1-Evt-Trig2-SP</pv_name>
-          <pv_name>$(P)$(R):DlyGen2-Evt-Trig0-SP</pv_name>
-          <pv_name>$(P)$(R):DlyGen2-Evt-Trig1-SP</pv_name>
-          <pv_name>$(P)$(R):DlyGen2-Evt-Trig2-SP</pv_name>
-          <pv_name>$(P)$(R):DlyGen3-Evt-Trig0-SP</pv_name>
-          <pv_name>$(P)$(R):DlyGen3-Evt-Trig1-SP</pv_name>
-          <pv_name>$(P)$(R):DlyGen3-Evt-Trig2-SP</pv_name>
-          <pv_name>$(P)$(R):DlyGen4-Evt-Trig0-SP</pv_name>
-          <pv_name>$(P)$(R):DlyGen4-Evt-Trig1-SP</pv_name>
-          <pv_name>$(P)$(R):DlyGen4-Evt-Trig2-SP</pv_name>
-          <pv_name>$(P)$(R):DlyGen5-Evt-Trig0-SP</pv_name>
-          <pv_name>$(P)$(R):DlyGen5-Evt-Trig1-SP</pv_name>
-          <pv_name>$(P)$(R):DlyGen5-Evt-Trig2-SP</pv_name>
-          <pv_name>$(P)$(R):DlyGen6-Evt-Trig0-SP</pv_name>
-          <pv_name>$(P)$(R):DlyGen6-Evt-Trig1-SP</pv_name>
-          <pv_name>$(P)$(R):DlyGen6-Evt-Trig2-SP</pv_name>
-          <pv_name>$(P)$(R):DlyGen7-Evt-Trig0-SP</pv_name>
-          <pv_name>$(P)$(R):DlyGen7-Evt-Trig1-SP</pv_name>
-          <pv_name>$(P)$(R):DlyGen7-Evt-Trig2-SP</pv_name>
-          <pv_name>$(P)$(R):DlyGen8-Evt-Trig0-SP</pv_name>
-          <pv_name>$(P)$(R):DlyGen8-Evt-Trig1-SP</pv_name>
-          <pv_name>$(P)$(R):DlyGen8-Evt-Trig2-SP</pv_name>
-          <pv_name>$(P)$(R):DlyGen9-Evt-Trig0-SP</pv_name>
-          <pv_name>$(P)$(R):DlyGen9-Evt-Trig1-SP</pv_name>
-          <pv_name>$(P)$(R):DlyGen9-Evt-Trig2-SP</pv_name>
+          <pv_name>$(P)$(R)Out$(O)-Src-RB</pv_name>
+          <pv_name>$(P)$(R)DlyGen0-Evt-Trig0-SP</pv_name>
+          <pv_name>$(P)$(R)DlyGen0-Evt-Trig1-SP</pv_name>
+          <pv_name>$(P)$(R)DlyGen0-Evt-Trig2-SP</pv_name>
+          <pv_name>$(P)$(R)DlyGen1-Evt-Trig0-SP</pv_name>
+          <pv_name>$(P)$(R)DlyGen1-Evt-Trig1-SP</pv_name>
+          <pv_name>$(P)$(R)DlyGen1-Evt-Trig2-SP</pv_name>
+          <pv_name>$(P)$(R)DlyGen2-Evt-Trig0-SP</pv_name>
+          <pv_name>$(P)$(R)DlyGen2-Evt-Trig1-SP</pv_name>
+          <pv_name>$(P)$(R)DlyGen2-Evt-Trig2-SP</pv_name>
+          <pv_name>$(P)$(R)DlyGen3-Evt-Trig0-SP</pv_name>
+          <pv_name>$(P)$(R)DlyGen3-Evt-Trig1-SP</pv_name>
+          <pv_name>$(P)$(R)DlyGen3-Evt-Trig2-SP</pv_name>
+          <pv_name>$(P)$(R)DlyGen4-Evt-Trig0-SP</pv_name>
+          <pv_name>$(P)$(R)DlyGen4-Evt-Trig1-SP</pv_name>
+          <pv_name>$(P)$(R)DlyGen4-Evt-Trig2-SP</pv_name>
+          <pv_name>$(P)$(R)DlyGen5-Evt-Trig0-SP</pv_name>
+          <pv_name>$(P)$(R)DlyGen5-Evt-Trig1-SP</pv_name>
+          <pv_name>$(P)$(R)DlyGen5-Evt-Trig2-SP</pv_name>
+          <pv_name>$(P)$(R)DlyGen6-Evt-Trig0-SP</pv_name>
+          <pv_name>$(P)$(R)DlyGen6-Evt-Trig1-SP</pv_name>
+          <pv_name>$(P)$(R)DlyGen6-Evt-Trig2-SP</pv_name>
+          <pv_name>$(P)$(R)DlyGen7-Evt-Trig0-SP</pv_name>
+          <pv_name>$(P)$(R)DlyGen7-Evt-Trig1-SP</pv_name>
+          <pv_name>$(P)$(R)DlyGen7-Evt-Trig2-SP</pv_name>
+          <pv_name>$(P)$(R)DlyGen8-Evt-Trig0-SP</pv_name>
+          <pv_name>$(P)$(R)DlyGen8-Evt-Trig1-SP</pv_name>
+          <pv_name>$(P)$(R)DlyGen8-Evt-Trig2-SP</pv_name>
+          <pv_name>$(P)$(R)DlyGen9-Evt-Trig0-SP</pv_name>
+          <pv_name>$(P)$(R)DlyGen9-Evt-Trig1-SP</pv_name>
+          <pv_name>$(P)$(R)DlyGen9-Evt-Trig2-SP</pv_name>
         </script>
       </scripts>
       <border_width>5</border_width>
@@ -619,7 +489,7 @@ else:
       <file>_evroutput.bob</file>
       <x>9</x>
       <y>141</y>
-      <width>540</width>
+      <width>480</width>
       <height>50</height>
       <resize>2</resize>
       <scripts>
@@ -683,37 +553,37 @@ else:
 	widget.setPropertyValue('border_color', colorCurrent)
 	widget.setPropertyValue('border_width', 0)
 ]]></text>
-          <pv_name>$(P)$(R):Out$(O)-Src-RB</pv_name>
-          <pv_name>$(P)$(R):DlyGen0-Evt-Trig0-SP</pv_name>
-          <pv_name>$(P)$(R):DlyGen0-Evt-Trig1-SP</pv_name>
-          <pv_name>$(P)$(R):DlyGen0-Evt-Trig2-SP</pv_name>
-          <pv_name>$(P)$(R):DlyGen1-Evt-Trig0-SP</pv_name>
-          <pv_name>$(P)$(R):DlyGen1-Evt-Trig1-SP</pv_name>
-          <pv_name>$(P)$(R):DlyGen1-Evt-Trig2-SP</pv_name>
-          <pv_name>$(P)$(R):DlyGen2-Evt-Trig0-SP</pv_name>
-          <pv_name>$(P)$(R):DlyGen2-Evt-Trig1-SP</pv_name>
-          <pv_name>$(P)$(R):DlyGen2-Evt-Trig2-SP</pv_name>
-          <pv_name>$(P)$(R):DlyGen3-Evt-Trig0-SP</pv_name>
-          <pv_name>$(P)$(R):DlyGen3-Evt-Trig1-SP</pv_name>
-          <pv_name>$(P)$(R):DlyGen3-Evt-Trig2-SP</pv_name>
-          <pv_name>$(P)$(R):DlyGen4-Evt-Trig0-SP</pv_name>
-          <pv_name>$(P)$(R):DlyGen4-Evt-Trig1-SP</pv_name>
-          <pv_name>$(P)$(R):DlyGen4-Evt-Trig2-SP</pv_name>
-          <pv_name>$(P)$(R):DlyGen5-Evt-Trig0-SP</pv_name>
-          <pv_name>$(P)$(R):DlyGen5-Evt-Trig1-SP</pv_name>
-          <pv_name>$(P)$(R):DlyGen5-Evt-Trig2-SP</pv_name>
-          <pv_name>$(P)$(R):DlyGen6-Evt-Trig0-SP</pv_name>
-          <pv_name>$(P)$(R):DlyGen6-Evt-Trig1-SP</pv_name>
-          <pv_name>$(P)$(R):DlyGen6-Evt-Trig2-SP</pv_name>
-          <pv_name>$(P)$(R):DlyGen7-Evt-Trig0-SP</pv_name>
-          <pv_name>$(P)$(R):DlyGen7-Evt-Trig1-SP</pv_name>
-          <pv_name>$(P)$(R):DlyGen7-Evt-Trig2-SP</pv_name>
-          <pv_name>$(P)$(R):DlyGen8-Evt-Trig0-SP</pv_name>
-          <pv_name>$(P)$(R):DlyGen8-Evt-Trig1-SP</pv_name>
-          <pv_name>$(P)$(R):DlyGen8-Evt-Trig2-SP</pv_name>
-          <pv_name>$(P)$(R):DlyGen9-Evt-Trig0-SP</pv_name>
-          <pv_name>$(P)$(R):DlyGen9-Evt-Trig1-SP</pv_name>
-          <pv_name>$(P)$(R):DlyGen9-Evt-Trig2-SP</pv_name>
+          <pv_name>$(P)$(R)Out$(O)-Src-RB</pv_name>
+          <pv_name>$(P)$(R)DlyGen0-Evt-Trig0-SP</pv_name>
+          <pv_name>$(P)$(R)DlyGen0-Evt-Trig1-SP</pv_name>
+          <pv_name>$(P)$(R)DlyGen0-Evt-Trig2-SP</pv_name>
+          <pv_name>$(P)$(R)DlyGen1-Evt-Trig0-SP</pv_name>
+          <pv_name>$(P)$(R)DlyGen1-Evt-Trig1-SP</pv_name>
+          <pv_name>$(P)$(R)DlyGen1-Evt-Trig2-SP</pv_name>
+          <pv_name>$(P)$(R)DlyGen2-Evt-Trig0-SP</pv_name>
+          <pv_name>$(P)$(R)DlyGen2-Evt-Trig1-SP</pv_name>
+          <pv_name>$(P)$(R)DlyGen2-Evt-Trig2-SP</pv_name>
+          <pv_name>$(P)$(R)DlyGen3-Evt-Trig0-SP</pv_name>
+          <pv_name>$(P)$(R)DlyGen3-Evt-Trig1-SP</pv_name>
+          <pv_name>$(P)$(R)DlyGen3-Evt-Trig2-SP</pv_name>
+          <pv_name>$(P)$(R)DlyGen4-Evt-Trig0-SP</pv_name>
+          <pv_name>$(P)$(R)DlyGen4-Evt-Trig1-SP</pv_name>
+          <pv_name>$(P)$(R)DlyGen4-Evt-Trig2-SP</pv_name>
+          <pv_name>$(P)$(R)DlyGen5-Evt-Trig0-SP</pv_name>
+          <pv_name>$(P)$(R)DlyGen5-Evt-Trig1-SP</pv_name>
+          <pv_name>$(P)$(R)DlyGen5-Evt-Trig2-SP</pv_name>
+          <pv_name>$(P)$(R)DlyGen6-Evt-Trig0-SP</pv_name>
+          <pv_name>$(P)$(R)DlyGen6-Evt-Trig1-SP</pv_name>
+          <pv_name>$(P)$(R)DlyGen6-Evt-Trig2-SP</pv_name>
+          <pv_name>$(P)$(R)DlyGen7-Evt-Trig0-SP</pv_name>
+          <pv_name>$(P)$(R)DlyGen7-Evt-Trig1-SP</pv_name>
+          <pv_name>$(P)$(R)DlyGen7-Evt-Trig2-SP</pv_name>
+          <pv_name>$(P)$(R)DlyGen8-Evt-Trig0-SP</pv_name>
+          <pv_name>$(P)$(R)DlyGen8-Evt-Trig1-SP</pv_name>
+          <pv_name>$(P)$(R)DlyGen8-Evt-Trig2-SP</pv_name>
+          <pv_name>$(P)$(R)DlyGen9-Evt-Trig0-SP</pv_name>
+          <pv_name>$(P)$(R)DlyGen9-Evt-Trig1-SP</pv_name>
+          <pv_name>$(P)$(R)DlyGen9-Evt-Trig2-SP</pv_name>
         </script>
       </scripts>
       <border_width>5</border_width>
@@ -730,7 +600,7 @@ else:
       <file>_evroutput.bob</file>
       <x>9</x>
       <y>201</y>
-      <width>540</width>
+      <width>480</width>
       <height>50</height>
       <resize>2</resize>
       <scripts>
@@ -794,37 +664,37 @@ else:
 	widget.setPropertyValue('border_color', colorCurrent)
 	widget.setPropertyValue('border_width', 0)
 ]]></text>
-          <pv_name>$(P)$(R):Out$(O)-Src-RB</pv_name>
-          <pv_name>$(P)$(R):DlyGen0-Evt-Trig0-SP</pv_name>
-          <pv_name>$(P)$(R):DlyGen0-Evt-Trig1-SP</pv_name>
-          <pv_name>$(P)$(R):DlyGen0-Evt-Trig2-SP</pv_name>
-          <pv_name>$(P)$(R):DlyGen1-Evt-Trig0-SP</pv_name>
-          <pv_name>$(P)$(R):DlyGen1-Evt-Trig1-SP</pv_name>
-          <pv_name>$(P)$(R):DlyGen1-Evt-Trig2-SP</pv_name>
-          <pv_name>$(P)$(R):DlyGen2-Evt-Trig0-SP</pv_name>
-          <pv_name>$(P)$(R):DlyGen2-Evt-Trig1-SP</pv_name>
-          <pv_name>$(P)$(R):DlyGen2-Evt-Trig2-SP</pv_name>
-          <pv_name>$(P)$(R):DlyGen3-Evt-Trig0-SP</pv_name>
-          <pv_name>$(P)$(R):DlyGen3-Evt-Trig1-SP</pv_name>
-          <pv_name>$(P)$(R):DlyGen3-Evt-Trig2-SP</pv_name>
-          <pv_name>$(P)$(R):DlyGen4-Evt-Trig0-SP</pv_name>
-          <pv_name>$(P)$(R):DlyGen4-Evt-Trig1-SP</pv_name>
-          <pv_name>$(P)$(R):DlyGen4-Evt-Trig2-SP</pv_name>
-          <pv_name>$(P)$(R):DlyGen5-Evt-Trig0-SP</pv_name>
-          <pv_name>$(P)$(R):DlyGen5-Evt-Trig1-SP</pv_name>
-          <pv_name>$(P)$(R):DlyGen5-Evt-Trig2-SP</pv_name>
-          <pv_name>$(P)$(R):DlyGen6-Evt-Trig0-SP</pv_name>
-          <pv_name>$(P)$(R):DlyGen6-Evt-Trig1-SP</pv_name>
-          <pv_name>$(P)$(R):DlyGen6-Evt-Trig2-SP</pv_name>
-          <pv_name>$(P)$(R):DlyGen7-Evt-Trig0-SP</pv_name>
-          <pv_name>$(P)$(R):DlyGen7-Evt-Trig1-SP</pv_name>
-          <pv_name>$(P)$(R):DlyGen7-Evt-Trig2-SP</pv_name>
-          <pv_name>$(P)$(R):DlyGen8-Evt-Trig0-SP</pv_name>
-          <pv_name>$(P)$(R):DlyGen8-Evt-Trig1-SP</pv_name>
-          <pv_name>$(P)$(R):DlyGen8-Evt-Trig2-SP</pv_name>
-          <pv_name>$(P)$(R):DlyGen9-Evt-Trig0-SP</pv_name>
-          <pv_name>$(P)$(R):DlyGen9-Evt-Trig1-SP</pv_name>
-          <pv_name>$(P)$(R):DlyGen9-Evt-Trig2-SP</pv_name>
+          <pv_name>$(P)$(R)Out$(O)-Src-RB</pv_name>
+          <pv_name>$(P)$(R)DlyGen0-Evt-Trig0-SP</pv_name>
+          <pv_name>$(P)$(R)DlyGen0-Evt-Trig1-SP</pv_name>
+          <pv_name>$(P)$(R)DlyGen0-Evt-Trig2-SP</pv_name>
+          <pv_name>$(P)$(R)DlyGen1-Evt-Trig0-SP</pv_name>
+          <pv_name>$(P)$(R)DlyGen1-Evt-Trig1-SP</pv_name>
+          <pv_name>$(P)$(R)DlyGen1-Evt-Trig2-SP</pv_name>
+          <pv_name>$(P)$(R)DlyGen2-Evt-Trig0-SP</pv_name>
+          <pv_name>$(P)$(R)DlyGen2-Evt-Trig1-SP</pv_name>
+          <pv_name>$(P)$(R)DlyGen2-Evt-Trig2-SP</pv_name>
+          <pv_name>$(P)$(R)DlyGen3-Evt-Trig0-SP</pv_name>
+          <pv_name>$(P)$(R)DlyGen3-Evt-Trig1-SP</pv_name>
+          <pv_name>$(P)$(R)DlyGen3-Evt-Trig2-SP</pv_name>
+          <pv_name>$(P)$(R)DlyGen4-Evt-Trig0-SP</pv_name>
+          <pv_name>$(P)$(R)DlyGen4-Evt-Trig1-SP</pv_name>
+          <pv_name>$(P)$(R)DlyGen4-Evt-Trig2-SP</pv_name>
+          <pv_name>$(P)$(R)DlyGen5-Evt-Trig0-SP</pv_name>
+          <pv_name>$(P)$(R)DlyGen5-Evt-Trig1-SP</pv_name>
+          <pv_name>$(P)$(R)DlyGen5-Evt-Trig2-SP</pv_name>
+          <pv_name>$(P)$(R)DlyGen6-Evt-Trig0-SP</pv_name>
+          <pv_name>$(P)$(R)DlyGen6-Evt-Trig1-SP</pv_name>
+          <pv_name>$(P)$(R)DlyGen6-Evt-Trig2-SP</pv_name>
+          <pv_name>$(P)$(R)DlyGen7-Evt-Trig0-SP</pv_name>
+          <pv_name>$(P)$(R)DlyGen7-Evt-Trig1-SP</pv_name>
+          <pv_name>$(P)$(R)DlyGen7-Evt-Trig2-SP</pv_name>
+          <pv_name>$(P)$(R)DlyGen8-Evt-Trig0-SP</pv_name>
+          <pv_name>$(P)$(R)DlyGen8-Evt-Trig1-SP</pv_name>
+          <pv_name>$(P)$(R)DlyGen8-Evt-Trig2-SP</pv_name>
+          <pv_name>$(P)$(R)DlyGen9-Evt-Trig0-SP</pv_name>
+          <pv_name>$(P)$(R)DlyGen9-Evt-Trig1-SP</pv_name>
+          <pv_name>$(P)$(R)DlyGen9-Evt-Trig2-SP</pv_name>
         </script>
       </scripts>
       <border_width>5</border_width>
@@ -836,9 +706,9 @@ else:
   </widget>
   <widget type="group" version="2.0.0">
     <name>Backplane Outputs</name>
-    <x>670</x>
-    <y>450</y>
-    <width>560</width>
+    <x>706</x>
+    <y>460</y>
+    <width>509</width>
     <height>520</height>
     <style>1</style>
     <font>
@@ -858,7 +728,7 @@ else:
       <file>_evroutput.bob</file>
       <x>9</x>
       <y>19</y>
-      <width>540</width>
+      <width>480</width>
       <height>50</height>
       <resize>2</resize>
       <scripts>
@@ -922,37 +792,37 @@ else:
 	widget.setPropertyValue('border_color', colorCurrent)
 	widget.setPropertyValue('border_width', 0)
 ]]></text>
-          <pv_name>$(P)$(R):Out$(O)-Src-RB</pv_name>
-          <pv_name>$(P)$(R):DlyGen0-Evt-Trig0-SP</pv_name>
-          <pv_name>$(P)$(R):DlyGen0-Evt-Trig1-SP</pv_name>
-          <pv_name>$(P)$(R):DlyGen0-Evt-Trig2-SP</pv_name>
-          <pv_name>$(P)$(R):DlyGen1-Evt-Trig0-SP</pv_name>
-          <pv_name>$(P)$(R):DlyGen1-Evt-Trig1-SP</pv_name>
-          <pv_name>$(P)$(R):DlyGen1-Evt-Trig2-SP</pv_name>
-          <pv_name>$(P)$(R):DlyGen2-Evt-Trig0-SP</pv_name>
-          <pv_name>$(P)$(R):DlyGen2-Evt-Trig1-SP</pv_name>
-          <pv_name>$(P)$(R):DlyGen2-Evt-Trig2-SP</pv_name>
-          <pv_name>$(P)$(R):DlyGen3-Evt-Trig0-SP</pv_name>
-          <pv_name>$(P)$(R):DlyGen3-Evt-Trig1-SP</pv_name>
-          <pv_name>$(P)$(R):DlyGen3-Evt-Trig2-SP</pv_name>
-          <pv_name>$(P)$(R):DlyGen4-Evt-Trig0-SP</pv_name>
-          <pv_name>$(P)$(R):DlyGen4-Evt-Trig1-SP</pv_name>
-          <pv_name>$(P)$(R):DlyGen4-Evt-Trig2-SP</pv_name>
-          <pv_name>$(P)$(R):DlyGen5-Evt-Trig0-SP</pv_name>
-          <pv_name>$(P)$(R):DlyGen5-Evt-Trig1-SP</pv_name>
-          <pv_name>$(P)$(R):DlyGen5-Evt-Trig2-SP</pv_name>
-          <pv_name>$(P)$(R):DlyGen6-Evt-Trig0-SP</pv_name>
-          <pv_name>$(P)$(R):DlyGen6-Evt-Trig1-SP</pv_name>
-          <pv_name>$(P)$(R):DlyGen6-Evt-Trig2-SP</pv_name>
-          <pv_name>$(P)$(R):DlyGen7-Evt-Trig0-SP</pv_name>
-          <pv_name>$(P)$(R):DlyGen7-Evt-Trig1-SP</pv_name>
-          <pv_name>$(P)$(R):DlyGen7-Evt-Trig2-SP</pv_name>
-          <pv_name>$(P)$(R):DlyGen8-Evt-Trig0-SP</pv_name>
-          <pv_name>$(P)$(R):DlyGen8-Evt-Trig1-SP</pv_name>
-          <pv_name>$(P)$(R):DlyGen8-Evt-Trig2-SP</pv_name>
-          <pv_name>$(P)$(R):DlyGen9-Evt-Trig0-SP</pv_name>
-          <pv_name>$(P)$(R):DlyGen9-Evt-Trig1-SP</pv_name>
-          <pv_name>$(P)$(R):DlyGen9-Evt-Trig2-SP</pv_name>
+          <pv_name>$(P)$(R)Out$(O)-Src-RB</pv_name>
+          <pv_name>$(P)$(R)DlyGen0-Evt-Trig0-SP</pv_name>
+          <pv_name>$(P)$(R)DlyGen0-Evt-Trig1-SP</pv_name>
+          <pv_name>$(P)$(R)DlyGen0-Evt-Trig2-SP</pv_name>
+          <pv_name>$(P)$(R)DlyGen1-Evt-Trig0-SP</pv_name>
+          <pv_name>$(P)$(R)DlyGen1-Evt-Trig1-SP</pv_name>
+          <pv_name>$(P)$(R)DlyGen1-Evt-Trig2-SP</pv_name>
+          <pv_name>$(P)$(R)DlyGen2-Evt-Trig0-SP</pv_name>
+          <pv_name>$(P)$(R)DlyGen2-Evt-Trig1-SP</pv_name>
+          <pv_name>$(P)$(R)DlyGen2-Evt-Trig2-SP</pv_name>
+          <pv_name>$(P)$(R)DlyGen3-Evt-Trig0-SP</pv_name>
+          <pv_name>$(P)$(R)DlyGen3-Evt-Trig1-SP</pv_name>
+          <pv_name>$(P)$(R)DlyGen3-Evt-Trig2-SP</pv_name>
+          <pv_name>$(P)$(R)DlyGen4-Evt-Trig0-SP</pv_name>
+          <pv_name>$(P)$(R)DlyGen4-Evt-Trig1-SP</pv_name>
+          <pv_name>$(P)$(R)DlyGen4-Evt-Trig2-SP</pv_name>
+          <pv_name>$(P)$(R)DlyGen5-Evt-Trig0-SP</pv_name>
+          <pv_name>$(P)$(R)DlyGen5-Evt-Trig1-SP</pv_name>
+          <pv_name>$(P)$(R)DlyGen5-Evt-Trig2-SP</pv_name>
+          <pv_name>$(P)$(R)DlyGen6-Evt-Trig0-SP</pv_name>
+          <pv_name>$(P)$(R)DlyGen6-Evt-Trig1-SP</pv_name>
+          <pv_name>$(P)$(R)DlyGen6-Evt-Trig2-SP</pv_name>
+          <pv_name>$(P)$(R)DlyGen7-Evt-Trig0-SP</pv_name>
+          <pv_name>$(P)$(R)DlyGen7-Evt-Trig1-SP</pv_name>
+          <pv_name>$(P)$(R)DlyGen7-Evt-Trig2-SP</pv_name>
+          <pv_name>$(P)$(R)DlyGen8-Evt-Trig0-SP</pv_name>
+          <pv_name>$(P)$(R)DlyGen8-Evt-Trig1-SP</pv_name>
+          <pv_name>$(P)$(R)DlyGen8-Evt-Trig2-SP</pv_name>
+          <pv_name>$(P)$(R)DlyGen9-Evt-Trig0-SP</pv_name>
+          <pv_name>$(P)$(R)DlyGen9-Evt-Trig1-SP</pv_name>
+          <pv_name>$(P)$(R)DlyGen9-Evt-Trig2-SP</pv_name>
         </script>
       </scripts>
       <border_width>5</border_width>
@@ -969,7 +839,7 @@ else:
       <file>_evroutput.bob</file>
       <x>9</x>
       <y>79</y>
-      <width>540</width>
+      <width>480</width>
       <height>50</height>
       <resize>2</resize>
       <scripts>
@@ -1033,37 +903,37 @@ else:
 	widget.setPropertyValue('border_color', colorCurrent)
 	widget.setPropertyValue('border_width', 0)
 ]]></text>
-          <pv_name>$(P)$(R):Out$(O)-Src-RB</pv_name>
-          <pv_name>$(P)$(R):DlyGen0-Evt-Trig0-SP</pv_name>
-          <pv_name>$(P)$(R):DlyGen0-Evt-Trig1-SP</pv_name>
-          <pv_name>$(P)$(R):DlyGen0-Evt-Trig2-SP</pv_name>
-          <pv_name>$(P)$(R):DlyGen1-Evt-Trig0-SP</pv_name>
-          <pv_name>$(P)$(R):DlyGen1-Evt-Trig1-SP</pv_name>
-          <pv_name>$(P)$(R):DlyGen1-Evt-Trig2-SP</pv_name>
-          <pv_name>$(P)$(R):DlyGen2-Evt-Trig0-SP</pv_name>
-          <pv_name>$(P)$(R):DlyGen2-Evt-Trig1-SP</pv_name>
-          <pv_name>$(P)$(R):DlyGen2-Evt-Trig2-SP</pv_name>
-          <pv_name>$(P)$(R):DlyGen3-Evt-Trig0-SP</pv_name>
-          <pv_name>$(P)$(R):DlyGen3-Evt-Trig1-SP</pv_name>
-          <pv_name>$(P)$(R):DlyGen3-Evt-Trig2-SP</pv_name>
-          <pv_name>$(P)$(R):DlyGen4-Evt-Trig0-SP</pv_name>
-          <pv_name>$(P)$(R):DlyGen4-Evt-Trig1-SP</pv_name>
-          <pv_name>$(P)$(R):DlyGen4-Evt-Trig2-SP</pv_name>
-          <pv_name>$(P)$(R):DlyGen5-Evt-Trig0-SP</pv_name>
-          <pv_name>$(P)$(R):DlyGen5-Evt-Trig1-SP</pv_name>
-          <pv_name>$(P)$(R):DlyGen5-Evt-Trig2-SP</pv_name>
-          <pv_name>$(P)$(R):DlyGen6-Evt-Trig0-SP</pv_name>
-          <pv_name>$(P)$(R):DlyGen6-Evt-Trig1-SP</pv_name>
-          <pv_name>$(P)$(R):DlyGen6-Evt-Trig2-SP</pv_name>
-          <pv_name>$(P)$(R):DlyGen7-Evt-Trig0-SP</pv_name>
-          <pv_name>$(P)$(R):DlyGen7-Evt-Trig1-SP</pv_name>
-          <pv_name>$(P)$(R):DlyGen7-Evt-Trig2-SP</pv_name>
-          <pv_name>$(P)$(R):DlyGen8-Evt-Trig0-SP</pv_name>
-          <pv_name>$(P)$(R):DlyGen8-Evt-Trig1-SP</pv_name>
-          <pv_name>$(P)$(R):DlyGen8-Evt-Trig2-SP</pv_name>
-          <pv_name>$(P)$(R):DlyGen9-Evt-Trig0-SP</pv_name>
-          <pv_name>$(P)$(R):DlyGen9-Evt-Trig1-SP</pv_name>
-          <pv_name>$(P)$(R):DlyGen9-Evt-Trig2-SP</pv_name>
+          <pv_name>$(P)$(R)Out$(O)-Src-RB</pv_name>
+          <pv_name>$(P)$(R)DlyGen0-Evt-Trig0-SP</pv_name>
+          <pv_name>$(P)$(R)DlyGen0-Evt-Trig1-SP</pv_name>
+          <pv_name>$(P)$(R)DlyGen0-Evt-Trig2-SP</pv_name>
+          <pv_name>$(P)$(R)DlyGen1-Evt-Trig0-SP</pv_name>
+          <pv_name>$(P)$(R)DlyGen1-Evt-Trig1-SP</pv_name>
+          <pv_name>$(P)$(R)DlyGen1-Evt-Trig2-SP</pv_name>
+          <pv_name>$(P)$(R)DlyGen2-Evt-Trig0-SP</pv_name>
+          <pv_name>$(P)$(R)DlyGen2-Evt-Trig1-SP</pv_name>
+          <pv_name>$(P)$(R)DlyGen2-Evt-Trig2-SP</pv_name>
+          <pv_name>$(P)$(R)DlyGen3-Evt-Trig0-SP</pv_name>
+          <pv_name>$(P)$(R)DlyGen3-Evt-Trig1-SP</pv_name>
+          <pv_name>$(P)$(R)DlyGen3-Evt-Trig2-SP</pv_name>
+          <pv_name>$(P)$(R)DlyGen4-Evt-Trig0-SP</pv_name>
+          <pv_name>$(P)$(R)DlyGen4-Evt-Trig1-SP</pv_name>
+          <pv_name>$(P)$(R)DlyGen4-Evt-Trig2-SP</pv_name>
+          <pv_name>$(P)$(R)DlyGen5-Evt-Trig0-SP</pv_name>
+          <pv_name>$(P)$(R)DlyGen5-Evt-Trig1-SP</pv_name>
+          <pv_name>$(P)$(R)DlyGen5-Evt-Trig2-SP</pv_name>
+          <pv_name>$(P)$(R)DlyGen6-Evt-Trig0-SP</pv_name>
+          <pv_name>$(P)$(R)DlyGen6-Evt-Trig1-SP</pv_name>
+          <pv_name>$(P)$(R)DlyGen6-Evt-Trig2-SP</pv_name>
+          <pv_name>$(P)$(R)DlyGen7-Evt-Trig0-SP</pv_name>
+          <pv_name>$(P)$(R)DlyGen7-Evt-Trig1-SP</pv_name>
+          <pv_name>$(P)$(R)DlyGen7-Evt-Trig2-SP</pv_name>
+          <pv_name>$(P)$(R)DlyGen8-Evt-Trig0-SP</pv_name>
+          <pv_name>$(P)$(R)DlyGen8-Evt-Trig1-SP</pv_name>
+          <pv_name>$(P)$(R)DlyGen8-Evt-Trig2-SP</pv_name>
+          <pv_name>$(P)$(R)DlyGen9-Evt-Trig0-SP</pv_name>
+          <pv_name>$(P)$(R)DlyGen9-Evt-Trig1-SP</pv_name>
+          <pv_name>$(P)$(R)DlyGen9-Evt-Trig2-SP</pv_name>
         </script>
       </scripts>
       <border_width>5</border_width>
@@ -1080,7 +950,7 @@ else:
       <file>_evroutput.bob</file>
       <x>9</x>
       <y>138</y>
-      <width>540</width>
+      <width>480</width>
       <height>50</height>
       <resize>2</resize>
       <scripts>
@@ -1144,37 +1014,37 @@ else:
 	widget.setPropertyValue('border_color', colorCurrent)
 	widget.setPropertyValue('border_width', 0)
 ]]></text>
-          <pv_name>$(P)$(R):Out$(O)-Src-RB</pv_name>
-          <pv_name>$(P)$(R):DlyGen0-Evt-Trig0-SP</pv_name>
-          <pv_name>$(P)$(R):DlyGen0-Evt-Trig1-SP</pv_name>
-          <pv_name>$(P)$(R):DlyGen0-Evt-Trig2-SP</pv_name>
-          <pv_name>$(P)$(R):DlyGen1-Evt-Trig0-SP</pv_name>
-          <pv_name>$(P)$(R):DlyGen1-Evt-Trig1-SP</pv_name>
-          <pv_name>$(P)$(R):DlyGen1-Evt-Trig2-SP</pv_name>
-          <pv_name>$(P)$(R):DlyGen2-Evt-Trig0-SP</pv_name>
-          <pv_name>$(P)$(R):DlyGen2-Evt-Trig1-SP</pv_name>
-          <pv_name>$(P)$(R):DlyGen2-Evt-Trig2-SP</pv_name>
-          <pv_name>$(P)$(R):DlyGen3-Evt-Trig0-SP</pv_name>
-          <pv_name>$(P)$(R):DlyGen3-Evt-Trig1-SP</pv_name>
-          <pv_name>$(P)$(R):DlyGen3-Evt-Trig2-SP</pv_name>
-          <pv_name>$(P)$(R):DlyGen4-Evt-Trig0-SP</pv_name>
-          <pv_name>$(P)$(R):DlyGen4-Evt-Trig1-SP</pv_name>
-          <pv_name>$(P)$(R):DlyGen4-Evt-Trig2-SP</pv_name>
-          <pv_name>$(P)$(R):DlyGen5-Evt-Trig0-SP</pv_name>
-          <pv_name>$(P)$(R):DlyGen5-Evt-Trig1-SP</pv_name>
-          <pv_name>$(P)$(R):DlyGen5-Evt-Trig2-SP</pv_name>
-          <pv_name>$(P)$(R):DlyGen6-Evt-Trig0-SP</pv_name>
-          <pv_name>$(P)$(R):DlyGen6-Evt-Trig1-SP</pv_name>
-          <pv_name>$(P)$(R):DlyGen6-Evt-Trig2-SP</pv_name>
-          <pv_name>$(P)$(R):DlyGen7-Evt-Trig0-SP</pv_name>
-          <pv_name>$(P)$(R):DlyGen7-Evt-Trig1-SP</pv_name>
-          <pv_name>$(P)$(R):DlyGen7-Evt-Trig2-SP</pv_name>
-          <pv_name>$(P)$(R):DlyGen8-Evt-Trig0-SP</pv_name>
-          <pv_name>$(P)$(R):DlyGen8-Evt-Trig1-SP</pv_name>
-          <pv_name>$(P)$(R):DlyGen8-Evt-Trig2-SP</pv_name>
-          <pv_name>$(P)$(R):DlyGen9-Evt-Trig0-SP</pv_name>
-          <pv_name>$(P)$(R):DlyGen9-Evt-Trig1-SP</pv_name>
-          <pv_name>$(P)$(R):DlyGen9-Evt-Trig2-SP</pv_name>
+          <pv_name>$(P)$(R)Out$(O)-Src-RB</pv_name>
+          <pv_name>$(P)$(R)DlyGen0-Evt-Trig0-SP</pv_name>
+          <pv_name>$(P)$(R)DlyGen0-Evt-Trig1-SP</pv_name>
+          <pv_name>$(P)$(R)DlyGen0-Evt-Trig2-SP</pv_name>
+          <pv_name>$(P)$(R)DlyGen1-Evt-Trig0-SP</pv_name>
+          <pv_name>$(P)$(R)DlyGen1-Evt-Trig1-SP</pv_name>
+          <pv_name>$(P)$(R)DlyGen1-Evt-Trig2-SP</pv_name>
+          <pv_name>$(P)$(R)DlyGen2-Evt-Trig0-SP</pv_name>
+          <pv_name>$(P)$(R)DlyGen2-Evt-Trig1-SP</pv_name>
+          <pv_name>$(P)$(R)DlyGen2-Evt-Trig2-SP</pv_name>
+          <pv_name>$(P)$(R)DlyGen3-Evt-Trig0-SP</pv_name>
+          <pv_name>$(P)$(R)DlyGen3-Evt-Trig1-SP</pv_name>
+          <pv_name>$(P)$(R)DlyGen3-Evt-Trig2-SP</pv_name>
+          <pv_name>$(P)$(R)DlyGen4-Evt-Trig0-SP</pv_name>
+          <pv_name>$(P)$(R)DlyGen4-Evt-Trig1-SP</pv_name>
+          <pv_name>$(P)$(R)DlyGen4-Evt-Trig2-SP</pv_name>
+          <pv_name>$(P)$(R)DlyGen5-Evt-Trig0-SP</pv_name>
+          <pv_name>$(P)$(R)DlyGen5-Evt-Trig1-SP</pv_name>
+          <pv_name>$(P)$(R)DlyGen5-Evt-Trig2-SP</pv_name>
+          <pv_name>$(P)$(R)DlyGen6-Evt-Trig0-SP</pv_name>
+          <pv_name>$(P)$(R)DlyGen6-Evt-Trig1-SP</pv_name>
+          <pv_name>$(P)$(R)DlyGen6-Evt-Trig2-SP</pv_name>
+          <pv_name>$(P)$(R)DlyGen7-Evt-Trig0-SP</pv_name>
+          <pv_name>$(P)$(R)DlyGen7-Evt-Trig1-SP</pv_name>
+          <pv_name>$(P)$(R)DlyGen7-Evt-Trig2-SP</pv_name>
+          <pv_name>$(P)$(R)DlyGen8-Evt-Trig0-SP</pv_name>
+          <pv_name>$(P)$(R)DlyGen8-Evt-Trig1-SP</pv_name>
+          <pv_name>$(P)$(R)DlyGen8-Evt-Trig2-SP</pv_name>
+          <pv_name>$(P)$(R)DlyGen9-Evt-Trig0-SP</pv_name>
+          <pv_name>$(P)$(R)DlyGen9-Evt-Trig1-SP</pv_name>
+          <pv_name>$(P)$(R)DlyGen9-Evt-Trig2-SP</pv_name>
         </script>
       </scripts>
       <border_width>5</border_width>
@@ -1191,7 +1061,7 @@ else:
       <file>_evroutput.bob</file>
       <x>9</x>
       <y>198</y>
-      <width>540</width>
+      <width>480</width>
       <height>50</height>
       <resize>2</resize>
       <scripts>
@@ -1255,37 +1125,37 @@ else:
 	widget.setPropertyValue('border_color', colorCurrent)
 	widget.setPropertyValue('border_width', 0)
 ]]></text>
-          <pv_name>$(P)$(R):Out$(O)-Src-RB</pv_name>
-          <pv_name>$(P)$(R):DlyGen0-Evt-Trig0-SP</pv_name>
-          <pv_name>$(P)$(R):DlyGen0-Evt-Trig1-SP</pv_name>
-          <pv_name>$(P)$(R):DlyGen0-Evt-Trig2-SP</pv_name>
-          <pv_name>$(P)$(R):DlyGen1-Evt-Trig0-SP</pv_name>
-          <pv_name>$(P)$(R):DlyGen1-Evt-Trig1-SP</pv_name>
-          <pv_name>$(P)$(R):DlyGen1-Evt-Trig2-SP</pv_name>
-          <pv_name>$(P)$(R):DlyGen2-Evt-Trig0-SP</pv_name>
-          <pv_name>$(P)$(R):DlyGen2-Evt-Trig1-SP</pv_name>
-          <pv_name>$(P)$(R):DlyGen2-Evt-Trig2-SP</pv_name>
-          <pv_name>$(P)$(R):DlyGen3-Evt-Trig0-SP</pv_name>
-          <pv_name>$(P)$(R):DlyGen3-Evt-Trig1-SP</pv_name>
-          <pv_name>$(P)$(R):DlyGen3-Evt-Trig2-SP</pv_name>
-          <pv_name>$(P)$(R):DlyGen4-Evt-Trig0-SP</pv_name>
-          <pv_name>$(P)$(R):DlyGen4-Evt-Trig1-SP</pv_name>
-          <pv_name>$(P)$(R):DlyGen4-Evt-Trig2-SP</pv_name>
-          <pv_name>$(P)$(R):DlyGen5-Evt-Trig0-SP</pv_name>
-          <pv_name>$(P)$(R):DlyGen5-Evt-Trig1-SP</pv_name>
-          <pv_name>$(P)$(R):DlyGen5-Evt-Trig2-SP</pv_name>
-          <pv_name>$(P)$(R):DlyGen6-Evt-Trig0-SP</pv_name>
-          <pv_name>$(P)$(R):DlyGen6-Evt-Trig1-SP</pv_name>
-          <pv_name>$(P)$(R):DlyGen6-Evt-Trig2-SP</pv_name>
-          <pv_name>$(P)$(R):DlyGen7-Evt-Trig0-SP</pv_name>
-          <pv_name>$(P)$(R):DlyGen7-Evt-Trig1-SP</pv_name>
-          <pv_name>$(P)$(R):DlyGen7-Evt-Trig2-SP</pv_name>
-          <pv_name>$(P)$(R):DlyGen8-Evt-Trig0-SP</pv_name>
-          <pv_name>$(P)$(R):DlyGen8-Evt-Trig1-SP</pv_name>
-          <pv_name>$(P)$(R):DlyGen8-Evt-Trig2-SP</pv_name>
-          <pv_name>$(P)$(R):DlyGen9-Evt-Trig0-SP</pv_name>
-          <pv_name>$(P)$(R):DlyGen9-Evt-Trig1-SP</pv_name>
-          <pv_name>$(P)$(R):DlyGen9-Evt-Trig2-SP</pv_name>
+          <pv_name>$(P)$(R)Out$(O)-Src-RB</pv_name>
+          <pv_name>$(P)$(R)DlyGen0-Evt-Trig0-SP</pv_name>
+          <pv_name>$(P)$(R)DlyGen0-Evt-Trig1-SP</pv_name>
+          <pv_name>$(P)$(R)DlyGen0-Evt-Trig2-SP</pv_name>
+          <pv_name>$(P)$(R)DlyGen1-Evt-Trig0-SP</pv_name>
+          <pv_name>$(P)$(R)DlyGen1-Evt-Trig1-SP</pv_name>
+          <pv_name>$(P)$(R)DlyGen1-Evt-Trig2-SP</pv_name>
+          <pv_name>$(P)$(R)DlyGen2-Evt-Trig0-SP</pv_name>
+          <pv_name>$(P)$(R)DlyGen2-Evt-Trig1-SP</pv_name>
+          <pv_name>$(P)$(R)DlyGen2-Evt-Trig2-SP</pv_name>
+          <pv_name>$(P)$(R)DlyGen3-Evt-Trig0-SP</pv_name>
+          <pv_name>$(P)$(R)DlyGen3-Evt-Trig1-SP</pv_name>
+          <pv_name>$(P)$(R)DlyGen3-Evt-Trig2-SP</pv_name>
+          <pv_name>$(P)$(R)DlyGen4-Evt-Trig0-SP</pv_name>
+          <pv_name>$(P)$(R)DlyGen4-Evt-Trig1-SP</pv_name>
+          <pv_name>$(P)$(R)DlyGen4-Evt-Trig2-SP</pv_name>
+          <pv_name>$(P)$(R)DlyGen5-Evt-Trig0-SP</pv_name>
+          <pv_name>$(P)$(R)DlyGen5-Evt-Trig1-SP</pv_name>
+          <pv_name>$(P)$(R)DlyGen5-Evt-Trig2-SP</pv_name>
+          <pv_name>$(P)$(R)DlyGen6-Evt-Trig0-SP</pv_name>
+          <pv_name>$(P)$(R)DlyGen6-Evt-Trig1-SP</pv_name>
+          <pv_name>$(P)$(R)DlyGen6-Evt-Trig2-SP</pv_name>
+          <pv_name>$(P)$(R)DlyGen7-Evt-Trig0-SP</pv_name>
+          <pv_name>$(P)$(R)DlyGen7-Evt-Trig1-SP</pv_name>
+          <pv_name>$(P)$(R)DlyGen7-Evt-Trig2-SP</pv_name>
+          <pv_name>$(P)$(R)DlyGen8-Evt-Trig0-SP</pv_name>
+          <pv_name>$(P)$(R)DlyGen8-Evt-Trig1-SP</pv_name>
+          <pv_name>$(P)$(R)DlyGen8-Evt-Trig2-SP</pv_name>
+          <pv_name>$(P)$(R)DlyGen9-Evt-Trig0-SP</pv_name>
+          <pv_name>$(P)$(R)DlyGen9-Evt-Trig1-SP</pv_name>
+          <pv_name>$(P)$(R)DlyGen9-Evt-Trig2-SP</pv_name>
         </script>
       </scripts>
       <border_width>5</border_width>
@@ -1302,7 +1172,7 @@ else:
       <file>_evroutput.bob</file>
       <x>9</x>
       <y>258</y>
-      <width>540</width>
+      <width>480</width>
       <height>50</height>
       <resize>2</resize>
       <scripts>
@@ -1366,37 +1236,37 @@ else:
 	widget.setPropertyValue('border_color', colorCurrent)
 	widget.setPropertyValue('border_width', 0)
 ]]></text>
-          <pv_name>$(P)$(R):Out$(O)-Src-RB</pv_name>
-          <pv_name>$(P)$(R):DlyGen0-Evt-Trig0-SP</pv_name>
-          <pv_name>$(P)$(R):DlyGen0-Evt-Trig1-SP</pv_name>
-          <pv_name>$(P)$(R):DlyGen0-Evt-Trig2-SP</pv_name>
-          <pv_name>$(P)$(R):DlyGen1-Evt-Trig0-SP</pv_name>
-          <pv_name>$(P)$(R):DlyGen1-Evt-Trig1-SP</pv_name>
-          <pv_name>$(P)$(R):DlyGen1-Evt-Trig2-SP</pv_name>
-          <pv_name>$(P)$(R):DlyGen2-Evt-Trig0-SP</pv_name>
-          <pv_name>$(P)$(R):DlyGen2-Evt-Trig1-SP</pv_name>
-          <pv_name>$(P)$(R):DlyGen2-Evt-Trig2-SP</pv_name>
-          <pv_name>$(P)$(R):DlyGen3-Evt-Trig0-SP</pv_name>
-          <pv_name>$(P)$(R):DlyGen3-Evt-Trig1-SP</pv_name>
-          <pv_name>$(P)$(R):DlyGen3-Evt-Trig2-SP</pv_name>
-          <pv_name>$(P)$(R):DlyGen4-Evt-Trig0-SP</pv_name>
-          <pv_name>$(P)$(R):DlyGen4-Evt-Trig1-SP</pv_name>
-          <pv_name>$(P)$(R):DlyGen4-Evt-Trig2-SP</pv_name>
-          <pv_name>$(P)$(R):DlyGen5-Evt-Trig0-SP</pv_name>
-          <pv_name>$(P)$(R):DlyGen5-Evt-Trig1-SP</pv_name>
-          <pv_name>$(P)$(R):DlyGen5-Evt-Trig2-SP</pv_name>
-          <pv_name>$(P)$(R):DlyGen6-Evt-Trig0-SP</pv_name>
-          <pv_name>$(P)$(R):DlyGen6-Evt-Trig1-SP</pv_name>
-          <pv_name>$(P)$(R):DlyGen6-Evt-Trig2-SP</pv_name>
-          <pv_name>$(P)$(R):DlyGen7-Evt-Trig0-SP</pv_name>
-          <pv_name>$(P)$(R):DlyGen7-Evt-Trig1-SP</pv_name>
-          <pv_name>$(P)$(R):DlyGen7-Evt-Trig2-SP</pv_name>
-          <pv_name>$(P)$(R):DlyGen8-Evt-Trig0-SP</pv_name>
-          <pv_name>$(P)$(R):DlyGen8-Evt-Trig1-SP</pv_name>
-          <pv_name>$(P)$(R):DlyGen8-Evt-Trig2-SP</pv_name>
-          <pv_name>$(P)$(R):DlyGen9-Evt-Trig0-SP</pv_name>
-          <pv_name>$(P)$(R):DlyGen9-Evt-Trig1-SP</pv_name>
-          <pv_name>$(P)$(R):DlyGen9-Evt-Trig2-SP</pv_name>
+          <pv_name>$(P)$(R)Out$(O)-Src-RB</pv_name>
+          <pv_name>$(P)$(R)DlyGen0-Evt-Trig0-SP</pv_name>
+          <pv_name>$(P)$(R)DlyGen0-Evt-Trig1-SP</pv_name>
+          <pv_name>$(P)$(R)DlyGen0-Evt-Trig2-SP</pv_name>
+          <pv_name>$(P)$(R)DlyGen1-Evt-Trig0-SP</pv_name>
+          <pv_name>$(P)$(R)DlyGen1-Evt-Trig1-SP</pv_name>
+          <pv_name>$(P)$(R)DlyGen1-Evt-Trig2-SP</pv_name>
+          <pv_name>$(P)$(R)DlyGen2-Evt-Trig0-SP</pv_name>
+          <pv_name>$(P)$(R)DlyGen2-Evt-Trig1-SP</pv_name>
+          <pv_name>$(P)$(R)DlyGen2-Evt-Trig2-SP</pv_name>
+          <pv_name>$(P)$(R)DlyGen3-Evt-Trig0-SP</pv_name>
+          <pv_name>$(P)$(R)DlyGen3-Evt-Trig1-SP</pv_name>
+          <pv_name>$(P)$(R)DlyGen3-Evt-Trig2-SP</pv_name>
+          <pv_name>$(P)$(R)DlyGen4-Evt-Trig0-SP</pv_name>
+          <pv_name>$(P)$(R)DlyGen4-Evt-Trig1-SP</pv_name>
+          <pv_name>$(P)$(R)DlyGen4-Evt-Trig2-SP</pv_name>
+          <pv_name>$(P)$(R)DlyGen5-Evt-Trig0-SP</pv_name>
+          <pv_name>$(P)$(R)DlyGen5-Evt-Trig1-SP</pv_name>
+          <pv_name>$(P)$(R)DlyGen5-Evt-Trig2-SP</pv_name>
+          <pv_name>$(P)$(R)DlyGen6-Evt-Trig0-SP</pv_name>
+          <pv_name>$(P)$(R)DlyGen6-Evt-Trig1-SP</pv_name>
+          <pv_name>$(P)$(R)DlyGen6-Evt-Trig2-SP</pv_name>
+          <pv_name>$(P)$(R)DlyGen7-Evt-Trig0-SP</pv_name>
+          <pv_name>$(P)$(R)DlyGen7-Evt-Trig1-SP</pv_name>
+          <pv_name>$(P)$(R)DlyGen7-Evt-Trig2-SP</pv_name>
+          <pv_name>$(P)$(R)DlyGen8-Evt-Trig0-SP</pv_name>
+          <pv_name>$(P)$(R)DlyGen8-Evt-Trig1-SP</pv_name>
+          <pv_name>$(P)$(R)DlyGen8-Evt-Trig2-SP</pv_name>
+          <pv_name>$(P)$(R)DlyGen9-Evt-Trig0-SP</pv_name>
+          <pv_name>$(P)$(R)DlyGen9-Evt-Trig1-SP</pv_name>
+          <pv_name>$(P)$(R)DlyGen9-Evt-Trig2-SP</pv_name>
         </script>
       </scripts>
       <border_width>5</border_width>
@@ -1413,7 +1283,7 @@ else:
       <file>_evroutput.bob</file>
       <x>9</x>
       <y>318</y>
-      <width>540</width>
+      <width>480</width>
       <height>50</height>
       <resize>2</resize>
       <scripts>
@@ -1477,37 +1347,37 @@ else:
 	widget.setPropertyValue('border_color', colorCurrent)
 	widget.setPropertyValue('border_width', 0)
 ]]></text>
-          <pv_name>$(P)$(R):Out$(O)-Src-RB</pv_name>
-          <pv_name>$(P)$(R):DlyGen0-Evt-Trig0-SP</pv_name>
-          <pv_name>$(P)$(R):DlyGen0-Evt-Trig1-SP</pv_name>
-          <pv_name>$(P)$(R):DlyGen0-Evt-Trig2-SP</pv_name>
-          <pv_name>$(P)$(R):DlyGen1-Evt-Trig0-SP</pv_name>
-          <pv_name>$(P)$(R):DlyGen1-Evt-Trig1-SP</pv_name>
-          <pv_name>$(P)$(R):DlyGen1-Evt-Trig2-SP</pv_name>
-          <pv_name>$(P)$(R):DlyGen2-Evt-Trig0-SP</pv_name>
-          <pv_name>$(P)$(R):DlyGen2-Evt-Trig1-SP</pv_name>
-          <pv_name>$(P)$(R):DlyGen2-Evt-Trig2-SP</pv_name>
-          <pv_name>$(P)$(R):DlyGen3-Evt-Trig0-SP</pv_name>
-          <pv_name>$(P)$(R):DlyGen3-Evt-Trig1-SP</pv_name>
-          <pv_name>$(P)$(R):DlyGen3-Evt-Trig2-SP</pv_name>
-          <pv_name>$(P)$(R):DlyGen4-Evt-Trig0-SP</pv_name>
-          <pv_name>$(P)$(R):DlyGen4-Evt-Trig1-SP</pv_name>
-          <pv_name>$(P)$(R):DlyGen4-Evt-Trig2-SP</pv_name>
-          <pv_name>$(P)$(R):DlyGen5-Evt-Trig0-SP</pv_name>
-          <pv_name>$(P)$(R):DlyGen5-Evt-Trig1-SP</pv_name>
-          <pv_name>$(P)$(R):DlyGen5-Evt-Trig2-SP</pv_name>
-          <pv_name>$(P)$(R):DlyGen6-Evt-Trig0-SP</pv_name>
-          <pv_name>$(P)$(R):DlyGen6-Evt-Trig1-SP</pv_name>
-          <pv_name>$(P)$(R):DlyGen6-Evt-Trig2-SP</pv_name>
-          <pv_name>$(P)$(R):DlyGen7-Evt-Trig0-SP</pv_name>
-          <pv_name>$(P)$(R):DlyGen7-Evt-Trig1-SP</pv_name>
-          <pv_name>$(P)$(R):DlyGen7-Evt-Trig2-SP</pv_name>
-          <pv_name>$(P)$(R):DlyGen8-Evt-Trig0-SP</pv_name>
-          <pv_name>$(P)$(R):DlyGen8-Evt-Trig1-SP</pv_name>
-          <pv_name>$(P)$(R):DlyGen8-Evt-Trig2-SP</pv_name>
-          <pv_name>$(P)$(R):DlyGen9-Evt-Trig0-SP</pv_name>
-          <pv_name>$(P)$(R):DlyGen9-Evt-Trig1-SP</pv_name>
-          <pv_name>$(P)$(R):DlyGen9-Evt-Trig2-SP</pv_name>
+          <pv_name>$(P)$(R)Out$(O)-Src-RB</pv_name>
+          <pv_name>$(P)$(R)DlyGen0-Evt-Trig0-SP</pv_name>
+          <pv_name>$(P)$(R)DlyGen0-Evt-Trig1-SP</pv_name>
+          <pv_name>$(P)$(R)DlyGen0-Evt-Trig2-SP</pv_name>
+          <pv_name>$(P)$(R)DlyGen1-Evt-Trig0-SP</pv_name>
+          <pv_name>$(P)$(R)DlyGen1-Evt-Trig1-SP</pv_name>
+          <pv_name>$(P)$(R)DlyGen1-Evt-Trig2-SP</pv_name>
+          <pv_name>$(P)$(R)DlyGen2-Evt-Trig0-SP</pv_name>
+          <pv_name>$(P)$(R)DlyGen2-Evt-Trig1-SP</pv_name>
+          <pv_name>$(P)$(R)DlyGen2-Evt-Trig2-SP</pv_name>
+          <pv_name>$(P)$(R)DlyGen3-Evt-Trig0-SP</pv_name>
+          <pv_name>$(P)$(R)DlyGen3-Evt-Trig1-SP</pv_name>
+          <pv_name>$(P)$(R)DlyGen3-Evt-Trig2-SP</pv_name>
+          <pv_name>$(P)$(R)DlyGen4-Evt-Trig0-SP</pv_name>
+          <pv_name>$(P)$(R)DlyGen4-Evt-Trig1-SP</pv_name>
+          <pv_name>$(P)$(R)DlyGen4-Evt-Trig2-SP</pv_name>
+          <pv_name>$(P)$(R)DlyGen5-Evt-Trig0-SP</pv_name>
+          <pv_name>$(P)$(R)DlyGen5-Evt-Trig1-SP</pv_name>
+          <pv_name>$(P)$(R)DlyGen5-Evt-Trig2-SP</pv_name>
+          <pv_name>$(P)$(R)DlyGen6-Evt-Trig0-SP</pv_name>
+          <pv_name>$(P)$(R)DlyGen6-Evt-Trig1-SP</pv_name>
+          <pv_name>$(P)$(R)DlyGen6-Evt-Trig2-SP</pv_name>
+          <pv_name>$(P)$(R)DlyGen7-Evt-Trig0-SP</pv_name>
+          <pv_name>$(P)$(R)DlyGen7-Evt-Trig1-SP</pv_name>
+          <pv_name>$(P)$(R)DlyGen7-Evt-Trig2-SP</pv_name>
+          <pv_name>$(P)$(R)DlyGen8-Evt-Trig0-SP</pv_name>
+          <pv_name>$(P)$(R)DlyGen8-Evt-Trig1-SP</pv_name>
+          <pv_name>$(P)$(R)DlyGen8-Evt-Trig2-SP</pv_name>
+          <pv_name>$(P)$(R)DlyGen9-Evt-Trig0-SP</pv_name>
+          <pv_name>$(P)$(R)DlyGen9-Evt-Trig1-SP</pv_name>
+          <pv_name>$(P)$(R)DlyGen9-Evt-Trig2-SP</pv_name>
         </script>
       </scripts>
       <border_width>5</border_width>
@@ -1524,7 +1394,7 @@ else:
       <file>_evroutput.bob</file>
       <x>9</x>
       <y>377</y>
-      <width>540</width>
+      <width>480</width>
       <height>50</height>
       <resize>2</resize>
       <scripts>
@@ -1588,37 +1458,37 @@ else:
 	widget.setPropertyValue('border_color', colorCurrent)
 	widget.setPropertyValue('border_width', 0)
 ]]></text>
-          <pv_name>$(P)$(R):Out$(O)-Src-RB</pv_name>
-          <pv_name>$(P)$(R):DlyGen0-Evt-Trig0-SP</pv_name>
-          <pv_name>$(P)$(R):DlyGen0-Evt-Trig1-SP</pv_name>
-          <pv_name>$(P)$(R):DlyGen0-Evt-Trig2-SP</pv_name>
-          <pv_name>$(P)$(R):DlyGen1-Evt-Trig0-SP</pv_name>
-          <pv_name>$(P)$(R):DlyGen1-Evt-Trig1-SP</pv_name>
-          <pv_name>$(P)$(R):DlyGen1-Evt-Trig2-SP</pv_name>
-          <pv_name>$(P)$(R):DlyGen2-Evt-Trig0-SP</pv_name>
-          <pv_name>$(P)$(R):DlyGen2-Evt-Trig1-SP</pv_name>
-          <pv_name>$(P)$(R):DlyGen2-Evt-Trig2-SP</pv_name>
-          <pv_name>$(P)$(R):DlyGen3-Evt-Trig0-SP</pv_name>
-          <pv_name>$(P)$(R):DlyGen3-Evt-Trig1-SP</pv_name>
-          <pv_name>$(P)$(R):DlyGen3-Evt-Trig2-SP</pv_name>
-          <pv_name>$(P)$(R):DlyGen4-Evt-Trig0-SP</pv_name>
-          <pv_name>$(P)$(R):DlyGen4-Evt-Trig1-SP</pv_name>
-          <pv_name>$(P)$(R):DlyGen4-Evt-Trig2-SP</pv_name>
-          <pv_name>$(P)$(R):DlyGen5-Evt-Trig0-SP</pv_name>
-          <pv_name>$(P)$(R):DlyGen5-Evt-Trig1-SP</pv_name>
-          <pv_name>$(P)$(R):DlyGen5-Evt-Trig2-SP</pv_name>
-          <pv_name>$(P)$(R):DlyGen6-Evt-Trig0-SP</pv_name>
-          <pv_name>$(P)$(R):DlyGen6-Evt-Trig1-SP</pv_name>
-          <pv_name>$(P)$(R):DlyGen6-Evt-Trig2-SP</pv_name>
-          <pv_name>$(P)$(R):DlyGen7-Evt-Trig0-SP</pv_name>
-          <pv_name>$(P)$(R):DlyGen7-Evt-Trig1-SP</pv_name>
-          <pv_name>$(P)$(R):DlyGen7-Evt-Trig2-SP</pv_name>
-          <pv_name>$(P)$(R):DlyGen8-Evt-Trig0-SP</pv_name>
-          <pv_name>$(P)$(R):DlyGen8-Evt-Trig1-SP</pv_name>
-          <pv_name>$(P)$(R):DlyGen8-Evt-Trig2-SP</pv_name>
-          <pv_name>$(P)$(R):DlyGen9-Evt-Trig0-SP</pv_name>
-          <pv_name>$(P)$(R):DlyGen9-Evt-Trig1-SP</pv_name>
-          <pv_name>$(P)$(R):DlyGen9-Evt-Trig2-SP</pv_name>
+          <pv_name>$(P)$(R)Out$(O)-Src-RB</pv_name>
+          <pv_name>$(P)$(R)DlyGen0-Evt-Trig0-SP</pv_name>
+          <pv_name>$(P)$(R)DlyGen0-Evt-Trig1-SP</pv_name>
+          <pv_name>$(P)$(R)DlyGen0-Evt-Trig2-SP</pv_name>
+          <pv_name>$(P)$(R)DlyGen1-Evt-Trig0-SP</pv_name>
+          <pv_name>$(P)$(R)DlyGen1-Evt-Trig1-SP</pv_name>
+          <pv_name>$(P)$(R)DlyGen1-Evt-Trig2-SP</pv_name>
+          <pv_name>$(P)$(R)DlyGen2-Evt-Trig0-SP</pv_name>
+          <pv_name>$(P)$(R)DlyGen2-Evt-Trig1-SP</pv_name>
+          <pv_name>$(P)$(R)DlyGen2-Evt-Trig2-SP</pv_name>
+          <pv_name>$(P)$(R)DlyGen3-Evt-Trig0-SP</pv_name>
+          <pv_name>$(P)$(R)DlyGen3-Evt-Trig1-SP</pv_name>
+          <pv_name>$(P)$(R)DlyGen3-Evt-Trig2-SP</pv_name>
+          <pv_name>$(P)$(R)DlyGen4-Evt-Trig0-SP</pv_name>
+          <pv_name>$(P)$(R)DlyGen4-Evt-Trig1-SP</pv_name>
+          <pv_name>$(P)$(R)DlyGen4-Evt-Trig2-SP</pv_name>
+          <pv_name>$(P)$(R)DlyGen5-Evt-Trig0-SP</pv_name>
+          <pv_name>$(P)$(R)DlyGen5-Evt-Trig1-SP</pv_name>
+          <pv_name>$(P)$(R)DlyGen5-Evt-Trig2-SP</pv_name>
+          <pv_name>$(P)$(R)DlyGen6-Evt-Trig0-SP</pv_name>
+          <pv_name>$(P)$(R)DlyGen6-Evt-Trig1-SP</pv_name>
+          <pv_name>$(P)$(R)DlyGen6-Evt-Trig2-SP</pv_name>
+          <pv_name>$(P)$(R)DlyGen7-Evt-Trig0-SP</pv_name>
+          <pv_name>$(P)$(R)DlyGen7-Evt-Trig1-SP</pv_name>
+          <pv_name>$(P)$(R)DlyGen7-Evt-Trig2-SP</pv_name>
+          <pv_name>$(P)$(R)DlyGen8-Evt-Trig0-SP</pv_name>
+          <pv_name>$(P)$(R)DlyGen8-Evt-Trig1-SP</pv_name>
+          <pv_name>$(P)$(R)DlyGen8-Evt-Trig2-SP</pv_name>
+          <pv_name>$(P)$(R)DlyGen9-Evt-Trig0-SP</pv_name>
+          <pv_name>$(P)$(R)DlyGen9-Evt-Trig1-SP</pv_name>
+          <pv_name>$(P)$(R)DlyGen9-Evt-Trig2-SP</pv_name>
         </script>
       </scripts>
       <border_width>5</border_width>
@@ -1635,7 +1505,7 @@ else:
       <file>_evroutput.bob</file>
       <x>9</x>
       <y>437</y>
-      <width>540</width>
+      <width>480</width>
       <height>50</height>
       <resize>2</resize>
       <scripts>
@@ -1699,37 +1569,37 @@ else:
 	widget.setPropertyValue('border_color', colorCurrent)
 	widget.setPropertyValue('border_width', 0)
 ]]></text>
-          <pv_name>$(P)$(R):Out$(O)-Src-RB</pv_name>
-          <pv_name>$(P)$(R):DlyGen0-Evt-Trig0-SP</pv_name>
-          <pv_name>$(P)$(R):DlyGen0-Evt-Trig1-SP</pv_name>
-          <pv_name>$(P)$(R):DlyGen0-Evt-Trig2-SP</pv_name>
-          <pv_name>$(P)$(R):DlyGen1-Evt-Trig0-SP</pv_name>
-          <pv_name>$(P)$(R):DlyGen1-Evt-Trig1-SP</pv_name>
-          <pv_name>$(P)$(R):DlyGen1-Evt-Trig2-SP</pv_name>
-          <pv_name>$(P)$(R):DlyGen2-Evt-Trig0-SP</pv_name>
-          <pv_name>$(P)$(R):DlyGen2-Evt-Trig1-SP</pv_name>
-          <pv_name>$(P)$(R):DlyGen2-Evt-Trig2-SP</pv_name>
-          <pv_name>$(P)$(R):DlyGen3-Evt-Trig0-SP</pv_name>
-          <pv_name>$(P)$(R):DlyGen3-Evt-Trig1-SP</pv_name>
-          <pv_name>$(P)$(R):DlyGen3-Evt-Trig2-SP</pv_name>
-          <pv_name>$(P)$(R):DlyGen4-Evt-Trig0-SP</pv_name>
-          <pv_name>$(P)$(R):DlyGen4-Evt-Trig1-SP</pv_name>
-          <pv_name>$(P)$(R):DlyGen4-Evt-Trig2-SP</pv_name>
-          <pv_name>$(P)$(R):DlyGen5-Evt-Trig0-SP</pv_name>
-          <pv_name>$(P)$(R):DlyGen5-Evt-Trig1-SP</pv_name>
-          <pv_name>$(P)$(R):DlyGen5-Evt-Trig2-SP</pv_name>
-          <pv_name>$(P)$(R):DlyGen6-Evt-Trig0-SP</pv_name>
-          <pv_name>$(P)$(R):DlyGen6-Evt-Trig1-SP</pv_name>
-          <pv_name>$(P)$(R):DlyGen6-Evt-Trig2-SP</pv_name>
-          <pv_name>$(P)$(R):DlyGen7-Evt-Trig0-SP</pv_name>
-          <pv_name>$(P)$(R):DlyGen7-Evt-Trig1-SP</pv_name>
-          <pv_name>$(P)$(R):DlyGen7-Evt-Trig2-SP</pv_name>
-          <pv_name>$(P)$(R):DlyGen8-Evt-Trig0-SP</pv_name>
-          <pv_name>$(P)$(R):DlyGen8-Evt-Trig1-SP</pv_name>
-          <pv_name>$(P)$(R):DlyGen8-Evt-Trig2-SP</pv_name>
-          <pv_name>$(P)$(R):DlyGen9-Evt-Trig0-SP</pv_name>
-          <pv_name>$(P)$(R):DlyGen9-Evt-Trig1-SP</pv_name>
-          <pv_name>$(P)$(R):DlyGen9-Evt-Trig2-SP</pv_name>
+          <pv_name>$(P)$(R)Out$(O)-Src-RB</pv_name>
+          <pv_name>$(P)$(R)DlyGen0-Evt-Trig0-SP</pv_name>
+          <pv_name>$(P)$(R)DlyGen0-Evt-Trig1-SP</pv_name>
+          <pv_name>$(P)$(R)DlyGen0-Evt-Trig2-SP</pv_name>
+          <pv_name>$(P)$(R)DlyGen1-Evt-Trig0-SP</pv_name>
+          <pv_name>$(P)$(R)DlyGen1-Evt-Trig1-SP</pv_name>
+          <pv_name>$(P)$(R)DlyGen1-Evt-Trig2-SP</pv_name>
+          <pv_name>$(P)$(R)DlyGen2-Evt-Trig0-SP</pv_name>
+          <pv_name>$(P)$(R)DlyGen2-Evt-Trig1-SP</pv_name>
+          <pv_name>$(P)$(R)DlyGen2-Evt-Trig2-SP</pv_name>
+          <pv_name>$(P)$(R)DlyGen3-Evt-Trig0-SP</pv_name>
+          <pv_name>$(P)$(R)DlyGen3-Evt-Trig1-SP</pv_name>
+          <pv_name>$(P)$(R)DlyGen3-Evt-Trig2-SP</pv_name>
+          <pv_name>$(P)$(R)DlyGen4-Evt-Trig0-SP</pv_name>
+          <pv_name>$(P)$(R)DlyGen4-Evt-Trig1-SP</pv_name>
+          <pv_name>$(P)$(R)DlyGen4-Evt-Trig2-SP</pv_name>
+          <pv_name>$(P)$(R)DlyGen5-Evt-Trig0-SP</pv_name>
+          <pv_name>$(P)$(R)DlyGen5-Evt-Trig1-SP</pv_name>
+          <pv_name>$(P)$(R)DlyGen5-Evt-Trig2-SP</pv_name>
+          <pv_name>$(P)$(R)DlyGen6-Evt-Trig0-SP</pv_name>
+          <pv_name>$(P)$(R)DlyGen6-Evt-Trig1-SP</pv_name>
+          <pv_name>$(P)$(R)DlyGen6-Evt-Trig2-SP</pv_name>
+          <pv_name>$(P)$(R)DlyGen7-Evt-Trig0-SP</pv_name>
+          <pv_name>$(P)$(R)DlyGen7-Evt-Trig1-SP</pv_name>
+          <pv_name>$(P)$(R)DlyGen7-Evt-Trig2-SP</pv_name>
+          <pv_name>$(P)$(R)DlyGen8-Evt-Trig0-SP</pv_name>
+          <pv_name>$(P)$(R)DlyGen8-Evt-Trig1-SP</pv_name>
+          <pv_name>$(P)$(R)DlyGen8-Evt-Trig2-SP</pv_name>
+          <pv_name>$(P)$(R)DlyGen9-Evt-Trig0-SP</pv_name>
+          <pv_name>$(P)$(R)DlyGen9-Evt-Trig1-SP</pv_name>
+          <pv_name>$(P)$(R)DlyGen9-Evt-Trig2-SP</pv_name>
         </script>
       </scripts>
       <border_width>5</border_width>
@@ -1741,9 +1611,9 @@ else:
   </widget>
   <widget type="group" version="2.0.0">
     <name>Front-panel Inputs</name>
-    <x>670</x>
-    <y>980</y>
-    <width>560</width>
+    <x>10</x>
+    <y>820</y>
+    <width>680</width>
     <height>150</height>
     <style>1</style>
     <font>
@@ -1758,13 +1628,11 @@ else:
     <widget type="embedded" version="2.0.0">
       <name>Embedded Display_24</name>
       <macros>
-        <P>LAB-010:RFS-EVR-001</P>
         <Q>In0</Q>
-        <R></R>
       </macros>
       <file>_evrinput.bob</file>
-      <x>9</x>
-      <y>20</y>
+      <x>10</x>
+      <y>15</y>
       <width>540</width>
       <height>50</height>
       <resize>2</resize>
@@ -1772,9 +1640,7 @@ else:
     <widget type="embedded" version="2.0.0">
       <name>Embedded Display_25</name>
       <macros>
-        <P>LAB-010:RFS-EVR-001</P>
         <Q>In1</Q>
-        <R></R>
       </macros>
       <file>_evrinput.bob</file>
       <x>9</x>
@@ -1806,7 +1672,7 @@ else:
   </widget>
   <widget type="textupdate" version="2.0.0">
     <name>Text Update_1</name>
-    <pv_name>$(P)$(R):Ena-Sel</pv_name>
+    <pv_name>$(P)$(R)Ena-Sel</pv_name>
     <x>995</x>
     <y>50</y>
     <width>65</width>
@@ -1842,7 +1708,7 @@ else:
   </widget>
   <widget type="textupdate" version="2.0.0">
     <name>Text Update_2</name>
-    <pv_name>$(P)$(R):Link-Sts</pv_name>
+    <pv_name>$(P)$(R)Link-Sts</pv_name>
     <x>995</x>
     <y>71</y>
     <width>65</width>
@@ -1878,7 +1744,7 @@ else:
   </widget>
   <widget type="textupdate" version="2.0.0">
     <name>Text Update_3</name>
-    <pv_name>$(P)$(R):Pll-Sts</pv_name>
+    <pv_name>$(P)$(R)Pll-Sts</pv_name>
     <x>995</x>
     <y>92</y>
     <width>65</width>
@@ -1914,7 +1780,7 @@ else:
   </widget>
   <widget type="textupdate" version="2.0.0">
     <name>Text Update_6</name>
-    <pv_name>$(P)$(R):Time-Valid-Sts</pv_name>
+    <pv_name>$(P)$(R)Time-Valid-Sts</pv_name>
     <x>995</x>
     <y>113</y>
     <width>65</width>
@@ -1930,7 +1796,7 @@ else:
   </widget>
   <widget type="textentry" version="3.0.0">
     <name>Text Input</name>
-    <pv_name>$(P)$(R):Label-I</pv_name>
+    <pv_name>$(P)$(R)Label-I</pv_name>
     <x>10</x>
     <y>120</y>
     <width>320</width>
@@ -1946,7 +1812,7 @@ else:
   </widget>
   <widget type="textupdate" version="2.0.0">
     <name>Text Update_10</name>
-    <pv_name>$(P)$(R):Time-I</pv_name>
+    <pv_name>$(P)$(R)Time-I</pv_name>
     <x>10</x>
     <y>66</y>
     <width>320</width>
@@ -1959,14 +1825,16 @@ else:
   </widget>
   <widget type="textupdate" version="2.0.0">
     <name>Text Update_12</name>
-    <pv_name>$(P)$(R):Link-Clk-I</pv_name>
+    <pv_name>$(P)$(R)Link-Clk-I</pv_name>
     <x>1150</x>
     <y>113</y>
-    <width>65</width>
+    <width>150</width>
     <font>
       <font family="Source Sans Pro" style="REGULAR" size="11.0">
       </font>
     </font>
+    <format>1</format>
+    <precision>6</precision>
     <horizontal_alignment>1</horizontal_alignment>
     <vertical_alignment>1</vertical_alignment>
     <wrap_words>false</wrap_words>
@@ -2023,7 +1891,7 @@ else:
   </widget>
   <widget type="textupdate" version="2.0.0">
     <name>Text Update_13</name>
-    <pv_name>$(P)$(R):FwVer-I</pv_name>
+    <pv_name>$(P)$(R)FwVer-I</pv_name>
     <x>1150</x>
     <y>134</y>
     <width>65</width>
@@ -2054,7 +1922,7 @@ else:
     <transparent>true</transparent>
     <widget type="textupdate" version="2.0.0">
       <name>Text Update_14</name>
-      <pv_name>$(P)$(R):PS2-Rate-I</pv_name>
+      <pv_name>$(P)$(R)PS2-Rate-I</pv_name>
       <x>122</x>
       <y>65</y>
       <width>90</width>
@@ -2062,7 +1930,8 @@ else:
         <font family="Source Sans Pro" style="REGULAR" size="14.0">
         </font>
       </font>
-      <horizontal_alignment>1</horizontal_alignment>
+      <format>1</format>
+      <precision>6</precision>
       <vertical_alignment>1</vertical_alignment>
       <wrap_words>false</wrap_words>
       <actions>
@@ -2070,7 +1939,7 @@ else:
     </widget>
     <widget type="textupdate" version="2.0.0">
       <name>Text Update_15</name>
-      <pv_name>$(P)$(R):PS1-Rate-I</pv_name>
+      <pv_name>$(P)$(R)PS1-Rate-I</pv_name>
       <x>122</x>
       <y>40</y>
       <width>90</width>
@@ -2078,7 +1947,8 @@ else:
         <font family="Source Sans Pro" style="REGULAR" size="14.0">
         </font>
       </font>
-      <horizontal_alignment>1</horizontal_alignment>
+      <format>1</format>
+      <precision>6</precision>
       <vertical_alignment>1</vertical_alignment>
       <wrap_words>false</wrap_words>
       <actions>
@@ -2086,7 +1956,7 @@ else:
     </widget>
     <widget type="textupdate" version="2.0.0">
       <name>Text Update_16</name>
-      <pv_name>$(P)$(R):PS0-Rate-I</pv_name>
+      <pv_name>$(P)$(R)PS0-Rate-I</pv_name>
       <x>122</x>
       <y>15</y>
       <width>90</width>
@@ -2094,7 +1964,8 @@ else:
         <font family="Source Sans Pro" style="REGULAR" size="14.0">
         </font>
       </font>
-      <horizontal_alignment>1</horizontal_alignment>
+      <format>1</format>
+      <precision>6</precision>
       <vertical_alignment>1</vertical_alignment>
       <wrap_words>false</wrap_words>
       <actions>
@@ -2102,7 +1973,7 @@ else:
     </widget>
     <widget type="textentry" version="3.0.0">
       <name>Text Input_1</name>
-      <pv_name>$(P)$(R):PS0-Div-SP</pv_name>
+      <pv_name>$(P)$(R)PS0-Div-SP</pv_name>
       <x>18</x>
       <y>15</y>
       <width>90</width>
@@ -2120,7 +1991,7 @@ else:
     </widget>
     <widget type="textentry" version="3.0.0">
       <name>Text Input_2</name>
-      <pv_name>$(P)$(R):PS1-Div-SP</pv_name>
+      <pv_name>$(P)$(R)PS1-Div-SP</pv_name>
       <x>18</x>
       <y>40</y>
       <width>90</width>
@@ -2138,7 +2009,7 @@ else:
     </widget>
     <widget type="textentry" version="3.0.0">
       <name>Text Input_3</name>
-      <pv_name>$(P)$(R):PS2-Div-SP</pv_name>
+      <pv_name>$(P)$(R)PS2-Div-SP</pv_name>
       <x>18</x>
       <y>65</y>
       <width>90</width>
@@ -2245,7 +2116,7 @@ else:
   </widget>
   <widget type="textupdate" version="2.0.0">
     <name>Text Update_17</name>
-    <pv_name>$(P)$(R):Cnt-RxErr-I</pv_name>
+    <pv_name>$(P)$(R)Cnt-RxErr-I</pv_name>
     <x>995</x>
     <y>134</y>
     <width>65</width>
@@ -2261,7 +2132,7 @@ else:
   </widget>
   <widget type="textupdate" version="2.0.0">
     <name>Text Update_18</name>
-    <pv_name>$(P)$(R):Cnt-LinkTimo-I</pv_name>
+    <pv_name>$(P)$(R)Cnt-LinkTimo-I</pv_name>
     <x>1150</x>
     <y>51</y>
     <width>65</width>
@@ -2297,7 +2168,7 @@ else:
   </widget>
   <widget type="textupdate" version="2.0.0">
     <name>Text Update_19</name>
-    <pv_name>$(P)$(R):Cnt-HwOflw-I</pv_name>
+    <pv_name>$(P)$(R)Cnt-HwOflw-I</pv_name>
     <x>1150</x>
     <y>72</y>
     <width>65</width>
@@ -2313,7 +2184,7 @@ else:
   </widget>
   <widget type="textupdate" version="2.0.0">
     <name>Text Update_20</name>
-    <pv_name>$(P)$(R):Cnt-SwOflw-I</pv_name>
+    <pv_name>$(P)$(R)Cnt-SwOflw-I</pv_name>
     <x>1150</x>
     <y>93</y>
     <width>65</width>
@@ -2401,7 +2272,7 @@ else:
   </widget>
   <widget type="label" version="2.0.0">
     <name>Label_26</name>
-    <text>Identification</text>
+    <text>EVR Identification</text>
     <x>10</x>
     <y>100</y>
     <width>130</width>

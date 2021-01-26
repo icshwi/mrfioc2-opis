@@ -1,13 +1,13 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <display version="2.0.0">
-  <name>Display</name>
-  <width>540</width>
+  <name>EVR Output</name>
+  <width>480</width>
   <height>50</height>
   <actions>
   </actions>
   <widget type="rectangle" version="2.0.0">
     <name>Rectangle</name>
-    <width>540</width>
+    <width>480</width>
     <height>50</height>
     <line_width>1</line_width>
     <line_color>
@@ -21,10 +21,9 @@
   </widget>
   <widget type="combo" version="2.0.0">
     <name>Menu Button</name>
-    <pv_name>$(P)$(R):Out$(O)-Src-Pulse-SP</pv_name>
-    <x>137</x>
-    <y>2</y>
-    <width>91</width>
+    <pv_name>$(P)$(R)Out$(O)-Src-Pulse-SP</pv_name>
+    <x>150</x>
+    <y>5</y>
     <height>20</height>
     <font>
       <font family="Source Sans Pro" style="REGULAR" size="14.0">
@@ -58,20 +57,20 @@ if (pv0 == "Pulser 0") or (pv0 == "Pulser 1") or (pv0 == "Pulser 2") or (pv0 == 
 else:
     widget.setPropertyValue('background_color', colorCurrent)
 ]]></text>
-        <pv_name>$(P)$(R):Out$(O)-Src-RB</pv_name>
+        <pv_name>$(P)$(R)Out$(O)-Src-RB</pv_name>
       </script>
     </scripts>
     <border_alarm_sensitive>false</border_alarm_sensitive>
   </widget>
   <widget type="textupdate" version="2.0.0">
     <name>Text Update_3</name>
-    <pv_name>$(P)$(R):Out$(O)-Src-SP.DESC</pv_name>
+    <pv_name>$(P)$(R)Out$(O)-Src-SP.DESC</pv_name>
     <x>3</x>
     <y>2</y>
-    <width>127</width>
+    <width>134</width>
     <height>25</height>
     <font>
-      <font family="Sans" style="BOLD" size="12.0">
+      <font family="Source Sans Pro" style="BOLD" size="14.0">
       </font>
     </font>
     <transparent>true</transparent>
@@ -88,10 +87,9 @@ else:
   </widget>
   <widget type="combo" version="2.0.0">
     <name>Menu Button_3</name>
-    <pv_name>$(P)$(R):Out$(O)-Src-DBus-SP</pv_name>
-    <x>227</x>
-    <y>2</y>
-    <width>91</width>
+    <pv_name>$(P)$(R)Out$(O)-Src-DBus-SP</pv_name>
+    <x>250</x>
+    <y>5</y>
     <height>20</height>
     <font>
       <font family="Source Sans Pro" style="REGULAR" size="14.0">
@@ -124,16 +122,16 @@ if (pv0 == 'DBus 0') or (pv0 == 'DBus 1') or (pv0 == 'DBus 2') or (pv0 == 'DBus 
 	widget.setPropertyValue('background_color', colorVal0)
 else:
 	widget.setPropertyValue('background_color', colorCurrent)]]></text>
-        <pv_name>$(P)$(R):Out$(O)-Src-RB</pv_name>
+        <pv_name>$(P)$(R)Out$(O)-Src-RB</pv_name>
       </script>
     </scripts>
     <border_alarm_sensitive>false</border_alarm_sensitive>
   </widget>
   <widget type="combo" version="2.0.0">
     <name>Menu Button_4</name>
-    <pv_name>$(P)$(R):Out$(O)-Src-Scale-SP</pv_name>
-    <x>318</x>
-    <y>2</y>
+    <pv_name>$(P)$(R)Out$(O)-Src-Scale-SP</pv_name>
+    <x>150</x>
+    <y>26</y>
     <height>20</height>
     <font>
       <font family="Source Sans Pro" style="REGULAR" size="14.0">
@@ -167,17 +165,17 @@ if (pv0 == 'Prescaler 0') or (pv0 == 'Prescaler 1') or (pv0 == 'Prescaler 2') or
 else:
 	widget.setPropertyValue('background_color', colorCurrent)
 ]]></text>
-        <pv_name>$(P)$(R):Out$(O)-Src-RB</pv_name>
+        <pv_name>$(P)$(R)Out$(O)-Src-RB</pv_name>
       </script>
     </scripts>
     <border_alarm_sensitive>false</border_alarm_sensitive>
   </widget>
   <widget type="textentry" version="3.0.0">
     <name>Text Input_6</name>
-    <pv_name>$(P)$(R):Out$(O)-Label-I</pv_name>
+    <pv_name>$(P)$(R)Out$(O)-Label-I</pv_name>
     <x>3</x>
     <y>26</y>
-    <width>415</width>
+    <width>134</width>
     <font>
       <font family="Source Sans Pro" style="REGULAR" size="14.0">
       </font>
@@ -193,9 +191,9 @@ else:
   </widget>
   <widget type="textupdate" version="2.0.0">
     <name>Text Update_1</name>
-    <pv_name>$(P)$(R):Out$(O)-Src-RB</pv_name>
-    <x>430</x>
-    <y>26</y>
+    <pv_name>$(P)$(R)Out$(O)-Src-RB</pv_name>
+    <x>370</x>
+    <y>20</y>
     <font>
       <font family="Sans" style="BOLD" size="12.0">
       </font>
@@ -216,14 +214,14 @@ else:
         <description>Write PV</description>
       </action>
     </actions>
-    <pv_name>$(P)$(R):Out$(O)-Src-Scale-SP</pv_name>
+    <pv_name>$(P)$(R)Out$(O)-Src-Scale-SP</pv_name>
     <text>High</text>
-    <x>430</x>
-    <y>2</y>
-    <width>50</width>
+    <x>250</x>
+    <y>26</y>
+    <width>33</width>
     <height>20</height>
     <font>
-      <font family="Source Sans Pro" style="REGULAR" size="14.0">
+      <font family="Source Sans Pro" style="REGULAR" size="12.0">
       </font>
     </font>
     <border_alarm_sensitive>false</border_alarm_sensitive>
@@ -237,16 +235,52 @@ else:
         <description>Write PV</description>
       </action>
     </actions>
-    <pv_name>$(P)$(R):Out$(O)-Src-Scale-SP</pv_name>
+    <pv_name>$(P)$(R)Out$(O)-Src-Scale-SP</pv_name>
     <text>Low</text>
-    <x>480</x>
-    <y>2</y>
-    <width>50</width>
+    <x>283</x>
+    <y>26</y>
+    <width>33</width>
     <height>20</height>
     <font>
-      <font family="Source Sans Pro" style="REGULAR" size="14.0">
+      <font family="Source Sans Pro" style="REGULAR" size="12.0">
       </font>
     </font>
     <border_alarm_sensitive>false</border_alarm_sensitive>
+  </widget>
+  <widget type="action_button" version="3.0.0">
+    <name>Action Button_2</name>
+    <actions>
+      <action type="write_pv">
+        <pv_name>$(pv_name)</pv_name>
+        <value>Force Low</value>
+        <description>Write PV</description>
+      </action>
+    </actions>
+    <pv_name>$(P)$(R)Out$(O)-Src-Scale-SP</pv_name>
+    <text>Tri.</text>
+    <x>316</x>
+    <y>26</y>
+    <width>33</width>
+    <height>20</height>
+    <font>
+      <font family="Source Sans Pro" style="REGULAR" size="12.0">
+      </font>
+    </font>
+    <border_alarm_sensitive>false</border_alarm_sensitive>
+  </widget>
+  <widget type="label" version="2.0.0">
+    <name>Label_3</name>
+    <text>Output Setting</text>
+    <x>370</x>
+    <y>3</y>
+    <height>15</height>
+    <font>
+      <font family="Source Sans Pro" style="REGULAR" size="12.0">
+      </font>
+    </font>
+    <foreground_color>
+      <color name="GRAY-BORDER" red="121" green="121" blue="121">
+      </color>
+    </foreground_color>
   </widget>
 </display>
