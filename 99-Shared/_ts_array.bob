@@ -1,0 +1,109 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<display version="2.0.0">
+  <name>Display</name>
+  <width>480</width>
+  <height>1080</height>
+  <widget type="array" version="2.0.0">
+    <name>Array</name>
+    <pv_name>$(P)$(R)$(SS)-Timestamp-SP</pv_name>
+    <width>130</width>
+    <height>1080</height>
+    <foreground_color>
+      <color name="GRAY-BORDER" red="121" green="121" blue="121">
+      </color>
+    </foreground_color>
+    <widget type="textupdate" version="2.0.0">
+      <name>Text Update</name>
+      <width>110</width>
+      <font>
+        <font name="Fine Print" family="Source Sans Pro" style="REGULAR" size="14.0">
+        </font>
+      </font>
+      <format>1</format>
+      <precision>6</precision>
+      <border_width>1</border_width>
+      <border_color>
+        <color red="255" green="255" blue="255">
+        </color>
+      </border_color>
+    </widget>
+  </widget>
+  <widget type="array" version="2.0.0">
+    <name>Array_2</name>
+    <pv_name>$(P)$(R)$(SS)-Timestamp-RB</pv_name>
+    <x>130</x>
+    <width>130</width>
+    <height>1080</height>
+    <foreground_color>
+      <color name="GRAY-BORDER" red="121" green="121" blue="121">
+      </color>
+    </foreground_color>
+    <widget type="textupdate" version="2.0.0">
+      <name>Text Update_2</name>
+      <width>110</width>
+      <font>
+        <font name="Fine Print" family="Source Sans Pro" style="REGULAR" size="14.0">
+        </font>
+      </font>
+      <format>1</format>
+      <precision>6</precision>
+      <border_width>1</border_width>
+      <border_color>
+        <color red="255" green="255" blue="255">
+        </color>
+      </border_color>
+    </widget>
+  </widget>
+  <widget type="array" version="2.0.0">
+    <name>Array_1</name>
+    <pv_name>$(P)$(R)$(SS)-EvtCode-SP</pv_name>
+    <x>290</x>
+    <width>80</width>
+    <height>1080</height>
+    <foreground_color>
+      <color name="GRAY-BORDER" red="121" green="121" blue="121">
+      </color>
+    </foreground_color>
+    <widget type="textupdate" version="2.0.0">
+      <name>Text Update_1</name>
+      <width>60</width>
+      <font>
+        <font name="Fine Print" family="Source Sans Pro" style="REGULAR" size="14.0">
+        </font>
+      </font>
+      <format>1</format>
+      <precision>0</precision>
+      <border_width>1</border_width>
+      <border_color>
+        <color red="255" green="255" blue="255">
+        </color>
+      </border_color>
+    </widget>
+  </widget>
+  <widget type="array" version="2.0.0">
+    <name>Array_3</name>
+    <pv_name>$(P)$(R)$(SS)-EvtCode-SP-RB</pv_name>
+    <x>370</x>
+    <width>80</width>
+    <height>1080</height>
+    <foreground_color>
+      <color name="GRAY-BORDER" red="121" green="121" blue="121">
+      </color>
+    </foreground_color>
+    <widget type="textupdate" version="2.0.0">
+      <name>Text Update_3</name>
+      <width>60</width>
+      <font>
+        <font name="Fine Print" family="Source Sans Pro" style="REGULAR" size="14.0">
+        </font>
+      </font>
+      <format>1</format>
+      <precision>0</precision>
+      <border_width>1</border_width>
+      <border_color>
+        <color red="255" green="255" blue="255">
+        </color>
+      </border_color>
+    </widget>
+  </widget>
+</display>

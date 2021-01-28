@@ -4,7 +4,7 @@
   <macros>
     <TITLE>EVR Expert: $(P)$(R)</TITLE>
   </macros>
-  <height>2000</height>
+  <height>1120</height>
   <background_color>
     <color name="BACKGROUND" red="220" green="225" blue="221">
     </color>
@@ -14,7 +14,7 @@
   <widget type="group" version="2.0.0">
     <name>Global</name>
     <x>10</x>
-    <y>50</y>
+    <y>44</y>
     <height>234</height>
     <style>1</style>
     <font>
@@ -83,6 +83,8 @@
         <font name="Fine Print" family="Source Sans Pro" style="REGULAR" size="14.0">
         </font>
       </font>
+      <format>1</format>
+      <precision>6</precision>
       <vertical_alignment>1</vertical_alignment>
       <wrap_words>false</wrap_words>
       <actions>
@@ -107,6 +109,8 @@
         <color red="255" green="255" blue="255">
         </color>
       </background_color>
+      <format>1</format>
+      <precision>6</precision>
       <actions>
       </actions>
       <border_color>
@@ -227,7 +231,7 @@
   <widget type="group" version="2.0.0">
     <name>Status</name>
     <x>540</x>
-    <y>50</y>
+    <y>44</y>
     <width>240</width>
     <height>340</height>
     <style>1</style>
@@ -649,7 +653,7 @@
   <widget type="group" version="2.0.0">
     <name>SFP</name>
     <x>323</x>
-    <y>50</y>
+    <y>44</y>
     <width>207</width>
     <height>234</height>
     <style>1</style>
@@ -988,7 +992,7 @@
   <widget type="group" version="2.0.0">
     <name>Event Monitors</name>
     <x>10</x>
-    <y>307</y>
+    <y>301</y>
     <height>285</height>
     <style>1</style>
     <font>
@@ -1286,7 +1290,7 @@
   <widget type="group" version="2.0.0">
     <name>Mappings</name>
     <x>540</x>
-    <y>499</y>
+    <y>493</y>
     <width>239</width>
     <height>93</height>
     <style>1</style>
@@ -1411,7 +1415,7 @@
   <widget type="group" version="2.0.0">
     <name>Delay Compensation</name>
     <x>323</x>
-    <y>307</y>
+    <y>301</y>
     <width>207</width>
     <height>285</height>
     <style>1</style>
@@ -1742,7 +1746,7 @@
   <widget type="group" version="2.0.0">
     <name>Software Event</name>
     <x>540</x>
-    <y>398</y>
+    <y>392</y>
     <width>240</width>
     <height>94</height>
     <style>1</style>
@@ -1868,5 +1872,63 @@
     </background_color>
     <transparent>false</transparent>
     <vertical_alignment>1</vertical_alignment>
+  </widget>
+  <widget type="group" version="2.0.0">
+    <name>Sequencers</name>
+    <x>10</x>
+    <y>590</y>
+    <width>769</width>
+    <height>520</height>
+    <style>1</style>
+    <font>
+      <font name="NORMAL-SANS-BOLD-ITALIC" family="Source Sans Pro" style="BOLD_ITALIC" size="16.0">
+      </font>
+    </font>
+    <foreground_color>
+      <color name="PRIMARY-DARK" red="31" green="83" blue="102">
+      </color>
+    </foreground_color>
+    <transparent>true</transparent>
+    <actions>
+    </actions>
+    <widget type="navtabs" version="2.0.0">
+      <name>Navigation Tabs</name>
+      <tabs>
+        <tab>
+          <name>SofSeq0</name>
+          <file>_sequencer.bob</file>
+          <macros>
+            <SS>SoftSeq0</SS>
+          </macros>
+          <group_name></group_name>
+        </tab>
+        <tab>
+          <name>SofSeq1</name>
+          <file>_sequencer.bob</file>
+          <macros>
+            <SS>SoftSeq1</SS>
+          </macros>
+          <group_name></group_name>
+        </tab>
+        <tab>
+          <name>SofSeq2</name>
+          <file>_sequencer.bob</file>
+          <macros>
+            <SS>SoftSeq2</SS>
+          </macros>
+          <group_name></group_name>
+        </tab>
+      </tabs>
+      <x>5</x>
+      <y>15</y>
+      <width>755</width>
+      <height>473</height>
+      <direction>0</direction>
+      <tab_height>20</tab_height>
+      <font>
+        <font name="Fine Print" family="Source Sans Pro" style="REGULAR" size="14.0">
+        </font>
+      </font>
+    </widget>
   </widget>
 </display>

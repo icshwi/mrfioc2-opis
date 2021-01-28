@@ -217,6 +217,7 @@
         <action type="open_display">
           <file>../99-Shared/evr-mtca-300u.bob</file>
           <macros>
+            <EVR>LAB-010:Ctrl-EVR-101</EVR>
             <P>LAB-010:</P>
             <R>Ctrl-EVR-101:</R>
           </macros>
