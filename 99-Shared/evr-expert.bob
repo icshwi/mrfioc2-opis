@@ -245,10 +245,10 @@
     <widget type="label" version="2.0.0">
       <name>Label</name>
       <text>Enabled</text>
-      <x>6</x>
+      <x>30</x>
       <y>15</y>
-      <width>73</width>
-      <height>17</height>
+      <width>56</width>
+      <height>23</height>
       <foreground_color>
         <color red="0" green="0" blue="0">
         </color>
@@ -257,7 +257,6 @@
         <color red="255" green="255" blue="255">
         </color>
       </background_color>
-      <horizontal_alignment>2</horizontal_alignment>
       <vertical_alignment>1</vertical_alignment>
       <actions>
       </actions>
@@ -270,7 +269,7 @@
       <name>Text Update_1</name>
       <pv_name>$(P)$(R)Ena-Sel</pv_name>
       <x>91</x>
-      <y>15</y>
+      <y>18</y>
       <width>128</width>
       <height>17</height>
       <font>
@@ -286,10 +285,10 @@
     <widget type="label" version="2.0.0">
       <name>Label</name>
       <text>Link Status</text>
-      <x>6</x>
+      <x>11</x>
       <y>39</y>
-      <width>73</width>
-      <height>17</height>
+      <width>75</width>
+      <height>25</height>
       <foreground_color>
         <color red="0" green="0" blue="0">
         </color>
@@ -298,7 +297,6 @@
         <color red="255" green="255" blue="255">
         </color>
       </background_color>
-      <horizontal_alignment>2</horizontal_alignment>
       <vertical_alignment>1</vertical_alignment>
       <actions>
       </actions>
@@ -311,7 +309,7 @@
       <name>Text Update_1</name>
       <pv_name>$(P)$(R)Link-Sts</pv_name>
       <x>91</x>
-      <y>39</y>
+      <y>43</y>
       <width>128</width>
       <height>17</height>
       <font>
@@ -327,10 +325,10 @@
     <widget type="label" version="2.0.0">
       <name>Label</name>
       <text>PLL Status</text>
-      <x>6</x>
-      <y>63</y>
-      <width>73</width>
-      <height>17</height>
+      <x>15</x>
+      <y>65</y>
+      <width>71</width>
+      <height>25</height>
       <foreground_color>
         <color red="0" green="0" blue="0">
         </color>
@@ -339,7 +337,6 @@
         <color red="255" green="255" blue="255">
         </color>
       </background_color>
-      <horizontal_alignment>2</horizontal_alignment>
       <vertical_alignment>1</vertical_alignment>
       <actions>
       </actions>
@@ -352,7 +349,7 @@
       <name>Text Update_1</name>
       <pv_name>$(P)$(R)Pll-Sts</pv_name>
       <x>91</x>
-      <y>63</y>
+      <y>68</y>
       <width>128</width>
       <height>17</height>
       <font>
@@ -368,10 +365,10 @@
     <widget type="label" version="2.0.0">
       <name>Label</name>
       <text>Link Err Cnt</text>
-      <x>6</x>
-      <y>111</y>
-      <width>73</width>
-      <height>17</height>
+      <x>8</x>
+      <y>116</y>
+      <width>78</width>
+      <height>25</height>
       <foreground_color>
         <color red="0" green="0" blue="0">
         </color>
@@ -380,7 +377,6 @@
         <color red="255" green="255" blue="255">
         </color>
       </background_color>
-      <horizontal_alignment>2</horizontal_alignment>
       <vertical_alignment>1</vertical_alignment>
       <actions>
       </actions>
@@ -393,7 +389,7 @@
       <name>Text Update_1</name>
       <pv_name>$(P)$(R)Cnt-RxErr-I</pv_name>
       <x>91</x>
-      <y>111</y>
+      <y>119</y>
       <width>128</width>
       <height>17</height>
       <font>
@@ -409,10 +405,14 @@
     <widget type="label" version="2.0.0">
       <name>Label</name>
       <text>HBt TIMO Cnt</text>
-      <x>6</x>
-      <y>135</y>
-      <width>73</width>
-      <height>17</height>
+      <x>7</x>
+      <y>143</y>
+      <width>79</width>
+      <height>21</height>
+      <font>
+        <font family="Source Sans Pro" style="REGULAR" size="14.0">
+        </font>
+      </font>
       <foreground_color>
         <color red="0" green="0" blue="0">
         </color>
@@ -421,8 +421,8 @@
         <color red="255" green="255" blue="255">
         </color>
       </background_color>
-      <horizontal_alignment>2</horizontal_alignment>
       <vertical_alignment>1</vertical_alignment>
+      <wrap_words>false</wrap_words>
       <actions>
       </actions>
       <border_color>
@@ -434,7 +434,7 @@
       <name>Text Update_1</name>
       <pv_name>$(P)$(R)Cnt-LinkTimo-I</pv_name>
       <x>91</x>
-      <y>135</y>
+      <y>143</y>
       <width>128</width>
       <height>17</height>
       <font>
@@ -451,9 +451,9 @@
       <name>Label</name>
       <text>Time Status</text>
       <x>6</x>
-      <y>87</y>
-      <width>73</width>
-      <height>17</height>
+      <y>90</y>
+      <width>80</width>
+      <height>25</height>
       <foreground_color>
         <color red="0" green="0" blue="0">
         </color>
@@ -462,7 +462,6 @@
         <color red="255" green="255" blue="255">
         </color>
       </background_color>
-      <horizontal_alignment>2</horizontal_alignment>
       <vertical_alignment>1</vertical_alignment>
       <actions>
       </actions>
@@ -475,7 +474,7 @@
       <name>Text Update_1</name>
       <pv_name>$(P)$(R)Time-Valid-Sts</pv_name>
       <x>91</x>
-      <y>87</y>
+      <y>93</y>
       <width>128</width>
       <height>17</height>
       <font>
@@ -491,10 +490,10 @@
     <widget type="label" version="2.0.0">
       <name>Label</name>
       <text>Fw Version</text>
-      <x>6</x>
-      <y>159</y>
+      <x>13</x>
+      <y>166</y>
       <width>73</width>
-      <height>17</height>
+      <height>25</height>
       <foreground_color>
         <color red="0" green="0" blue="0">
         </color>
@@ -503,7 +502,6 @@
         <color red="255" green="255" blue="255">
         </color>
       </background_color>
-      <horizontal_alignment>2</horizontal_alignment>
       <vertical_alignment>1</vertical_alignment>
       <actions>
       </actions>
@@ -516,7 +514,7 @@
       <name>Text Update_1</name>
       <pv_name>$(P)$(R)FwVer-I</pv_name>
       <x>91</x>
-      <y>159</y>
+      <y>170</y>
       <width>128</width>
       <height>17</height>
       <font>

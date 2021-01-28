@@ -807,9 +807,8 @@
   <widget type="array" version="2.0.0">
     <name>Array_1</name>
     <pv_name>$(P)$(R):$(SS)-Timestamp-SP</pv_name>
-    <x>350</x>
+    <x>340</x>
     <y>99</y>
-    <height>720</height>
     <widget type="textentry" version="3.0.0">
       <name>Text Entry</name>
       <width>80</width>
@@ -822,7 +821,6 @@
     <x>460</x>
     <y>99</y>
     <width>90</width>
-    <height>740</height>
     <widget type="textupdate" version="2.0.0">
       <name>Text Update_6</name>
       <width>70</width>
