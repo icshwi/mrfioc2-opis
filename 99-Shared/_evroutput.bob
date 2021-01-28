@@ -97,7 +97,7 @@ else:
   <widget type="combo" version="2.0.0">
     <name>Menu Button</name>
     <pv_name>$(P)$(R)Out$(O)-Src-Pulse-SP</pv_name>
-    <x>160</x>
+    <x>170</x>
     <y>10</y>
     <height>20</height>
     <font>
@@ -140,9 +140,9 @@ else:
   <widget type="textupdate" version="2.0.0">
     <name>Text Update_3</name>
     <pv_name>$(P)$(R)Out$(O)-Src-SP.DESC</pv_name>
-    <x>13</x>
+    <x>45</x>
     <y>7</y>
-    <width>134</width>
+    <width>115</width>
     <height>25</height>
     <font>
       <font family="Source Sans Pro" style="BOLD" size="14.0">
@@ -163,7 +163,7 @@ else:
   <widget type="combo" version="2.0.0">
     <name>Menu Button_3</name>
     <pv_name>$(P)$(R)Out$(O)-Src-DBus-SP</pv_name>
-    <x>260</x>
+    <x>270</x>
     <y>10</y>
     <height>20</height>
     <font>
@@ -205,7 +205,7 @@ else:
   <widget type="combo" version="2.0.0">
     <name>Menu Button_4</name>
     <pv_name>$(P)$(R)Out$(O)-Src-Scale-SP</pv_name>
-    <x>160</x>
+    <x>170</x>
     <y>31</y>
     <height>20</height>
     <font>
@@ -248,9 +248,9 @@ else:
   <widget type="textentry" version="3.0.0">
     <name>Text Input_6</name>
     <pv_name>$(P)$(R)Out$(O)-Label-I</pv_name>
-    <x>13</x>
+    <x>45</x>
     <y>31</y>
-    <width>134</width>
+    <width>115</width>
     <font>
       <font family="Source Sans Pro" style="REGULAR" size="14.0">
       </font>
@@ -267,8 +267,9 @@ else:
   <widget type="textupdate" version="2.0.0">
     <name>Text Update_1</name>
     <pv_name>$(P)$(R)Out$(O)-Src-RB</pv_name>
-    <x>370</x>
+    <x>380</x>
     <y>25</y>
+    <width>80</width>
     <font>
       <font family="Sans" style="BOLD" size="12.0">
       </font>
@@ -291,7 +292,7 @@ else:
     </actions>
     <pv_name>$(P)$(R)Out$(O)-Src-Scale-SP</pv_name>
     <text>High</text>
-    <x>260</x>
+    <x>270</x>
     <y>31</y>
     <width>33</width>
     <height>20</height>
@@ -312,7 +313,7 @@ else:
     </actions>
     <pv_name>$(P)$(R)Out$(O)-Src-Scale-SP</pv_name>
     <text>Low</text>
-    <x>293</x>
+    <x>303</x>
     <y>31</y>
     <width>33</width>
     <height>20</height>
@@ -333,7 +334,7 @@ else:
     </actions>
     <pv_name>$(P)$(R)Out$(O)-Src-Scale-SP</pv_name>
     <text>Tri.</text>
-    <x>326</x>
+    <x>336</x>
     <y>31</y>
     <width>33</width>
     <height>20</height>
@@ -346,9 +347,25 @@ else:
   <widget type="label" version="2.0.0">
     <name>Label_3</name>
     <text>Output Setting</text>
-    <x>370</x>
+    <x>380</x>
     <y>8</y>
+    <width>80</width>
     <height>15</height>
+    <font>
+      <font family="Source Sans Pro" style="REGULAR" size="12.0">
+      </font>
+    </font>
+    <foreground_color>
+      <color name="GRAY-BORDER" red="121" green="121" blue="121">
+      </color>
+    </foreground_color>
+  </widget>
+  <widget type="label" version="2.0.0">
+    <name>Label_4</name>
+    <text>Label</text>
+    <x>13</x>
+    <y>32</y>
+    <width>32</width>
     <font>
       <font family="Source Sans Pro" style="REGULAR" size="12.0">
       </font>
