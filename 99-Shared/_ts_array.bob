@@ -82,7 +82,7 @@
   </widget>
   <widget type="array" version="2.0.0">
     <name>Array_3</name>
-    <pv_name>$(P)$(R)$(SS)-EvtCode-SP-RB</pv_name>
+    <pv_name>$(P)$(R)$(SS)-EvtCode-RB</pv_name>
     <x>370</x>
     <width>80</width>
     <height>1080</height>

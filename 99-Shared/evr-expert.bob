@@ -4,7 +4,8 @@
   <macros>
     <TITLE>EVR Expert: $(P)$(R)</TITLE>
   </macros>
-  <height>1120</height>
+  <width>1600</width>
+  <height>800</height>
   <background_color>
     <color name="BACKGROUND" red="220" green="225" blue="221">
     </color>
@@ -14,7 +15,7 @@
   <widget type="group" version="2.0.0">
     <name>Global</name>
     <x>10</x>
-    <y>44</y>
+    <y>60</y>
     <height>234</height>
     <style>1</style>
     <font>
@@ -231,7 +232,7 @@
   <widget type="group" version="2.0.0">
     <name>Status</name>
     <x>540</x>
-    <y>44</y>
+    <y>60</y>
     <width>240</width>
     <height>340</height>
     <style>1</style>
@@ -653,7 +654,7 @@
   <widget type="group" version="2.0.0">
     <name>SFP</name>
     <x>323</x>
-    <y>44</y>
+    <y>60</y>
     <width>207</width>
     <height>234</height>
     <style>1</style>
@@ -992,7 +993,7 @@
   <widget type="group" version="2.0.0">
     <name>Event Monitors</name>
     <x>10</x>
-    <y>301</y>
+    <y>317</y>
     <height>285</height>
     <style>1</style>
     <font>
@@ -1290,7 +1291,7 @@
   <widget type="group" version="2.0.0">
     <name>Mappings</name>
     <x>540</x>
-    <y>493</y>
+    <y>509</y>
     <width>239</width>
     <height>93</height>
     <style>1</style>
@@ -1415,7 +1416,7 @@
   <widget type="group" version="2.0.0">
     <name>Delay Compensation</name>
     <x>323</x>
-    <y>301</y>
+    <y>317</y>
     <width>207</width>
     <height>285</height>
     <style>1</style>
@@ -1746,7 +1747,7 @@
   <widget type="group" version="2.0.0">
     <name>Software Event</name>
     <x>540</x>
-    <y>392</y>
+    <y>408</y>
     <width>240</width>
     <height>94</height>
     <style>1</style>
@@ -1856,7 +1857,7 @@
   <widget type="label" version="2.0.0">
     <name>Label_24</name>
     <text>  MRF EVR-MTCA-300U - Expert Panel</text>
-    <width>800</width>
+    <width>1580</width>
     <height>40</height>
     <font>
       <font family="Source Sans Pro" style="BOLD_ITALIC" size="21.0">
@@ -1875,10 +1876,10 @@
   </widget>
   <widget type="group" version="2.0.0">
     <name>Sequencers</name>
-    <x>10</x>
-    <y>590</y>
+    <x>800</x>
+    <y>60</y>
     <width>769</width>
-    <height>520</height>
+    <height>542</height>
     <style>1</style>
     <font>
       <font name="NORMAL-SANS-BOLD-ITALIC" family="Source Sans Pro" style="BOLD_ITALIC" size="16.0">
@@ -1922,7 +1923,7 @@
       <x>5</x>
       <y>15</y>
       <width>755</width>
-      <height>473</height>
+      <height>493</height>
       <direction>0</direction>
       <tab_height>20</tab_height>
       <font>
