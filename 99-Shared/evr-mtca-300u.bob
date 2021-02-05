@@ -95,7 +95,7 @@
   <widget type="group" version="2.0.0">
     <name>Front-panel Outputs</name>
     <x>792</x>
-    <y>754</y>
+    <y>770</y>
     <width>782</width>
     <height>301</height>
     <style>3</style>
@@ -180,7 +180,7 @@
     <x>792</x>
     <y>280</y>
     <width>782</width>
-    <height>459</height>
+    <height>480</height>
     <style>3</style>
     <font>
       <font family="Source Sans Pro" style="BOLD_ITALIC" size="16.0">
@@ -194,7 +194,7 @@
     <widget type="rectangle" version="2.0.0">
       <name>Group_2</name>
       <width>782</width>
-      <height>459</height>
+      <height>480</height>
       <line_width>0</line_width>
       <line_color>
         <color name="GROUP-BORDER" red="150" green="155" blue="151">
@@ -206,134 +206,6 @@
       </background_color>
       <corner_width>5</corner_width>
       <corner_height>5</corner_height>
-    </widget>
-    <widget type="embedded" version="2.0.0">
-      <name>Embedded Display_6</name>
-      <macros>
-        <O>Back0</O>
-      </macros>
-      <file>_evroutput.bob</file>
-      <x>25</x>
-      <y>76</y>
-      <width>730</width>
-      <height>40</height>
-      <resize>2</resize>
-      <border_color>
-        <color name="WHITE" red="255" green="255" blue="255">
-        </color>
-      </border_color>
-    </widget>
-    <widget type="embedded" version="2.0.0">
-      <name>Embedded Display_7</name>
-      <macros>
-        <O>Back1</O>
-      </macros>
-      <file>_evroutput.bob</file>
-      <x>25</x>
-      <y>122</y>
-      <width>730</width>
-      <height>40</height>
-      <resize>2</resize>
-      <border_color>
-        <color name="WHITE" red="255" green="255" blue="255">
-        </color>
-      </border_color>
-    </widget>
-    <widget type="embedded" version="2.0.0">
-      <name>Embedded Display_8</name>
-      <macros>
-        <O>Back2</O>
-      </macros>
-      <file>_evroutput.bob</file>
-      <x>25</x>
-      <y>167</y>
-      <width>730</width>
-      <height>40</height>
-      <resize>2</resize>
-      <border_color>
-        <color name="WHITE" red="255" green="255" blue="255">
-        </color>
-      </border_color>
-    </widget>
-    <widget type="embedded" version="2.0.0">
-      <name>Embedded Display_9</name>
-      <macros>
-        <O>Back3</O>
-      </macros>
-      <file>_evroutput.bob</file>
-      <x>25</x>
-      <y>213</y>
-      <width>730</width>
-      <height>40</height>
-      <resize>2</resize>
-      <border_color>
-        <color name="WHITE" red="255" green="255" blue="255">
-        </color>
-      </border_color>
-    </widget>
-    <widget type="embedded" version="2.0.0">
-      <name>Embedded Display_10</name>
-      <macros>
-        <O>Back4</O>
-      </macros>
-      <file>_evroutput.bob</file>
-      <x>25</x>
-      <y>259</y>
-      <width>730</width>
-      <height>40</height>
-      <resize>2</resize>
-      <border_color>
-        <color name="WHITE" red="255" green="255" blue="255">
-        </color>
-      </border_color>
-    </widget>
-    <widget type="embedded" version="2.0.0">
-      <name>Embedded Display_21</name>
-      <macros>
-        <O>Back5</O>
-      </macros>
-      <file>_evroutput.bob</file>
-      <x>25</x>
-      <y>305</y>
-      <width>730</width>
-      <height>40</height>
-      <resize>2</resize>
-      <border_color>
-        <color name="WHITE" red="255" green="255" blue="255">
-        </color>
-      </border_color>
-    </widget>
-    <widget type="embedded" version="2.0.0">
-      <name>Embedded Display_22</name>
-      <macros>
-        <O>Back6</O>
-      </macros>
-      <file>_evroutput.bob</file>
-      <x>25</x>
-      <y>350</y>
-      <width>730</width>
-      <height>40</height>
-      <resize>2</resize>
-      <border_color>
-        <color name="WHITE" red="255" green="255" blue="255">
-        </color>
-      </border_color>
-    </widget>
-    <widget type="embedded" version="2.0.0">
-      <name>Embedded Display_23</name>
-      <macros>
-        <O>Back7</O>
-      </macros>
-      <file>_evroutput.bob</file>
-      <x>25</x>
-      <y>395</y>
-      <width>730</width>
-      <height>40</height>
-      <resize>2</resize>
-      <border_color>
-        <color name="WHITE" red="255" green="255" blue="255">
-        </color>
-      </border_color>
     </widget>
     <widget type="label" version="2.0.0">
       <name>Prescalers_4</name>
@@ -347,90 +219,34 @@
       <horizontal_alignment>1</horizontal_alignment>
       <vertical_alignment>1</vertical_alignment>
     </widget>
-    <widget type="label" version="2.0.0">
-      <name>Label_64</name>
-      <text>ID</text>
-      <x>44</x>
-      <y>45</y>
-      <width>50</width>
+    <widget type="navtabs" version="2.0.0">
+      <name>Navigation Tabs_2</name>
+      <tabs>
+        <tab>
+          <name>TX/RX Lines</name>
+          <file>_mtcabackplane.bob</file>
+          <macros>
+          </macros>
+          <group_name></group_name>
+        </tab>
+        <tab>
+          <name>TCLK / Internal</name>
+          <file>_tclkout.bob</file>
+          <macros>
+          </macros>
+          <group_name></group_name>
+        </tab>
+      </tabs>
+      <x>20</x>
+      <y>40</y>
+      <width>743</width>
+      <height>430</height>
+      <direction>0</direction>
+      <tab_height>25</tab_height>
       <font>
-        <font family="Source Sans Pro Semibold" style="REGULAR" size="16.0">
+        <font family="Source Sans Pro Semibold" style="REGULAR" size="14.0">
         </font>
       </font>
-      <horizontal_alignment>1</horizontal_alignment>
-      <vertical_alignment>1</vertical_alignment>
-    </widget>
-    <widget type="label" version="2.0.0">
-      <name>Label_65</name>
-      <text>Label</text>
-      <x>114</x>
-      <y>45</y>
-      <width>80</width>
-      <font>
-        <font family="Source Sans Pro Semibold" style="REGULAR" size="16.0">
-        </font>
-      </font>
-      <vertical_alignment>1</vertical_alignment>
-    </widget>
-    <widget type="label" version="2.0.0">
-      <name>Label_66</name>
-      <text>Pulser</text>
-      <x>265</x>
-      <y>45</y>
-      <width>80</width>
-      <font>
-        <font family="Source Sans Pro Semibold" style="REGULAR" size="16.0">
-        </font>
-      </font>
-      <vertical_alignment>1</vertical_alignment>
-    </widget>
-    <widget type="label" version="2.0.0">
-      <name>Label_67</name>
-      <text>Wave</text>
-      <x>354</x>
-      <y>45</y>
-      <width>80</width>
-      <font>
-        <font family="Source Sans Pro Semibold" style="REGULAR" size="16.0">
-        </font>
-      </font>
-      <vertical_alignment>1</vertical_alignment>
-    </widget>
-    <widget type="label" version="2.0.0">
-      <name>Label_68</name>
-      <text>Bus</text>
-      <x>454</x>
-      <y>45</y>
-      <width>80</width>
-      <font>
-        <font family="Source Sans Pro Semibold" style="REGULAR" size="16.0">
-        </font>
-      </font>
-      <vertical_alignment>1</vertical_alignment>
-    </widget>
-    <widget type="label" version="2.0.0">
-      <name>Label_69</name>
-      <text>Dont Know</text>
-      <x>544</x>
-      <y>45</y>
-      <width>80</width>
-      <font>
-        <font family="Source Sans Pro Semibold" style="REGULAR" size="16.0">
-        </font>
-      </font>
-      <vertical_alignment>1</vertical_alignment>
-    </widget>
-    <widget type="label" version="2.0.0">
-      <name>Label_70</name>
-      <text>Output</text>
-      <x>664</x>
-      <y>45</y>
-      <width>80</width>
-      <font>
-        <font family="Source Sans Pro Semibold" style="REGULAR" size="16.0">
-        </font>
-      </font>
-      <vertical_alignment>1</vertical_alignment>
     </widget>
   </widget>
   <widget type="group" version="2.0.0">
