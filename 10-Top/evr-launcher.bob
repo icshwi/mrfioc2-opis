@@ -233,4 +233,136 @@
       <tooltip>$(actions)</tooltip>
     </widget>
   </widget>
+  <widget type="group" version="2.0.0">
+    <name>MGGrey03_8</name>
+    <x>20</x>
+    <y>390</y>
+    <width>280</width>
+    <height>120</height>
+    <style>3</style>
+    <background_color>
+      <color name="BACKGROUND" red="220" green="225" blue="221">
+      </color>
+    </background_color>
+    <widget type="rectangle" version="2.0.0">
+      <name>MGGrey03-background_9</name>
+      <width>280</width>
+      <height>120</height>
+      <line_width>2</line_width>
+      <line_color>
+        <color name="GROUP-BORDER" red="150" green="155" blue="151">
+        </color>
+      </line_color>
+      <background_color>
+        <color name="GROUP-BACKGROUND" red="200" green="205" blue="201">
+        </color>
+      </background_color>
+      <corner_width>10</corner_width>
+      <corner_height>10</corner_height>
+    </widget>
+    <widget type="label" version="2.0.0">
+      <name>MGGrey03-title_9</name>
+      <text>TS2 System 01</text>
+      <x>10</x>
+      <width>260</width>
+      <height>30</height>
+      <font>
+        <font name="SUBSUB-GROUP-HEADER" family="Source Sans Pro" style="BOLD" size="16.0">
+        </font>
+      </font>
+      <background_color>
+        <color name="RED-BORDER" red="150" green="8" blue="16">
+        </color>
+      </background_color>
+      <horizontal_alignment>1</horizontal_alignment>
+      <vertical_alignment>1</vertical_alignment>
+    </widget>
+    <widget type="action_button" version="3.0.0">
+      <name>Action Button_8</name>
+      <actions>
+        <action type="open_display">
+          <file>../99-Shared/evr-mtca-300u.bob</file>
+          <macros>
+            <EVR>TS2-010:Ctrl-EVR-101</EVR>
+            <P>TS2-010:</P>
+            <R>Ctrl-EVR-101:</R>
+          </macros>
+          <target>tab</target>
+          <description>Open Display</description>
+        </action>
+      </actions>
+      <text>Open Display</text>
+      <x>30</x>
+      <y>40</y>
+      <width>220</width>
+      <height>50</height>
+      <tooltip>$(actions)</tooltip>
+    </widget>
+  </widget>
+  <widget type="group" version="2.0.0">
+    <name>MGGrey03_9</name>
+    <x>20</x>
+    <y>530</y>
+    <width>280</width>
+    <height>120</height>
+    <style>3</style>
+    <background_color>
+      <color name="BACKGROUND" red="220" green="225" blue="221">
+      </color>
+    </background_color>
+    <widget type="rectangle" version="2.0.0">
+      <name>MGGrey03-background_10</name>
+      <width>280</width>
+      <height>120</height>
+      <line_width>2</line_width>
+      <line_color>
+        <color name="GROUP-BORDER" red="150" green="155" blue="151">
+        </color>
+      </line_color>
+      <background_color>
+        <color name="GROUP-BACKGROUND" red="200" green="205" blue="201">
+        </color>
+      </background_color>
+      <corner_width>10</corner_width>
+      <corner_height>10</corner_height>
+    </widget>
+    <widget type="label" version="2.0.0">
+      <name>MGGrey03-title_10</name>
+      <text>TS2 System 02</text>
+      <x>10</x>
+      <width>260</width>
+      <height>30</height>
+      <font>
+        <font name="SUBSUB-GROUP-HEADER" family="Source Sans Pro" style="BOLD" size="16.0">
+        </font>
+      </font>
+      <background_color>
+        <color name="RED-BORDER" red="150" green="8" blue="16">
+        </color>
+      </background_color>
+      <horizontal_alignment>1</horizontal_alignment>
+      <vertical_alignment>1</vertical_alignment>
+    </widget>
+    <widget type="action_button" version="3.0.0">
+      <name>Action Button_9</name>
+      <actions>
+        <action type="open_display">
+          <file>../99-Shared/evr-mtca-300u.bob</file>
+          <macros>
+            <EVR>TS2-010:Ctrl-EVR-102</EVR>
+            <P>TS2-010:</P>
+            <R>Ctrl-EVR-102:</R>
+          </macros>
+          <target>tab</target>
+          <description>Open Display</description>
+        </action>
+      </actions>
+      <text>Open Display</text>
+      <x>30</x>
+      <y>40</y>
+      <width>220</width>
+      <height>50</height>
+      <tooltip>$(actions)</tooltip>
+    </widget>
+  </widget>
 </display>
