@@ -4,20 +4,35 @@
   <macros>
     <TITLE>EVR Expert: $(P)$(R)</TITLE>
   </macros>
-  <width>1600</width>
-  <height>800</height>
+  <width>1884</width>
+  <height>930</height>
   <background_color>
     <color name="BACKGROUND" red="220" green="225" blue="221">
     </color>
   </background_color>
   <actions>
   </actions>
+  <grid_visible>false</grid_visible>
+  <widget type="rectangle" version="2.0.0">
+    <name>Rectangle_2</name>
+    <class>TITLE-BAR</class>
+    <x use_class="true">0</x>
+    <y use_class="true">0</y>
+    <width>1884</width>
+    <height use_class="true">50</height>
+    <line_width use_class="true">0</line_width>
+    <background_color use_class="true">
+      <color name="PRIMARY-HEADER-BACKGROUND" red="151" green="188" blue="202">
+      </color>
+    </background_color>
+  </widget>
   <widget type="group" version="2.0.0">
     <name>Global</name>
-    <x>10</x>
-    <y>60</y>
-    <height>234</height>
-    <style>1</style>
+    <x>650</x>
+    <y>70</y>
+    <width>280</width>
+    <height>410</height>
+    <style>3</style>
     <font>
       <font name="NORMAL-SANS-BOLD-ITALIC" family="Source Sans Pro" style="BOLD_ITALIC" size="16.0">
       </font>
@@ -29,102 +44,40 @@
     <transparent>true</transparent>
     <actions>
     </actions>
-    <widget type="combo" version="2.0.0">
-      <name>Menu Button</name>
-      <pv_name>$(P)$(R)Ena-Sel</pv_name>
-      <x>93</x>
-      <y>24</y>
-      <width>195</width>
-      <height>19</height>
-      <font>
-        <font name="Fine Print" family="Source Sans Pro" style="REGULAR" size="14.0">
-        </font>
-      </font>
-      <foreground_color>
-        <color red="0" green="0" blue="0">
+    <widget type="rectangle" version="2.0.0">
+      <name>Rectangle_Group_3</name>
+      <width>280</width>
+      <height>410</height>
+      <line_width>0</line_width>
+      <line_color>
+        <color name="GROUP-BORDER" red="150" green="155" blue="151">
         </color>
-      </foreground_color>
+      </line_color>
       <background_color>
-        <color red="240" green="240" blue="240">
+        <color name="GROUP-BACKGROUND" red="200" green="205" blue="201">
         </color>
       </background_color>
-      <border_alarm_sensitive>false</border_alarm_sensitive>
+      <corner_width>5</corner_width>
+      <corner_height>5</corner_height>
     </widget>
     <widget type="label" version="2.0.0">
-      <name>Label</name>
-      <text>Enable</text>
-      <x>9</x>
-      <y>24</y>
-      <width>76</width>
-      <foreground_color>
-        <color red="0" green="0" blue="0">
-        </color>
-      </foreground_color>
-      <background_color>
-        <color red="255" green="255" blue="255">
-        </color>
-      </background_color>
-      <horizontal_alignment>2</horizontal_alignment>
-      <vertical_alignment>1</vertical_alignment>
-      <actions>
-      </actions>
-      <border_color>
-        <color red="0" green="128" blue="255">
-        </color>
-      </border_color>
-    </widget>
-    <widget type="textupdate" version="2.0.0">
-      <name>Text Update</name>
-      <pv_name>$(P)$(R)Link-Clk-I</pv_name>
-      <x>94</x>
-      <y>87</y>
-      <width>194</width>
-      <height>17</height>
+      <name>Label_29</name>
+      <text>Global Settings</text>
+      <width>280</width>
+      <height>40</height>
       <font>
-        <font name="Fine Print" family="Source Sans Pro" style="REGULAR" size="14.0">
+        <font family="Source Sans Pro" style="BOLD_ITALIC" size="17.0">
         </font>
       </font>
-      <format>1</format>
-      <precision>6</precision>
+      <horizontal_alignment>1</horizontal_alignment>
       <vertical_alignment>1</vertical_alignment>
-      <wrap_words>false</wrap_words>
-      <actions>
-      </actions>
-    </widget>
-    <widget type="textentry" version="3.0.0">
-      <name>Text Input</name>
-      <pv_name>$(P)$(R)Link-Clk-SP</pv_name>
-      <x>93</x>
-      <y>55</y>
-      <width>195</width>
-      <height>19</height>
-      <font>
-        <font name="Fine Print" family="Source Sans Pro" style="REGULAR" size="14.0">
-        </font>
-      </font>
-      <foreground_color>
-        <color red="0" green="0" blue="0">
-        </color>
-      </foreground_color>
-      <background_color>
-        <color red="255" green="255" blue="255">
-        </color>
-      </background_color>
-      <format>1</format>
-      <precision>6</precision>
-      <actions>
-      </actions>
-      <border_color>
-        <color red="0" green="128" blue="255">
-        </color>
-      </border_color>
     </widget>
     <widget type="label" version="2.0.0">
       <name>Label_1</name>
-      <text>Requested Freq</text>
-      <x>9</x>
-      <y>55</y>
-      <width>76</width>
+      <text>Requested:</text>
+      <x>20</x>
+      <y>146</y>
+      <width>80</width>
       <foreground_color>
         <color red="0" green="0" blue="0">
         </color>
@@ -144,10 +97,58 @@
     </widget>
     <widget type="label" version="2.0.0">
       <name>Label_2</name>
-      <text>Actual Freq</text>
-      <x>9</x>
-      <y>86</y>
-      <width>76</width>
+      <text>Actual:</text>
+      <x>20</x>
+      <y>176</y>
+      <width>80</width>
+      <foreground_color>
+        <color red="0" green="0" blue="0">
+        </color>
+      </foreground_color>
+      <background_color>
+        <color red="255" green="255" blue="255">
+        </color>
+      </background_color>
+      <horizontal_alignment>2</horizontal_alignment>
+      <vertical_alignment>1</vertical_alignment>
+      <actions>
+      </actions>
+      <border_color>
+        <color red="0" green="128" blue="255">
+        </color>
+      </border_color>
+    </widget>
+    <widget type="label" version="2.0.0">
+      <name>Label</name>
+      <text>Ext Inhib:</text>
+      <x>20</x>
+      <y>259</y>
+      <width>80</width>
+      <height>25</height>
+      <foreground_color>
+        <color red="0" green="0" blue="0">
+        </color>
+      </foreground_color>
+      <background_color>
+        <color red="255" green="255" blue="255">
+        </color>
+      </background_color>
+      <horizontal_alignment>2</horizontal_alignment>
+      <vertical_alignment>1</vertical_alignment>
+      <actions>
+      </actions>
+      <border_color>
+        <color red="0" green="128" blue="255">
+        </color>
+      </border_color>
+    </widget>
+    <widget type="label" version="2.0.0">
+      <name>Label</name>
+      <text>Enable:</text>
+      <x>20</x>
+      <y>50</y>
+      <width>80</width>
+      <height>25</height>
       <foreground_color>
         <color red="0" green="0" blue="0">
         </color>
@@ -167,11 +168,11 @@
     </widget>
     <widget type="combo" version="2.0.0">
       <name>Menu Button</name>
-      <pv_name>$(P)$(R)ExtInhib-Sel</pv_name>
-      <x>93</x>
-      <y>115</y>
-      <width>195</width>
-      <height>19</height>
+      <pv_name>$(P)$(R)Ena-Sel</pv_name>
+      <x>110</x>
+      <y>50</y>
+      <width>150</width>
+      <height>25</height>
       <font>
         <font name="Fine Print" family="Source Sans Pro" style="REGULAR" size="14.0">
         </font>
@@ -186,23 +187,19 @@
       </background_color>
       <border_alarm_sensitive>false</border_alarm_sensitive>
     </widget>
-    <widget type="label" version="2.0.0">
-      <name>Label</name>
-      <text>Ext Inhib
-(GTX only)</text>
-      <x>9</x>
-      <y>115</y>
-      <width>76</width>
+    <widget type="textentry" version="3.0.0">
+      <name>Text Input</name>
+      <pv_name>$(P)$(R)Link-Clk-SP</pv_name>
+      <x>110</x>
+      <y>146</y>
+      <width>150</width>
+      <height>22</height>
       <foreground_color>
         <color red="0" green="0" blue="0">
         </color>
       </foreground_color>
-      <background_color>
-        <color red="255" green="255" blue="255">
-        </color>
-      </background_color>
-      <horizontal_alignment>2</horizontal_alignment>
-      <vertical_alignment>1</vertical_alignment>
+      <format>1</format>
+      <precision>6</precision>
       <actions>
       </actions>
       <border_color>
@@ -211,31 +208,118 @@
       </border_color>
     </widget>
     <widget type="textupdate" version="2.0.0">
+      <name>Text Update</name>
+      <pv_name>$(P)$(R)Link-Clk-I</pv_name>
+      <x>110</x>
+      <y>176</y>
+      <width>150</width>
+      <height>25</height>
+      <format>1</format>
+      <precision>6</precision>
+      <wrap_words>false</wrap_words>
+      <actions>
+      </actions>
+    </widget>
+    <widget type="combo" version="2.0.0">
+      <name>Menu Button</name>
+      <pv_name>$(P)$(R)ExtInhib-Sel</pv_name>
+      <x>110</x>
+      <y>259</y>
+      <width>150</width>
+      <height>22</height>
+      <font>
+        <font name="Fine Print" family="Source Sans Pro" style="REGULAR" size="14.0">
+        </font>
+      </font>
+      <foreground_color>
+        <color red="0" green="0" blue="0">
+        </color>
+      </foreground_color>
+      <background_color>
+        <color red="240" green="240" blue="240">
+        </color>
+      </background_color>
+      <border_alarm_sensitive>false</border_alarm_sensitive>
+    </widget>
+    <widget type="textupdate" version="2.0.0">
       <name>Text Update_1</name>
       <pv_name>$(P)$(R)Time-I</pv_name>
-      <x>10</x>
-      <y>158</y>
-      <width>278</width>
-      <height>27</height>
+      <x>20</x>
+      <y>340</y>
+      <width>240</width>
+      <height>30</height>
       <horizontal_alignment>1</horizontal_alignment>
       <vertical_alignment>1</vertical_alignment>
       <wrap_words>false</wrap_words>
       <actions>
       </actions>
-      <border_width>1</border_width>
       <border_color>
         <color name="BLACK-BORDER" red="121" green="121" blue="121">
         </color>
       </border_color>
     </widget>
+    <widget type="label" version="2.0.0">
+      <name>Label_34</name>
+      <text>Frequency</text>
+      <y>101</y>
+      <width>280</width>
+      <height>40</height>
+      <font>
+        <font family="Source Sans Pro Semibold" style="ITALIC" size="16.0">
+        </font>
+      </font>
+      <foreground_color>
+        <color red="0" green="0" blue="0">
+        </color>
+      </foreground_color>
+      <background_color>
+        <color red="255" green="255" blue="255">
+        </color>
+      </background_color>
+      <horizontal_alignment>1</horizontal_alignment>
+      <vertical_alignment>1</vertical_alignment>
+      <actions>
+      </actions>
+      <border_color>
+        <color red="0" green="128" blue="255">
+        </color>
+      </border_color>
+    </widget>
+    <widget type="label" version="2.0.0">
+      <name>Label_35</name>
+      <text>EVR Time</text>
+      <y>300</y>
+      <width>280</width>
+      <height>40</height>
+      <font>
+        <font family="Source Sans Pro Semibold" style="ITALIC" size="16.0">
+        </font>
+      </font>
+      <foreground_color>
+        <color red="0" green="0" blue="0">
+        </color>
+      </foreground_color>
+      <background_color>
+        <color red="255" green="255" blue="255">
+        </color>
+      </background_color>
+      <horizontal_alignment>1</horizontal_alignment>
+      <vertical_alignment>1</vertical_alignment>
+      <actions>
+      </actions>
+      <border_color>
+        <color red="0" green="128" blue="255">
+        </color>
+      </border_color>
+    </widget>
   </widget>
   <widget type="group" version="2.0.0">
-    <name>Status</name>
-    <x>540</x>
-    <y>60</y>
-    <width>240</width>
-    <height>340</height>
-    <style>1</style>
+    <name>SFP</name>
+    <x>305</x>
+    <y>515</y>
+    <width>330</width>
+    <height>395</height>
+    <style>3</style>
     <font>
       <font name="NORMAL-SANS-BOLD-ITALIC" family="Source Sans Pro" style="BOLD_ITALIC" size="16.0">
       </font>
@@ -247,376 +331,40 @@
     <transparent>true</transparent>
     <actions>
     </actions>
-    <widget type="label" version="2.0.0">
-      <name>Label</name>
-      <text>Enabled</text>
-      <x>30</x>
-      <y>15</y>
-      <width>56</width>
-      <height>23</height>
-      <foreground_color>
-        <color red="0" green="0" blue="0">
+    <widget type="rectangle" version="2.0.0">
+      <name>Rectangle_Group_7</name>
+      <width>330</width>
+      <height>395</height>
+      <line_width>0</line_width>
+      <line_color>
+        <color name="GROUP-BORDER" red="150" green="155" blue="151">
         </color>
-      </foreground_color>
+      </line_color>
       <background_color>
-        <color red="255" green="255" blue="255">
+        <color name="GROUP-BACKGROUND" red="200" green="205" blue="201">
         </color>
       </background_color>
-      <vertical_alignment>1</vertical_alignment>
-      <actions>
-      </actions>
-      <border_color>
-        <color red="0" green="128" blue="255">
-        </color>
-      </border_color>
+      <corner_width>5</corner_width>
+      <corner_height>5</corner_height>
     </widget>
-    <widget type="textupdate" version="2.0.0">
-      <name>Text Update_1</name>
-      <pv_name>$(P)$(R)Ena-Sel</pv_name>
-      <x>91</x>
-      <y>18</y>
-      <width>128</width>
-      <height>17</height>
+    <widget type="label" version="2.0.0">
+      <name>Label_32</name>
+      <text>SFP</text>
+      <width>330</width>
+      <height>40</height>
       <font>
-        <font name="Fine Print" family="Source Sans Pro" style="REGULAR" size="14.0">
+        <font family="Source Sans Pro" style="BOLD_ITALIC" size="17.0">
         </font>
       </font>
       <horizontal_alignment>1</horizontal_alignment>
       <vertical_alignment>1</vertical_alignment>
-      <wrap_words>false</wrap_words>
-      <actions>
-      </actions>
     </widget>
     <widget type="label" version="2.0.0">
       <name>Label</name>
-      <text>Link Status</text>
-      <x>11</x>
-      <y>39</y>
-      <width>75</width>
-      <height>25</height>
-      <foreground_color>
-        <color red="0" green="0" blue="0">
-        </color>
-      </foreground_color>
-      <background_color>
-        <color red="255" green="255" blue="255">
-        </color>
-      </background_color>
-      <vertical_alignment>1</vertical_alignment>
-      <actions>
-      </actions>
-      <border_color>
-        <color red="0" green="128" blue="255">
-        </color>
-      </border_color>
-    </widget>
-    <widget type="textupdate" version="2.0.0">
-      <name>Text Update_1</name>
-      <pv_name>$(P)$(R)Link-Sts</pv_name>
-      <x>91</x>
-      <y>43</y>
-      <width>128</width>
-      <height>17</height>
-      <font>
-        <font name="Fine Print" family="Source Sans Pro" style="REGULAR" size="14.0">
-        </font>
-      </font>
-      <horizontal_alignment>1</horizontal_alignment>
-      <vertical_alignment>1</vertical_alignment>
-      <wrap_words>false</wrap_words>
-      <actions>
-      </actions>
-    </widget>
-    <widget type="label" version="2.0.0">
-      <name>Label</name>
-      <text>PLL Status</text>
-      <x>15</x>
-      <y>65</y>
-      <width>71</width>
-      <height>25</height>
-      <foreground_color>
-        <color red="0" green="0" blue="0">
-        </color>
-      </foreground_color>
-      <background_color>
-        <color red="255" green="255" blue="255">
-        </color>
-      </background_color>
-      <vertical_alignment>1</vertical_alignment>
-      <actions>
-      </actions>
-      <border_color>
-        <color red="0" green="128" blue="255">
-        </color>
-      </border_color>
-    </widget>
-    <widget type="textupdate" version="2.0.0">
-      <name>Text Update_1</name>
-      <pv_name>$(P)$(R)Pll-Sts</pv_name>
-      <x>91</x>
-      <y>68</y>
-      <width>128</width>
-      <height>17</height>
-      <font>
-        <font name="Fine Print" family="Source Sans Pro" style="REGULAR" size="14.0">
-        </font>
-      </font>
-      <horizontal_alignment>1</horizontal_alignment>
-      <vertical_alignment>1</vertical_alignment>
-      <wrap_words>false</wrap_words>
-      <actions>
-      </actions>
-    </widget>
-    <widget type="label" version="2.0.0">
-      <name>Label</name>
-      <text>Link Err Cnt</text>
-      <x>8</x>
-      <y>116</y>
-      <width>78</width>
-      <height>25</height>
-      <foreground_color>
-        <color red="0" green="0" blue="0">
-        </color>
-      </foreground_color>
-      <background_color>
-        <color red="255" green="255" blue="255">
-        </color>
-      </background_color>
-      <vertical_alignment>1</vertical_alignment>
-      <actions>
-      </actions>
-      <border_color>
-        <color red="0" green="128" blue="255">
-        </color>
-      </border_color>
-    </widget>
-    <widget type="textupdate" version="2.0.0">
-      <name>Text Update_1</name>
-      <pv_name>$(P)$(R)Cnt-RxErr-I</pv_name>
-      <x>91</x>
-      <y>119</y>
-      <width>128</width>
-      <height>17</height>
-      <font>
-        <font name="Fine Print" family="Source Sans Pro" style="REGULAR" size="14.0">
-        </font>
-      </font>
-      <horizontal_alignment>1</horizontal_alignment>
-      <vertical_alignment>1</vertical_alignment>
-      <wrap_words>false</wrap_words>
-      <actions>
-      </actions>
-    </widget>
-    <widget type="label" version="2.0.0">
-      <name>Label</name>
-      <text>HBt TIMO Cnt</text>
-      <x>7</x>
-      <y>143</y>
-      <width>79</width>
-      <height>21</height>
-      <font>
-        <font family="Source Sans Pro" style="REGULAR" size="14.0">
-        </font>
-      </font>
-      <foreground_color>
-        <color red="0" green="0" blue="0">
-        </color>
-      </foreground_color>
-      <background_color>
-        <color red="255" green="255" blue="255">
-        </color>
-      </background_color>
-      <vertical_alignment>1</vertical_alignment>
-      <wrap_words>false</wrap_words>
-      <actions>
-      </actions>
-      <border_color>
-        <color red="0" green="128" blue="255">
-        </color>
-      </border_color>
-    </widget>
-    <widget type="textupdate" version="2.0.0">
-      <name>Text Update_1</name>
-      <pv_name>$(P)$(R)Cnt-LinkTimo-I</pv_name>
-      <x>91</x>
-      <y>143</y>
-      <width>128</width>
-      <height>17</height>
-      <font>
-        <font name="Fine Print" family="Source Sans Pro" style="REGULAR" size="14.0">
-        </font>
-      </font>
-      <horizontal_alignment>1</horizontal_alignment>
-      <vertical_alignment>1</vertical_alignment>
-      <wrap_words>false</wrap_words>
-      <actions>
-      </actions>
-    </widget>
-    <widget type="label" version="2.0.0">
-      <name>Label</name>
-      <text>Time Status</text>
-      <x>6</x>
-      <y>90</y>
-      <width>80</width>
-      <height>25</height>
-      <foreground_color>
-        <color red="0" green="0" blue="0">
-        </color>
-      </foreground_color>
-      <background_color>
-        <color red="255" green="255" blue="255">
-        </color>
-      </background_color>
-      <vertical_alignment>1</vertical_alignment>
-      <actions>
-      </actions>
-      <border_color>
-        <color red="0" green="128" blue="255">
-        </color>
-      </border_color>
-    </widget>
-    <widget type="textupdate" version="2.0.0">
-      <name>Text Update_1</name>
-      <pv_name>$(P)$(R)Time-Valid-Sts</pv_name>
-      <x>91</x>
-      <y>93</y>
-      <width>128</width>
-      <height>17</height>
-      <font>
-        <font name="Fine Print" family="Source Sans Pro" style="REGULAR" size="14.0">
-        </font>
-      </font>
-      <horizontal_alignment>1</horizontal_alignment>
-      <vertical_alignment>1</vertical_alignment>
-      <wrap_words>false</wrap_words>
-      <actions>
-      </actions>
-    </widget>
-    <widget type="label" version="2.0.0">
-      <name>Label</name>
-      <text>Fw Version</text>
-      <x>13</x>
-      <y>166</y>
-      <width>73</width>
-      <height>25</height>
-      <foreground_color>
-        <color red="0" green="0" blue="0">
-        </color>
-      </foreground_color>
-      <background_color>
-        <color red="255" green="255" blue="255">
-        </color>
-      </background_color>
-      <vertical_alignment>1</vertical_alignment>
-      <actions>
-      </actions>
-      <border_color>
-        <color red="0" green="128" blue="255">
-        </color>
-      </border_color>
-    </widget>
-    <widget type="textupdate" version="2.0.0">
-      <name>Text Update_1</name>
-      <pv_name>$(P)$(R)FwVer-I</pv_name>
-      <x>91</x>
-      <y>170</y>
-      <width>128</width>
-      <height>17</height>
-      <font>
-        <font name="Fine Print" family="Source Sans Pro" style="REGULAR" size="14.0">
-        </font>
-      </font>
-      <horizontal_alignment>1</horizontal_alignment>
-      <vertical_alignment>1</vertical_alignment>
-      <wrap_words>false</wrap_words>
-      <actions>
-      </actions>
-    </widget>
-    <widget type="label" version="2.0.0">
-      <name>Label_1</name>
-      <text>Sw Version</text>
-      <x>6</x>
-      <y>193</y>
-      <width>223</width>
-      <foreground_color>
-        <color red="0" green="0" blue="0">
-        </color>
-      </foreground_color>
-      <background_color>
-        <color red="255" green="255" blue="255">
-        </color>
-      </background_color>
-      <horizontal_alignment>1</horizontal_alignment>
-      <actions>
-      </actions>
-      <border_color>
-        <color red="0" green="128" blue="255">
-        </color>
-      </border_color>
-    </widget>
-    <widget type="textupdate" version="2.0.0">
-      <name>Text Update_1</name>
-      <pv_name>$(P)$(R)SwVer-I</pv_name>
-      <x>6</x>
-      <y>218</y>
-      <width>223</width>
-      <height>17</height>
-      <font>
-        <font name="Fine Print" family="Source Sans Pro" style="REGULAR" size="14.0">
-        </font>
-      </font>
-      <horizontal_alignment>1</horizontal_alignment>
-      <vertical_alignment>1</vertical_alignment>
-      <wrap_words>false</wrap_words>
-      <actions>
-      </actions>
-    </widget>
-    <widget type="label" version="2.0.0">
-      <name>Label</name>
-      <text>HW Model</text>
-      <x>6</x>
-      <y>238</y>
-      <width>223</width>
-      <foreground_color>
-        <color red="0" green="0" blue="0">
-        </color>
-      </foreground_color>
-      <background_color>
-        <color red="255" green="255" blue="255">
-        </color>
-      </background_color>
-      <horizontal_alignment>1</horizontal_alignment>
-      <vertical_alignment>1</vertical_alignment>
-      <actions>
-      </actions>
-      <border_color>
-        <color red="0" green="128" blue="255">
-        </color>
-      </border_color>
-    </widget>
-    <widget type="textupdate" version="2.0.0">
-      <name>Text Update_1</name>
-      <pv_name>$(P)$(R)HwType-I</pv_name>
-      <x>7</x>
-      <y>263</y>
-      <width>222</width>
-      <height>17</height>
-      <font>
-        <font name="Fine Print" family="Source Sans Pro" style="REGULAR" size="14.0">
-        </font>
-      </font>
-      <horizontal_alignment>1</horizontal_alignment>
-      <vertical_alignment>1</vertical_alignment>
-      <wrap_words>false</wrap_words>
-      <actions>
-      </actions>
-    </widget>
-    <widget type="label" version="2.0.0">
-      <name>Label</name>
-      <text>Position</text>
-      <x>39</x>
-      <y>288</y>
-      <width>61</width>
+      <text>Rx Power:</text>
+      <x>35</x>
+      <y>55</y>
+      <width>110</width>
       <foreground_color>
         <color red="0" green="0" blue="0">
         </color>
@@ -634,48 +382,150 @@
         </color>
       </border_color>
     </widget>
-    <widget type="textupdate" version="2.0.0">
-      <name>Text Update_1</name>
-      <pv_name>$(P)$(R)Pos-I</pv_name>
-      <x>112</x>
-      <y>288</y>
-      <width>89</width>
-      <font>
-        <font name="Fine Print" family="Source Sans Pro" style="REGULAR" size="14.0">
-        </font>
-      </font>
-      <horizontal_alignment>1</horizontal_alignment>
+    <widget type="label" version="2.0.0">
+      <name>Label_1</name>
+      <text>Tx Power:</text>
+      <x>35</x>
+      <y>95</y>
+      <width>110</width>
+      <foreground_color>
+        <color red="0" green="0" blue="0">
+        </color>
+      </foreground_color>
+      <background_color>
+        <color red="255" green="255" blue="255">
+        </color>
+      </background_color>
+      <horizontal_alignment>2</horizontal_alignment>
       <vertical_alignment>1</vertical_alignment>
-      <wrap_words>false</wrap_words>
       <actions>
       </actions>
+      <border_color>
+        <color red="0" green="128" blue="255">
+        </color>
+      </border_color>
     </widget>
-  </widget>
-  <widget type="group" version="2.0.0">
-    <name>SFP</name>
-    <x>323</x>
-    <y>60</y>
-    <width>207</width>
-    <height>234</height>
-    <style>1</style>
-    <font>
-      <font name="NORMAL-SANS-BOLD-ITALIC" family="Source Sans Pro" style="BOLD_ITALIC" size="16.0">
-      </font>
-    </font>
-    <foreground_color>
-      <color name="PRIMARY-DARK" red="31" green="83" blue="102">
-      </color>
-    </foreground_color>
-    <transparent>true</transparent>
-    <actions>
-    </actions>
     <widget type="label" version="2.0.0">
-      <name>Label</name>
-      <text>Rx Pwr</text>
-      <x>10</x>
-      <y>15</y>
-      <width>63</width>
-      <height>17</height>
+      <name>Label_2</name>
+      <text>Temperature:</text>
+      <x>35</x>
+      <y>135</y>
+      <width>110</width>
+      <foreground_color>
+        <color red="0" green="0" blue="0">
+        </color>
+      </foreground_color>
+      <background_color>
+        <color red="255" green="255" blue="255">
+        </color>
+      </background_color>
+      <horizontal_alignment>2</horizontal_alignment>
+      <vertical_alignment>1</vertical_alignment>
+      <actions>
+      </actions>
+      <border_color>
+        <color red="0" green="128" blue="255">
+        </color>
+      </border_color>
+    </widget>
+    <widget type="label" version="2.0.0">
+      <name>Label_3</name>
+      <text>Link Speed:</text>
+      <x>35</x>
+      <y>175</y>
+      <width>110</width>
+      <foreground_color>
+        <color red="0" green="0" blue="0">
+        </color>
+      </foreground_color>
+      <background_color>
+        <color red="255" green="255" blue="255">
+        </color>
+      </background_color>
+      <horizontal_alignment>2</horizontal_alignment>
+      <vertical_alignment>1</vertical_alignment>
+      <actions>
+      </actions>
+      <border_color>
+        <color red="0" green="128" blue="255">
+        </color>
+      </border_color>
+    </widget>
+    <widget type="label" version="2.0.0">
+      <name>Label_4</name>
+      <text>Vendor:</text>
+      <x>35</x>
+      <y>215</y>
+      <width>110</width>
+      <foreground_color>
+        <color red="0" green="0" blue="0">
+        </color>
+      </foreground_color>
+      <background_color>
+        <color red="255" green="255" blue="255">
+        </color>
+      </background_color>
+      <horizontal_alignment>2</horizontal_alignment>
+      <vertical_alignment>1</vertical_alignment>
+      <actions>
+      </actions>
+      <border_color>
+        <color red="0" green="128" blue="255">
+        </color>
+      </border_color>
+    </widget>
+    <widget type="label" version="2.0.0">
+      <name>Label_5</name>
+      <text>Part:</text>
+      <x>35</x>
+      <y>255</y>
+      <width>110</width>
+      <foreground_color>
+        <color red="0" green="0" blue="0">
+        </color>
+      </foreground_color>
+      <background_color>
+        <color red="255" green="255" blue="255">
+        </color>
+      </background_color>
+      <horizontal_alignment>2</horizontal_alignment>
+      <vertical_alignment>1</vertical_alignment>
+      <actions>
+      </actions>
+      <border_color>
+        <color red="0" green="128" blue="255">
+        </color>
+      </border_color>
+    </widget>
+    <widget type="label" version="2.0.0">
+      <name>Label_4</name>
+      <text>Serial #:</text>
+      <x>35</x>
+      <y>295</y>
+      <width>110</width>
+      <foreground_color>
+        <color red="0" green="0" blue="0">
+        </color>
+      </foreground_color>
+      <background_color>
+        <color red="255" green="255" blue="255">
+        </color>
+      </background_color>
+      <horizontal_alignment>2</horizontal_alignment>
+      <vertical_alignment>1</vertical_alignment>
+      <actions>
+      </actions>
+      <border_color>
+        <color red="0" green="128" blue="255">
+        </color>
+      </border_color>
+    </widget>
+    <widget type="label" version="2.0.0">
+      <name>Label_4</name>
+      <text>Manual Date:</text>
+      <x>35</x>
+      <y>335</y>
+      <width>110</width>
       <foreground_color>
         <color red="0" green="0" blue="0">
         </color>
@@ -696,293 +546,101 @@
     <widget type="textupdate" version="2.0.0">
       <name>Text Update_1</name>
       <pv_name>$(P)$(R)SFP-Pwr-RX-I</pv_name>
-      <x>85</x>
-      <y>15</y>
-      <width>110</width>
-      <font>
-        <font name="Fine Print" family="Source Sans Pro" style="REGULAR" size="14.0">
-        </font>
-      </font>
+      <x>155</x>
+      <y>55</y>
+      <width>130</width>
+      <height>25</height>
       <horizontal_alignment>1</horizontal_alignment>
       <vertical_alignment>1</vertical_alignment>
       <wrap_words>false</wrap_words>
       <actions>
       </actions>
-    </widget>
-    <widget type="label" version="2.0.0">
-      <name>Label_1</name>
-      <text>Tx Pwr</text>
-      <x>10</x>
-      <y>38</y>
-      <width>63</width>
-      <height>17</height>
-      <foreground_color>
-        <color red="0" green="0" blue="0">
-        </color>
-      </foreground_color>
-      <background_color>
-        <color red="255" green="255" blue="255">
-        </color>
-      </background_color>
-      <horizontal_alignment>2</horizontal_alignment>
-      <vertical_alignment>1</vertical_alignment>
-      <actions>
-      </actions>
-      <border_color>
-        <color red="0" green="128" blue="255">
-        </color>
-      </border_color>
     </widget>
     <widget type="textupdate" version="2.0.0">
       <name>Text Update_1</name>
       <pv_name>$(P)$(R)SFP-Pwr-TX-I</pv_name>
-      <x>85</x>
-      <y>38</y>
-      <width>110</width>
-      <font>
-        <font name="Fine Print" family="Source Sans Pro" style="REGULAR" size="14.0">
-        </font>
-      </font>
+      <x>155</x>
+      <y>95</y>
+      <width>130</width>
+      <height>25</height>
       <horizontal_alignment>1</horizontal_alignment>
       <vertical_alignment>1</vertical_alignment>
       <wrap_words>false</wrap_words>
       <actions>
       </actions>
-    </widget>
-    <widget type="label" version="2.0.0">
-      <name>Label_2</name>
-      <text>Temperature</text>
-      <x>10</x>
-      <y>61</y>
-      <width>63</width>
-      <height>17</height>
-      <foreground_color>
-        <color red="0" green="0" blue="0">
-        </color>
-      </foreground_color>
-      <background_color>
-        <color red="255" green="255" blue="255">
-        </color>
-      </background_color>
-      <horizontal_alignment>2</horizontal_alignment>
-      <vertical_alignment>1</vertical_alignment>
-      <actions>
-      </actions>
-      <border_color>
-        <color red="0" green="128" blue="255">
-        </color>
-      </border_color>
     </widget>
     <widget type="textupdate" version="2.0.0">
       <name>Text Update_2</name>
       <pv_name>$(P)$(R)SFP-T-I</pv_name>
-      <x>85</x>
-      <y>61</y>
-      <width>110</width>
-      <font>
-        <font name="Fine Print" family="Source Sans Pro" style="REGULAR" size="14.0">
-        </font>
-      </font>
+      <x>155</x>
+      <y>135</y>
+      <width>130</width>
+      <height>25</height>
       <horizontal_alignment>1</horizontal_alignment>
       <vertical_alignment>1</vertical_alignment>
       <wrap_words>false</wrap_words>
       <actions>
       </actions>
-    </widget>
-    <widget type="label" version="2.0.0">
-      <name>Label_3</name>
-      <text>Link Speed</text>
-      <x>10</x>
-      <y>84</y>
-      <width>63</width>
-      <height>17</height>
-      <foreground_color>
-        <color red="0" green="0" blue="0">
-        </color>
-      </foreground_color>
-      <background_color>
-        <color red="255" green="255" blue="255">
-        </color>
-      </background_color>
-      <horizontal_alignment>2</horizontal_alignment>
-      <vertical_alignment>1</vertical_alignment>
-      <actions>
-      </actions>
-      <border_color>
-        <color red="0" green="128" blue="255">
-        </color>
-      </border_color>
     </widget>
     <widget type="textupdate" version="2.0.0">
       <name>Text Update_3</name>
       <pv_name>$(P)$(R)SFP-Speed-Link-I</pv_name>
-      <x>85</x>
-      <y>84</y>
-      <width>110</width>
-      <font>
-        <font name="Fine Print" family="Source Sans Pro" style="REGULAR" size="14.0">
-        </font>
-      </font>
+      <x>155</x>
+      <y>175</y>
+      <width>130</width>
+      <height>25</height>
       <horizontal_alignment>1</horizontal_alignment>
       <vertical_alignment>1</vertical_alignment>
       <wrap_words>false</wrap_words>
       <actions>
       </actions>
-    </widget>
-    <widget type="label" version="2.0.0">
-      <name>Label_4</name>
-      <text>Vendor</text>
-      <x>10</x>
-      <y>107</y>
-      <width>63</width>
-      <height>17</height>
-      <foreground_color>
-        <color red="0" green="0" blue="0">
-        </color>
-      </foreground_color>
-      <background_color>
-        <color red="255" green="255" blue="255">
-        </color>
-      </background_color>
-      <horizontal_alignment>2</horizontal_alignment>
-      <vertical_alignment>1</vertical_alignment>
-      <actions>
-      </actions>
-      <border_color>
-        <color red="0" green="128" blue="255">
-        </color>
-      </border_color>
     </widget>
     <widget type="textupdate" version="2.0.0">
       <name>Text Update_4</name>
       <pv_name>$(P)$(R)SFP-Vendor-I</pv_name>
-      <x>85</x>
-      <y>107</y>
-      <width>110</width>
-      <font>
-        <font name="Fine Print" family="Source Sans Pro" style="REGULAR" size="14.0">
-        </font>
-      </font>
+      <x>155</x>
+      <y>215</y>
+      <width>130</width>
+      <height>25</height>
       <horizontal_alignment>1</horizontal_alignment>
       <vertical_alignment>1</vertical_alignment>
       <wrap_words>false</wrap_words>
       <actions>
       </actions>
-    </widget>
-    <widget type="label" version="2.0.0">
-      <name>Label_5</name>
-      <text>Part</text>
-      <x>10</x>
-      <y>130</y>
-      <width>63</width>
-      <height>17</height>
-      <foreground_color>
-        <color red="0" green="0" blue="0">
-        </color>
-      </foreground_color>
-      <background_color>
-        <color red="255" green="255" blue="255">
-        </color>
-      </background_color>
-      <horizontal_alignment>2</horizontal_alignment>
-      <vertical_alignment>1</vertical_alignment>
-      <actions>
-      </actions>
-      <border_color>
-        <color red="0" green="128" blue="255">
-        </color>
-      </border_color>
     </widget>
     <widget type="textupdate" version="2.0.0">
       <name>Text Update_5</name>
       <pv_name>$(P)$(R)SFP-Part-I</pv_name>
-      <x>85</x>
-      <y>130</y>
-      <width>110</width>
-      <font>
-        <font name="Fine Print" family="Source Sans Pro" style="REGULAR" size="14.0">
-        </font>
-      </font>
+      <x>155</x>
+      <y>255</y>
+      <width>130</width>
+      <height>25</height>
       <horizontal_alignment>1</horizontal_alignment>
       <vertical_alignment>1</vertical_alignment>
       <wrap_words>false</wrap_words>
       <actions>
       </actions>
-    </widget>
-    <widget type="label" version="2.0.0">
-      <name>Label_4</name>
-      <text>Serial #</text>
-      <x>10</x>
-      <y>153</y>
-      <width>63</width>
-      <height>17</height>
-      <foreground_color>
-        <color red="0" green="0" blue="0">
-        </color>
-      </foreground_color>
-      <background_color>
-        <color red="255" green="255" blue="255">
-        </color>
-      </background_color>
-      <horizontal_alignment>2</horizontal_alignment>
-      <vertical_alignment>1</vertical_alignment>
-      <actions>
-      </actions>
-      <border_color>
-        <color red="0" green="128" blue="255">
-        </color>
-      </border_color>
     </widget>
     <widget type="textupdate" version="2.0.0">
       <name>Text Update_4</name>
       <pv_name>$(P)$(R)SFP-Serial-I</pv_name>
-      <x>85</x>
-      <y>153</y>
-      <width>110</width>
-      <font>
-        <font name="Fine Print" family="Source Sans Pro" style="REGULAR" size="14.0">
-        </font>
-      </font>
+      <x>155</x>
+      <y>295</y>
+      <width>130</width>
+      <height>25</height>
       <horizontal_alignment>1</horizontal_alignment>
       <vertical_alignment>1</vertical_alignment>
       <wrap_words>false</wrap_words>
       <actions>
       </actions>
     </widget>
-    <widget type="label" version="2.0.0">
-      <name>Label_4</name>
-      <text>Manu. Date</text>
-      <x>10</x>
-      <y>176</y>
-      <width>63</width>
-      <height>17</height>
-      <foreground_color>
-        <color red="0" green="0" blue="0">
-        </color>
-      </foreground_color>
-      <background_color>
-        <color red="255" green="255" blue="255">
-        </color>
-      </background_color>
-      <horizontal_alignment>2</horizontal_alignment>
-      <vertical_alignment>1</vertical_alignment>
-      <actions>
-      </actions>
-      <border_color>
-        <color red="0" green="128" blue="255">
-        </color>
-      </border_color>
-    </widget>
     <widget type="textupdate" version="2.0.0">
       <name>Text Update_4</name>
       <pv_name>$(P)$(R)SFP-Date-Manu-I</pv_name>
-      <x>85</x>
-      <y>176</y>
-      <width>110</width>
-      <font>
-        <font name="Fine Print" family="Source Sans Pro" style="REGULAR" size="14.0">
-        </font>
-      </font>
+      <x>155</x>
+      <y>335</y>
+      <width>130</width>
+      <height>25</height>
       <horizontal_alignment>1</horizontal_alignment>
       <vertical_alignment>1</vertical_alignment>
       <wrap_words>false</wrap_words>
@@ -992,10 +650,11 @@
   </widget>
   <widget type="group" version="2.0.0">
     <name>Event Monitors</name>
-    <x>10</x>
-    <y>317</y>
-    <height>285</height>
-    <style>1</style>
+    <x>305</x>
+    <y>70</y>
+    <width>330</width>
+    <height>430</height>
+    <style>3</style>
     <font>
       <font name="NORMAL-SANS-BOLD-ITALIC" family="Source Sans Pro" style="BOLD_ITALIC" size="16.0">
       </font>
@@ -1007,12 +666,29 @@
     <transparent>true</transparent>
     <actions>
     </actions>
+    <widget type="rectangle" version="2.0.0">
+      <name>Rectangle_Group_2</name>
+      <width>330</width>
+      <height>430</height>
+      <line_width>0</line_width>
+      <line_color>
+        <color name="GROUP-BORDER" red="150" green="155" blue="151">
+        </color>
+      </line_color>
+      <background_color>
+        <color name="GROUP-BACKGROUND" red="200" green="205" blue="201">
+        </color>
+      </background_color>
+      <corner_width>5</corner_width>
+      <corner_height>5</corner_height>
+    </widget>
     <widget type="textentry" version="3.0.0">
-      <name>Text Input_3</name>
-      <pv_name>$(P)$(R)EvtH-SP.OUT</pv_name>
-      <x>10</x>
-      <y>230</y>
-      <width>199</width>
+      <name>Text Input</name>
+      <pv_name>$(P)$(R)EvtA-SP.OUT</pv_name>
+      <x>35</x>
+      <y>50</y>
+      <width>190</width>
+      <height>25</height>
       <font>
         <font name="Fine Print" family="Source Sans Pro" style="REGULAR" size="14.0">
         </font>
@@ -1028,9 +704,10 @@
     <widget type="textentry" version="3.0.0">
       <name>Text Input</name>
       <pv_name>$(P)$(R)EvtB-SP.OUT</pv_name>
-      <x>10</x>
-      <y>50</y>
-      <width>199</width>
+      <x>35</x>
+      <y>95</y>
+      <width>190</width>
+      <height>25</height>
       <font>
         <font name="Fine Print" family="Source Sans Pro" style="REGULAR" size="14.0">
         </font>
@@ -1043,30 +720,67 @@
         </color>
       </border_color>
     </widget>
-    <widget type="textentry" version="3.0.0">
-      <name>Text Input</name>
-      <pv_name>$(P)$(R)EvtA-SP.OUT</pv_name>
-      <x>10</x>
-      <y>20</y>
-      <width>199</width>
+    <widget type="label" version="2.0.0">
+      <name>Label_18</name>
+      <text>Event Monitors</text>
+      <width>330</width>
+      <height>40</height>
       <font>
-        <font name="Fine Print" family="Source Sans Pro" style="REGULAR" size="14.0">
+        <font family="Source Sans Pro" style="BOLD_ITALIC" size="17.0">
         </font>
       </font>
+      <horizontal_alignment>1</horizontal_alignment>
+      <vertical_alignment>1</vertical_alignment>
+    </widget>
+    <widget type="textupdate" version="2.0.0">
+      <name>Text Update</name>
+      <pv_name>$(P)$(R)EvtACnt-I</pv_name>
+      <x>235</x>
+      <y>50</y>
+      <width>80</width>
+      <height>25</height>
+      <horizontal_alignment>2</horizontal_alignment>
+      <vertical_alignment>1</vertical_alignment>
+      <wrap_words>false</wrap_words>
       <actions>
       </actions>
       <border_alarm_sensitive>false</border_alarm_sensitive>
-      <border_color>
-        <color red="0" green="128" blue="255">
-        </color>
-      </border_color>
+    </widget>
+    <widget type="textupdate" version="2.0.0">
+      <name>Text Update</name>
+      <pv_name>$(P)$(R)EvtBCnt-I</pv_name>
+      <x>235</x>
+      <y>95</y>
+      <width>80</width>
+      <height>25</height>
+      <horizontal_alignment>2</horizontal_alignment>
+      <vertical_alignment>1</vertical_alignment>
+      <wrap_words>false</wrap_words>
+      <actions>
+      </actions>
+      <border_alarm_sensitive>false</border_alarm_sensitive>
+    </widget>
+    <widget type="textupdate" version="2.0.0">
+      <name>Text Update</name>
+      <pv_name>$(P)$(R)EvtCCnt-I</pv_name>
+      <x>235</x>
+      <y>140</y>
+      <width>80</width>
+      <height>25</height>
+      <horizontal_alignment>2</horizontal_alignment>
+      <vertical_alignment>1</vertical_alignment>
+      <wrap_words>false</wrap_words>
+      <actions>
+      </actions>
+      <border_alarm_sensitive>false</border_alarm_sensitive>
     </widget>
     <widget type="textentry" version="3.0.0">
       <name>Text Input</name>
       <pv_name>$(P)$(R)EvtC-SP.OUT</pv_name>
-      <x>10</x>
-      <y>80</y>
-      <width>199</width>
+      <x>35</x>
+      <y>140</y>
+      <width>190</width>
+      <height>25</height>
       <font>
         <font name="Fine Print" family="Source Sans Pro" style="REGULAR" size="14.0">
         </font>
@@ -1082,9 +796,10 @@
     <widget type="textentry" version="3.0.0">
       <name>Text Input_1</name>
       <pv_name>$(P)$(R)EvtD-SP.OUT</pv_name>
-      <x>10</x>
-      <y>110</y>
-      <width>199</width>
+      <x>35</x>
+      <y>185</y>
+      <width>190</width>
+      <height>25</height>
       <font>
         <font name="Fine Print" family="Source Sans Pro" style="REGULAR" size="14.0">
         </font>
@@ -1100,27 +815,10 @@
     <widget type="textentry" version="3.0.0">
       <name>Text Input</name>
       <pv_name>$(P)$(R)EvtE-SP.OUT</pv_name>
-      <x>10</x>
-      <y>140</y>
-      <width>199</width>
-      <font>
-        <font name="Fine Print" family="Source Sans Pro" style="REGULAR" size="14.0">
-        </font>
-      </font>
-      <actions>
-      </actions>
-      <border_alarm_sensitive>false</border_alarm_sensitive>
-      <border_color>
-        <color red="0" green="128" blue="255">
-        </color>
-      </border_color>
-    </widget>
-    <widget type="textentry" version="3.0.0">
-      <name>Text Input_2</name>
-      <pv_name>$(P)$(R)EvtG-SP.OUT</pv_name>
-      <x>10</x>
-      <y>200</y>
-      <width>199</width>
+      <x>35</x>
+      <y>230</y>
+      <width>190</width>
+      <height>25</height>
       <font>
         <font name="Fine Print" family="Source Sans Pro" style="REGULAR" size="14.0">
         </font>
@@ -1136,9 +834,48 @@
     <widget type="textentry" version="3.0.0">
       <name>Text Input_1</name>
       <pv_name>$(P)$(R)EvtF-SP.OUT</pv_name>
-      <x>10</x>
-      <y>170</y>
-      <width>199</width>
+      <x>35</x>
+      <y>275</y>
+      <width>190</width>
+      <height>25</height>
+      <font>
+        <font name="Fine Print" family="Source Sans Pro" style="REGULAR" size="14.0">
+        </font>
+      </font>
+      <actions>
+      </actions>
+      <border_alarm_sensitive>false</border_alarm_sensitive>
+      <border_color>
+        <color red="0" green="128" blue="255">
+        </color>
+      </border_color>
+    </widget>
+    <widget type="textentry" version="3.0.0">
+      <name>Text Input_2</name>
+      <pv_name>$(P)$(R)EvtG-SP.OUT</pv_name>
+      <x>35</x>
+      <y>320</y>
+      <width>190</width>
+      <height>25</height>
+      <font>
+        <font name="Fine Print" family="Source Sans Pro" style="REGULAR" size="14.0">
+        </font>
+      </font>
+      <actions>
+      </actions>
+      <border_alarm_sensitive>false</border_alarm_sensitive>
+      <border_color>
+        <color red="0" green="128" blue="255">
+        </color>
+      </border_color>
+    </widget>
+    <widget type="textentry" version="3.0.0">
+      <name>Text Input_3</name>
+      <pv_name>$(P)$(R)EvtH-SP.OUT</pv_name>
+      <x>35</x>
+      <y>366</y>
+      <width>190</width>
+      <height>25</height>
       <font>
         <font name="Fine Print" family="Source Sans Pro" style="REGULAR" size="14.0">
         </font>
@@ -1152,66 +889,12 @@
       </border_color>
     </widget>
     <widget type="textupdate" version="2.0.0">
-      <name>Text Update</name>
-      <pv_name>$(P)$(R)EvtACnt-I</pv_name>
-      <x>219</x>
-      <y>20</y>
-      <width>70</width>
-      <font>
-        <font name="Fine Print" family="Source Sans Pro" style="REGULAR" size="14.0">
-        </font>
-      </font>
-      <horizontal_alignment>2</horizontal_alignment>
-      <vertical_alignment>1</vertical_alignment>
-      <wrap_words>false</wrap_words>
-      <actions>
-      </actions>
-      <border_alarm_sensitive>false</border_alarm_sensitive>
-    </widget>
-    <widget type="textupdate" version="2.0.0">
-      <name>Text Update</name>
-      <pv_name>$(P)$(R)EvtBCnt-I</pv_name>
-      <x>219</x>
-      <y>50</y>
-      <width>70</width>
-      <font>
-        <font name="Fine Print" family="Source Sans Pro" style="REGULAR" size="14.0">
-        </font>
-      </font>
-      <horizontal_alignment>2</horizontal_alignment>
-      <vertical_alignment>1</vertical_alignment>
-      <wrap_words>false</wrap_words>
-      <actions>
-      </actions>
-      <border_alarm_sensitive>false</border_alarm_sensitive>
-    </widget>
-    <widget type="textupdate" version="2.0.0">
-      <name>Text Update</name>
-      <pv_name>$(P)$(R)EvtCCnt-I</pv_name>
-      <x>219</x>
-      <y>80</y>
-      <width>70</width>
-      <font>
-        <font name="Fine Print" family="Source Sans Pro" style="REGULAR" size="14.0">
-        </font>
-      </font>
-      <horizontal_alignment>2</horizontal_alignment>
-      <vertical_alignment>1</vertical_alignment>
-      <wrap_words>false</wrap_words>
-      <actions>
-      </actions>
-      <border_alarm_sensitive>false</border_alarm_sensitive>
-    </widget>
-    <widget type="textupdate" version="2.0.0">
       <name>Text Update_1</name>
       <pv_name>$(P)$(R)EvtDCnt-I</pv_name>
-      <x>219</x>
-      <y>110</y>
-      <width>70</width>
-      <font>
-        <font name="Fine Print" family="Source Sans Pro" style="REGULAR" size="14.0">
-        </font>
-      </font>
+      <x>235</x>
+      <y>185</y>
+      <width>80</width>
+      <height>25</height>
       <horizontal_alignment>2</horizontal_alignment>
       <vertical_alignment>1</vertical_alignment>
       <wrap_words>false</wrap_words>
@@ -1222,13 +905,10 @@
     <widget type="textupdate" version="2.0.0">
       <name>Text Update</name>
       <pv_name>$(P)$(R)EvtECnt-I</pv_name>
-      <x>219</x>
-      <y>140</y>
-      <width>70</width>
-      <font>
-        <font name="Fine Print" family="Source Sans Pro" style="REGULAR" size="14.0">
-        </font>
-      </font>
+      <x>235</x>
+      <y>230</y>
+      <width>80</width>
+      <height>25</height>
       <horizontal_alignment>2</horizontal_alignment>
       <vertical_alignment>1</vertical_alignment>
       <wrap_words>false</wrap_words>
@@ -1239,13 +919,10 @@
     <widget type="textupdate" version="2.0.0">
       <name>Text Update_1</name>
       <pv_name>$(P)$(R)EvtFCnt-I</pv_name>
-      <x>219</x>
-      <y>170</y>
-      <width>70</width>
-      <font>
-        <font name="Fine Print" family="Source Sans Pro" style="REGULAR" size="14.0">
-        </font>
-      </font>
+      <x>235</x>
+      <y>275</y>
+      <width>80</width>
+      <height>25</height>
       <horizontal_alignment>2</horizontal_alignment>
       <vertical_alignment>1</vertical_alignment>
       <wrap_words>false</wrap_words>
@@ -1256,13 +933,10 @@
     <widget type="textupdate" version="2.0.0">
       <name>Text Update_2</name>
       <pv_name>$(P)$(R)EvtGCnt-I</pv_name>
-      <x>219</x>
-      <y>200</y>
-      <width>70</width>
-      <font>
-        <font name="Fine Print" family="Source Sans Pro" style="REGULAR" size="14.0">
-        </font>
-      </font>
+      <x>235</x>
+      <y>320</y>
+      <width>80</width>
+      <height>25</height>
       <horizontal_alignment>2</horizontal_alignment>
       <vertical_alignment>1</vertical_alignment>
       <wrap_words>false</wrap_words>
@@ -1273,13 +947,10 @@
     <widget type="textupdate" version="2.0.0">
       <name>Text Update_3</name>
       <pv_name>$(P)$(R)EvtHCnt-I</pv_name>
-      <x>219</x>
-      <y>230</y>
-      <width>70</width>
-      <font>
-        <font name="Fine Print" family="Source Sans Pro" style="REGULAR" size="14.0">
-        </font>
-      </font>
+      <x>235</x>
+      <y>366</y>
+      <width>80</width>
+      <height>25</height>
       <horizontal_alignment>2</horizontal_alignment>
       <vertical_alignment>1</vertical_alignment>
       <wrap_words>false</wrap_words>
@@ -1287,14 +958,78 @@
       </actions>
       <border_alarm_sensitive>false</border_alarm_sensitive>
     </widget>
+    <widget type="label" version="2.0.0">
+      <name>Label_19</name>
+      <text>A</text>
+      <x>11</x>
+      <y>52</y>
+      <width>15</width>
+      <horizontal_alignment>2</horizontal_alignment>
+    </widget>
+    <widget type="label" version="2.0.0">
+      <name>Label_20</name>
+      <text>B</text>
+      <x>11</x>
+      <y>97</y>
+      <width>15</width>
+      <horizontal_alignment>2</horizontal_alignment>
+    </widget>
+    <widget type="label" version="2.0.0">
+      <name>Label_21</name>
+      <text>C</text>
+      <x>11</x>
+      <y>142</y>
+      <width>15</width>
+      <horizontal_alignment>2</horizontal_alignment>
+    </widget>
+    <widget type="label" version="2.0.0">
+      <name>Label_22</name>
+      <text>D</text>
+      <x>11</x>
+      <y>187</y>
+      <width>15</width>
+      <horizontal_alignment>2</horizontal_alignment>
+    </widget>
+    <widget type="label" version="2.0.0">
+      <name>Label_23</name>
+      <text>E</text>
+      <x>11</x>
+      <y>232</y>
+      <width>15</width>
+      <horizontal_alignment>2</horizontal_alignment>
+    </widget>
+    <widget type="label" version="2.0.0">
+      <name>Label_25</name>
+      <text>F</text>
+      <x>11</x>
+      <y>277</y>
+      <width>15</width>
+      <horizontal_alignment>2</horizontal_alignment>
+    </widget>
+    <widget type="label" version="2.0.0">
+      <name>Label_26</name>
+      <text>G</text>
+      <x>11</x>
+      <y>322</y>
+      <width>15</width>
+      <horizontal_alignment>2</horizontal_alignment>
+    </widget>
+    <widget type="label" version="2.0.0">
+      <name>Label_27</name>
+      <text>H</text>
+      <x>11</x>
+      <y>368</y>
+      <width>15</width>
+      <horizontal_alignment>2</horizontal_alignment>
+    </widget>
   </widget>
   <widget type="group" version="2.0.0">
     <name>Mappings</name>
-    <x>540</x>
-    <y>509</y>
-    <width>239</width>
-    <height>93</height>
-    <style>1</style>
+    <x>20</x>
+    <y>780</y>
+    <width>270</width>
+    <height>130</height>
+    <style>3</style>
     <font>
       <font name="NORMAL-SANS-BOLD-ITALIC" family="Source Sans Pro" style="BOLD_ITALIC" size="16.0">
       </font>
@@ -1306,19 +1041,52 @@
     <transparent>true</transparent>
     <actions>
     </actions>
-    <widget type="textentry" version="3.0.0">
-      <name>Text Input</name>
-      <pv_name>$(P)$(R)Evt-Blink0-SP</pv_name>
-      <x>73</x>
-      <y>10</y>
-      <width>67</width>
+    <widget type="rectangle" version="2.0.0">
+      <name>Rectangle_Group_6</name>
+      <width>270</width>
+      <height>130</height>
+      <line_width>0</line_width>
+      <line_color>
+        <color name="GROUP-BORDER" red="150" green="155" blue="151">
+        </color>
+      </line_color>
+      <background_color>
+        <color name="GROUP-BACKGROUND" red="200" green="205" blue="201">
+        </color>
+      </background_color>
+      <corner_width>5</corner_width>
+      <corner_height>5</corner_height>
+    </widget>
+    <widget type="label" version="2.0.0">
+      <name>Label_31</name>
+      <text>Mappings</text>
+      <width>270</width>
+      <height>40</height>
       <font>
-        <font name="Fine Print" family="Source Sans Pro" style="REGULAR" size="14.0">
+        <font family="Source Sans Pro" style="BOLD_ITALIC" size="17.0">
         </font>
       </font>
+      <horizontal_alignment>1</horizontal_alignment>
+      <vertical_alignment>1</vertical_alignment>
+    </widget>
+    <widget type="label" version="2.0.0">
+      <name>Label_1</name>
+      <text>PS Reset:</text>
+      <x>10</x>
+      <y>90</y>
+      <width>75</width>
+      <foreground_color>
+        <color red="0" green="0" blue="0">
+        </color>
+      </foreground_color>
+      <background_color>
+        <color red="255" green="255" blue="255">
+        </color>
+      </background_color>
+      <horizontal_alignment>2</horizontal_alignment>
+      <vertical_alignment>1</vertical_alignment>
       <actions>
       </actions>
-      <border_alarm_sensitive>false</border_alarm_sensitive>
       <border_color>
         <color red="0" green="128" blue="255">
         </color>
@@ -1326,13 +1094,10 @@
     </widget>
     <widget type="label" version="2.0.0">
       <name>Label_1</name>
-      <text>Blink Event 1</text>
-      <y>10</y>
-      <width>63</width>
-      <font>
-        <font name="Fine Print" family="Source Sans Pro" style="REGULAR" size="14.0">
-        </font>
-      </font>
+      <text>Blink:</text>
+      <x>10</x>
+      <y>50</y>
+      <width>75</width>
       <foreground_color>
         <color red="0" green="0" blue="0">
         </color>
@@ -1352,14 +1117,24 @@
     </widget>
     <widget type="textentry" version="3.0.0">
       <name>Text Input</name>
+      <pv_name>$(P)$(R)Evt-Blink0-SP</pv_name>
+      <x>95</x>
+      <y>52</y>
+      <width>70</width>
+      <actions>
+      </actions>
+      <border_alarm_sensitive>false</border_alarm_sensitive>
+      <border_color>
+        <color red="0" green="128" blue="255">
+        </color>
+      </border_color>
+    </widget>
+    <widget type="textentry" version="3.0.0">
+      <name>Text Input</name>
       <pv_name>$(P)$(R)Evt-Blink1-SP</pv_name>
-      <x>151</x>
-      <y>10</y>
-      <width>67</width>
-      <font>
-        <font name="Fine Print" family="Source Sans Pro" style="REGULAR" size="14.0">
-        </font>
-      </font>
+      <x>175</x>
+      <y>52</y>
+      <width>70</width>
       <actions>
       </actions>
       <border_alarm_sensitive>false</border_alarm_sensitive>
@@ -1371,13 +1146,9 @@
     <widget type="textentry" version="3.0.0">
       <name>Text Input</name>
       <pv_name>$(P)$(R)Evt-ResetPS-SP</pv_name>
-      <x>73</x>
-      <y>39</y>
-      <width>67</width>
-      <font>
-        <font name="Fine Print" family="Source Sans Pro" style="REGULAR" size="14.0">
-        </font>
-      </font>
+      <x>95</x>
+      <y>90</y>
+      <width>70</width>
       <actions>
       </actions>
       <border_alarm_sensitive>false</border_alarm_sensitive>
@@ -1386,40 +1157,14 @@
         </color>
       </border_color>
     </widget>
-    <widget type="label" version="2.0.0">
-      <name>Label_1</name>
-      <text>PS Reset</text>
-      <y>39</y>
-      <width>63</width>
-      <font>
-        <font name="Fine Print" family="Source Sans Pro" style="REGULAR" size="14.0">
-        </font>
-      </font>
-      <foreground_color>
-        <color red="0" green="0" blue="0">
-        </color>
-      </foreground_color>
-      <background_color>
-        <color red="255" green="255" blue="255">
-        </color>
-      </background_color>
-      <horizontal_alignment>2</horizontal_alignment>
-      <vertical_alignment>1</vertical_alignment>
-      <actions>
-      </actions>
-      <border_color>
-        <color red="0" green="128" blue="255">
-        </color>
-      </border_color>
-    </widget>
   </widget>
   <widget type="group" version="2.0.0">
     <name>Delay Compensation</name>
-    <x>323</x>
-    <y>317</y>
-    <width>207</width>
-    <height>285</height>
-    <style>1</style>
+    <x>650</x>
+    <y>495</y>
+    <width>280</width>
+    <height>413</height>
+    <style>3</style>
     <font>
       <font name="NORMAL-SANS-BOLD-ITALIC" family="Source Sans Pro" style="BOLD_ITALIC" size="16.0">
       </font>
@@ -1431,86 +1176,230 @@
     <transparent>true</transparent>
     <actions>
     </actions>
-    <widget type="textentry" version="3.0.0">
-      <name>Text Input</name>
-      <pv_name>$(P)$(R)DC-Tgt-SP</pv_name>
-      <x>105</x>
+    <widget type="rectangle" version="2.0.0">
+      <name>Rectangle_Group_8</name>
+      <width>280</width>
+      <height>413</height>
+      <line_width>0</line_width>
+      <line_color>
+        <color name="GROUP-BORDER" red="150" green="155" blue="151">
+        </color>
+      </line_color>
+      <background_color>
+        <color name="GROUP-BACKGROUND" red="200" green="205" blue="201">
+        </color>
+      </background_color>
+      <corner_width>5</corner_width>
+      <corner_height>5</corner_height>
+    </widget>
+    <widget type="label" version="2.0.0">
+      <name>Label_33</name>
+      <text>Delay Compensation</text>
+      <width>280</width>
+      <height>40</height>
+      <font>
+        <font family="Source Sans Pro" style="BOLD_ITALIC" size="17.0">
+        </font>
+      </font>
+      <horizontal_alignment>1</horizontal_alignment>
+      <vertical_alignment>1</vertical_alignment>
+    </widget>
+    <widget type="label" version="2.0.0">
+      <name>Label_1</name>
+      <text>Target Delay:</text>
+      <x>20</x>
+      <y>100</y>
+      <foreground_color>
+        <color red="0" green="0" blue="0">
+        </color>
+      </foreground_color>
+      <background_color>
+        <color red="255" green="255" blue="255">
+        </color>
+      </background_color>
+      <horizontal_alignment>2</horizontal_alignment>
+      <vertical_alignment>1</vertical_alignment>
+      <actions>
+      </actions>
+      <border_color>
+        <color red="0" green="128" blue="255">
+        </color>
+      </border_color>
+    </widget>
+    <widget type="label" version="2.0.0">
+      <name>Label_1</name>
+      <text>Actual Delay:</text>
+      <x>20</x>
+      <y>195</y>
+      <foreground_color>
+        <color red="0" green="0" blue="0">
+        </color>
+      </foreground_color>
+      <background_color>
+        <color red="255" green="255" blue="255">
+        </color>
+      </background_color>
+      <horizontal_alignment>2</horizontal_alignment>
+      <vertical_alignment>1</vertical_alignment>
+      <actions>
+      </actions>
+      <border_color>
+        <color red="0" green="128" blue="255">
+        </color>
+      </border_color>
+    </widget>
+    <widget type="label" version="2.0.0">
+      <name>Label_1</name>
+      <text>Correction:</text>
+      <x>20</x>
+      <y>235</y>
+      <foreground_color>
+        <color red="0" green="0" blue="0">
+        </color>
+      </foreground_color>
+      <background_color>
+        <color red="255" green="255" blue="255">
+        </color>
+      </background_color>
+      <horizontal_alignment>2</horizontal_alignment>
+      <vertical_alignment>1</vertical_alignment>
+      <actions>
+      </actions>
+      <border_color>
+        <color red="0" green="128" blue="255">
+        </color>
+      </border_color>
+    </widget>
+    <widget type="label" version="2.0.0">
+      <name>Label_1</name>
+      <text>Loop Trk:</text>
+      <x>20</x>
+      <y>275</y>
+      <foreground_color>
+        <color red="0" green="0" blue="0">
+        </color>
+      </foreground_color>
+      <background_color>
+        <color red="255" green="255" blue="255">
+        </color>
+      </background_color>
+      <horizontal_alignment>2</horizontal_alignment>
+      <vertical_alignment>1</vertical_alignment>
+      <actions>
+      </actions>
+      <border_color>
+        <color red="0" green="128" blue="255">
+        </color>
+      </border_color>
+    </widget>
+    <widget type="label" version="2.0.0">
+      <name>Label_1</name>
+      <text>Master Rx:</text>
+      <x>20</x>
+      <y>315</y>
+      <foreground_color>
+        <color red="0" green="0" blue="0">
+        </color>
+      </foreground_color>
+      <background_color>
+        <color red="255" green="255" blue="255">
+        </color>
+      </background_color>
+      <horizontal_alignment>2</horizontal_alignment>
+      <vertical_alignment>1</vertical_alignment>
+      <actions>
+      </actions>
+      <border_color>
+        <color red="0" green="128" blue="255">
+        </color>
+      </border_color>
+    </widget>
+    <widget type="label" version="2.0.0">
+      <name>Label</name>
+      <text>Enable:</text>
+      <x>20</x>
       <y>50</y>
-      <width>91</width>
-      <height>19</height>
+      <foreground_color>
+        <color red="0" green="0" blue="0">
+        </color>
+      </foreground_color>
+      <background_color>
+        <color red="255" green="255" blue="255">
+        </color>
+      </background_color>
+      <horizontal_alignment>2</horizontal_alignment>
+      <vertical_alignment>1</vertical_alignment>
+      <actions>
+      </actions>
+      <border_color>
+        <color red="0" green="128" blue="255">
+        </color>
+      </border_color>
+    </widget>
+    <widget type="label" version="2.0.0">
+      <name>Label_1</name>
+      <text>Status:</text>
+      <x>20</x>
+      <y>154</y>
+      <foreground_color>
+        <color red="0" green="0" blue="0">
+        </color>
+      </foreground_color>
+      <background_color>
+        <color red="255" green="255" blue="255">
+        </color>
+      </background_color>
+      <horizontal_alignment>2</horizontal_alignment>
+      <vertical_alignment>1</vertical_alignment>
+      <actions>
+      </actions>
+      <border_color>
+        <color red="0" green="128" blue="255">
+        </color>
+      </border_color>
+    </widget>
+    <widget type="label" version="2.0.0">
+      <name>Label_1</name>
+      <text>ID:</text>
+      <x>20</x>
+      <y>355</y>
+      <foreground_color>
+        <color red="0" green="0" blue="0">
+        </color>
+      </foreground_color>
+      <background_color>
+        <color red="255" green="255" blue="255">
+        </color>
+      </background_color>
+      <horizontal_alignment>2</horizontal_alignment>
+      <vertical_alignment>1</vertical_alignment>
+      <actions>
+      </actions>
+      <border_color>
+        <color red="0" green="128" blue="255">
+        </color>
+      </border_color>
+    </widget>
+    <widget type="combo" version="2.0.0">
+      <name>Menu Button</name>
+      <pv_name>$(P)$(R)DC-Ena-Sel</pv_name>
+      <x>130</x>
+      <y>50</y>
+      <width>120</width>
+      <height>25</height>
       <font>
         <font name="Fine Print" family="Source Sans Pro" style="REGULAR" size="14.0">
         </font>
       </font>
-      <actions>
-      </actions>
-      <border_color>
-        <color red="0" green="128" blue="255">
-        </color>
-      </border_color>
+      <border_alarm_sensitive>false</border_alarm_sensitive>
     </widget>
-    <widget type="label" version="2.0.0">
-      <name>Label_1</name>
-      <text>Target Delay</text>
-      <x>10</x>
-      <y>51</y>
-      <width>85</width>
-      <foreground_color>
-        <color red="0" green="0" blue="0">
-        </color>
-      </foreground_color>
-      <background_color>
-        <color red="255" green="255" blue="255">
-        </color>
-      </background_color>
-      <horizontal_alignment>2</horizontal_alignment>
-      <vertical_alignment>1</vertical_alignment>
-      <actions>
-      </actions>
-      <border_color>
-        <color red="0" green="128" blue="255">
-        </color>
-      </border_color>
-    </widget>
-    <widget type="label" version="2.0.0">
-      <name>Label_1</name>
-      <text>Actual Delay</text>
-      <x>10</x>
-      <y>107</y>
-      <width>85</width>
-      <foreground_color>
-        <color red="0" green="0" blue="0">
-        </color>
-      </foreground_color>
-      <background_color>
-        <color red="255" green="255" blue="255">
-        </color>
-      </background_color>
-      <horizontal_alignment>2</horizontal_alignment>
-      <vertical_alignment>1</vertical_alignment>
-      <actions>
-      </actions>
-      <border_color>
-        <color red="0" green="128" blue="255">
-        </color>
-      </border_color>
-    </widget>
-    <widget type="label" version="2.0.0">
-      <name>Label_1</name>
-      <text>Correction</text>
-      <x>10</x>
-      <y>135</y>
-      <width>85</width>
-      <foreground_color>
-        <color red="0" green="0" blue="0">
-        </color>
-      </foreground_color>
-      <background_color>
-        <color red="255" green="255" blue="255">
-        </color>
-      </background_color>
-      <horizontal_alignment>2</horizontal_alignment>
-      <vertical_alignment>1</vertical_alignment>
+    <widget type="textentry" version="3.0.0">
+      <name>Text Input</name>
+      <pv_name>$(P)$(R)DC-Tgt-SP</pv_name>
+      <x>130</x>
+      <y>100</y>
+      <width>120</width>
+      <height>30</height>
       <actions>
       </actions>
       <border_color>
@@ -1521,13 +1410,10 @@
     <widget type="textupdate" version="2.0.0">
       <name>Text Update_1</name>
       <pv_name>$(P)$(R)DC-Msrd-I</pv_name>
-      <x>106</x>
-      <y>105</y>
-      <width>90</width>
-      <font>
-        <font name="Fine Print" family="Source Sans Pro" style="REGULAR" size="14.0">
-        </font>
-      </font>
+      <x>130</x>
+      <y>195</y>
+      <width>120</width>
+      <height>25</height>
       <horizontal_alignment>1</horizontal_alignment>
       <vertical_alignment>1</vertical_alignment>
       <wrap_words>false</wrap_words>
@@ -1537,205 +1423,62 @@
     <widget type="textupdate" version="2.0.0">
       <name>Text Update_1</name>
       <pv_name>$(P)$(R)DC-Corr-I</pv_name>
-      <x>106</x>
-      <y>133</y>
-      <width>90</width>
-      <font>
-        <font name="Fine Print" family="Source Sans Pro" style="REGULAR" size="14.0">
-        </font>
-      </font>
+      <x>130</x>
+      <y>235</y>
+      <width>120</width>
+      <height>25</height>
       <horizontal_alignment>1</horizontal_alignment>
       <vertical_alignment>1</vertical_alignment>
       <wrap_words>false</wrap_words>
       <actions>
       </actions>
-    </widget>
-    <widget type="label" version="2.0.0">
-      <name>Label_1</name>
-      <text>Loop Trk</text>
-      <x>10</x>
-      <y>163</y>
-      <width>85</width>
-      <foreground_color>
-        <color red="0" green="0" blue="0">
-        </color>
-      </foreground_color>
-      <background_color>
-        <color red="255" green="255" blue="255">
-        </color>
-      </background_color>
-      <horizontal_alignment>2</horizontal_alignment>
-      <vertical_alignment>1</vertical_alignment>
-      <actions>
-      </actions>
-      <border_color>
-        <color red="0" green="128" blue="255">
-        </color>
-      </border_color>
     </widget>
     <widget type="textupdate" version="2.0.0">
       <name>Text Update_1</name>
       <pv_name>$(P)$(R)DC-LckTrk-Sts</pv_name>
-      <x>106</x>
-      <y>161</y>
-      <width>90</width>
-      <font>
-        <font name="Fine Print" family="Source Sans Pro" style="REGULAR" size="14.0">
-        </font>
-      </font>
+      <x>130</x>
+      <y>275</y>
+      <width>120</width>
+      <height>25</height>
       <horizontal_alignment>1</horizontal_alignment>
       <vertical_alignment>1</vertical_alignment>
       <wrap_words>false</wrap_words>
       <actions>
       </actions>
-    </widget>
-    <widget type="label" version="2.0.0">
-      <name>Label_1</name>
-      <text>Master Rx</text>
-      <x>10</x>
-      <y>191</y>
-      <width>85</width>
-      <foreground_color>
-        <color red="0" green="0" blue="0">
-        </color>
-      </foreground_color>
-      <background_color>
-        <color red="255" green="255" blue="255">
-        </color>
-      </background_color>
-      <horizontal_alignment>2</horizontal_alignment>
-      <vertical_alignment>1</vertical_alignment>
-      <actions>
-      </actions>
-      <border_color>
-        <color red="0" green="128" blue="255">
-        </color>
-      </border_color>
     </widget>
     <widget type="textupdate" version="2.0.0">
       <name>Text Update_1</name>
       <pv_name>$(P)$(R)DC-LckDat-Sts</pv_name>
-      <x>106</x>
-      <y>189</y>
-      <width>90</width>
-      <font>
-        <font name="Fine Print" family="Source Sans Pro" style="REGULAR" size="14.0">
-        </font>
-      </font>
+      <x>130</x>
+      <y>315</y>
+      <width>120</width>
+      <height>25</height>
       <horizontal_alignment>1</horizontal_alignment>
       <vertical_alignment>1</vertical_alignment>
       <wrap_words>false</wrap_words>
       <actions>
       </actions>
-    </widget>
-    <widget type="combo" version="2.0.0">
-      <name>Menu Button</name>
-      <pv_name>$(P)$(R)DC-Ena-Sel</pv_name>
-      <x>105</x>
-      <y>20</y>
-      <width>91</width>
-      <height>20</height>
-      <font>
-        <font name="Fine Print" family="Source Sans Pro" style="REGULAR" size="14.0">
-        </font>
-      </font>
-      <border_alarm_sensitive>false</border_alarm_sensitive>
-    </widget>
-    <widget type="label" version="2.0.0">
-      <name>Label</name>
-      <text>Enable</text>
-      <x>15</x>
-      <y>20</y>
-      <width>76</width>
-      <foreground_color>
-        <color red="0" green="0" blue="0">
-        </color>
-      </foreground_color>
-      <background_color>
-        <color red="255" green="255" blue="255">
-        </color>
-      </background_color>
-      <horizontal_alignment>2</horizontal_alignment>
-      <vertical_alignment>1</vertical_alignment>
-      <actions>
-      </actions>
-      <border_color>
-        <color red="0" green="128" blue="255">
-        </color>
-      </border_color>
-    </widget>
-    <widget type="label" version="2.0.0">
-      <name>Label_1</name>
-      <text>Status</text>
-      <x>10</x>
-      <y>79</y>
-      <width>85</width>
-      <foreground_color>
-        <color red="0" green="0" blue="0">
-        </color>
-      </foreground_color>
-      <background_color>
-        <color red="255" green="255" blue="255">
-        </color>
-      </background_color>
-      <horizontal_alignment>2</horizontal_alignment>
-      <vertical_alignment>1</vertical_alignment>
-      <actions>
-      </actions>
-      <border_color>
-        <color red="0" green="128" blue="255">
-        </color>
-      </border_color>
     </widget>
     <widget type="textupdate" version="2.0.0">
       <name>Text Update_1</name>
       <pv_name>$(P)$(R)DC-Lck-Sts</pv_name>
-      <x>106</x>
-      <y>77</y>
-      <width>90</width>
-      <font>
-        <font name="Fine Print" family="Source Sans Pro" style="REGULAR" size="14.0">
-        </font>
-      </font>
+      <x>130</x>
+      <y>154</y>
+      <width>120</width>
+      <height>25</height>
       <horizontal_alignment>1</horizontal_alignment>
       <vertical_alignment>1</vertical_alignment>
       <wrap_words>false</wrap_words>
       <actions>
       </actions>
     </widget>
-    <widget type="label" version="2.0.0">
-      <name>Label_1</name>
-      <text>ID</text>
-      <x>10</x>
-      <y>223</y>
-      <width>85</width>
-      <foreground_color>
-        <color red="0" green="0" blue="0">
-        </color>
-      </foreground_color>
-      <background_color>
-        <color red="255" green="255" blue="255">
-        </color>
-      </background_color>
-      <horizontal_alignment>2</horizontal_alignment>
-      <vertical_alignment>1</vertical_alignment>
-      <actions>
-      </actions>
-      <border_color>
-        <color red="0" green="128" blue="255">
-        </color>
-      </border_color>
-    </widget>
     <widget type="textupdate" version="2.0.0">
       <name>Text Update_1</name>
       <pv_name>$(P)$(R)DC-ID-I</pv_name>
-      <x>106</x>
-      <y>221</y>
-      <width>90</width>
-      <font>
-        <font name="Fine Print" family="Source Sans Pro" style="REGULAR" size="14.0">
-        </font>
-      </font>
+      <x>130</x>
+      <y>355</y>
+      <width>120</width>
+      <height>25</height>
       <format>4</format>
       <horizontal_alignment>1</horizontal_alignment>
       <vertical_alignment>1</vertical_alignment>
@@ -1746,11 +1489,11 @@
   </widget>
   <widget type="group" version="2.0.0">
     <name>Software Event</name>
-    <x>540</x>
-    <y>408</y>
-    <width>240</width>
-    <height>94</height>
-    <style>1</style>
+    <x>20</x>
+    <y>625</y>
+    <width>270</width>
+    <height>140</height>
+    <style>3</style>
     <font>
       <font name="NORMAL-SANS-BOLD-ITALIC" family="Source Sans Pro" style="BOLD_ITALIC" size="16.0">
       </font>
@@ -1762,16 +1505,40 @@
     <transparent>true</transparent>
     <actions>
     </actions>
+    <widget type="rectangle" version="2.0.0">
+      <name>Rectangle_Group_4</name>
+      <width>270</width>
+      <height>140</height>
+      <line_width>0</line_width>
+      <line_color>
+        <color name="GROUP-BORDER" red="150" green="155" blue="151">
+        </color>
+      </line_color>
+      <background_color>
+        <color name="GROUP-BACKGROUND" red="200" green="205" blue="201">
+        </color>
+      </background_color>
+      <corner_width>5</corner_width>
+      <corner_height>5</corner_height>
+    </widget>
+    <widget type="label" version="2.0.0">
+      <name>Label_30</name>
+      <text>Software Event</text>
+      <width>270</width>
+      <height>40</height>
+      <font>
+        <font family="Source Sans Pro" style="BOLD_ITALIC" size="17.0">
+        </font>
+      </font>
+      <horizontal_alignment>1</horizontal_alignment>
+      <vertical_alignment>1</vertical_alignment>
+    </widget>
     <widget type="textentry" version="3.0.0">
       <name>Text Input</name>
       <pv_name>$(P)$(R)EvtCode-SP</pv_name>
-      <x>112</x>
-      <y>15</y>
+      <x>132</x>
+      <y>53</y>
       <width>111</width>
-      <font>
-        <font name="Fine Print" family="Source Sans Pro" style="REGULAR" size="14.0">
-        </font>
-      </font>
       <actions>
       </actions>
       <border_color>
@@ -1781,14 +1548,9 @@
     </widget>
     <widget type="label" version="2.0.0">
       <name>Label_1</name>
-      <text>Send Event</text>
-      <x>6</x>
-      <y>15</y>
-      <width>85</width>
-      <font>
-        <font name="Fine Print" family="Source Sans Pro" style="REGULAR" size="14.0">
-        </font>
-      </font>
+      <text>Send Event:</text>
+      <x>20</x>
+      <y>51</y>
       <foreground_color>
         <color red="0" green="0" blue="0">
         </color>
@@ -1808,13 +1570,10 @@
     </widget>
     <widget type="label" version="2.0.0">
       <name>Label_1</name>
-      <text>Timestamp Tx</text>
-      <y>45</y>
-      <width>97</width>
-      <font>
-        <font name="Fine Print" family="Source Sans Pro" style="REGULAR" size="14.0">
-        </font>
-      </font>
+      <text>Timestamp Tx:</text>
+      <x>20</x>
+      <y>93</y>
+      <height>25</height>
       <foreground_color>
         <color red="0" green="0" blue="0">
         </color>
@@ -1835,10 +1594,10 @@
     <widget type="combo" version="2.0.0">
       <name>Menu Button</name>
       <pv_name>$(P)$(R)TimeSrc-Sel</pv_name>
-      <x>112</x>
-      <y>45</y>
-      <width>117</width>
-      <height>20</height>
+      <x>132</x>
+      <y>93</y>
+      <width>111</width>
+      <height>25</height>
       <font>
         <font name="Fine Print" family="Source Sans Pro" style="REGULAR" size="14.0">
         </font>
@@ -1856,31 +1615,36 @@
   </widget>
   <widget type="label" version="2.0.0">
     <name>Label_24</name>
-    <text>  MRF EVR-MTCA-300U - Expert Panel</text>
-    <width>1580</width>
-    <height>40</height>
-    <font>
-      <font family="Source Sans Pro" style="BOLD_ITALIC" size="21.0">
+    <class>TITLE</class>
+    <text>  MRF EVR-MTCA-300U</text>
+    <x use_class="true">20</x>
+    <y use_class="true">0</y>
+    <width>650</width>
+    <height use_class="true">50</height>
+    <font use_class="true">
+      <font name="Header 1" family="Source Sans Pro" style="BOLD_ITALIC" size="36.0">
       </font>
     </font>
-    <foreground_color>
-      <color name="Background" red="220" green="225" blue="221">
+    <foreground_color use_class="true">
+      <color name="HEADER-TEXT" red="0" green="0" blue="0">
       </color>
     </foreground_color>
     <background_color>
-      <color name="PRIMARY-DARK" red="31" green="83" blue="102">
+      <color red="31" green="83" blue="102">
       </color>
     </background_color>
-    <transparent>false</transparent>
-    <vertical_alignment>1</vertical_alignment>
+    <transparent use_class="true">true</transparent>
+    <horizontal_alignment use_class="true">0</horizontal_alignment>
+    <vertical_alignment use_class="true">1</vertical_alignment>
+    <wrap_words use_class="true">false</wrap_words>
   </widget>
   <widget type="group" version="2.0.0">
     <name>Sequencers</name>
-    <x>800</x>
-    <y>60</y>
-    <width>769</width>
-    <height>542</height>
-    <style>1</style>
+    <x>945</x>
+    <y>70</y>
+    <width>919</width>
+    <height>838</height>
+    <style>3</style>
     <font>
       <font name="NORMAL-SANS-BOLD-ITALIC" family="Source Sans Pro" style="BOLD_ITALIC" size="16.0">
       </font>
@@ -1892,11 +1656,39 @@
     <transparent>true</transparent>
     <actions>
     </actions>
+    <widget type="rectangle" version="2.0.0">
+      <name>Rectangle_Group_5</name>
+      <width>919</width>
+      <height>838</height>
+      <line_width>0</line_width>
+      <line_color>
+        <color name="GROUP-BORDER" red="150" green="155" blue="151">
+        </color>
+      </line_color>
+      <background_color>
+        <color name="GROUP-BACKGROUND" red="200" green="205" blue="201">
+        </color>
+      </background_color>
+      <corner_width>5</corner_width>
+      <corner_height>5</corner_height>
+    </widget>
+    <widget type="rectangle" version="2.0.0">
+      <name>Rectangle</name>
+      <x>19</x>
+      <y>66</y>
+      <width>880</width>
+      <height>750</height>
+      <line_width>0</line_width>
+      <background_color>
+        <color name="Background" red="220" green="225" blue="221">
+        </color>
+      </background_color>
+    </widget>
     <widget type="navtabs" version="2.0.0">
       <name>Navigation Tabs</name>
       <tabs>
         <tab>
-          <name>SofSeq0</name>
+          <name>Soft 0</name>
           <file>_sequencer.bob</file>
           <macros>
             <SS>SoftSeq0</SS>
@@ -1904,7 +1696,7 @@
           <group_name></group_name>
         </tab>
         <tab>
-          <name>SofSeq1</name>
+          <name>Soft 1</name>
           <file>_sequencer.bob</file>
           <macros>
             <SS>SoftSeq1</SS>
@@ -1912,7 +1704,7 @@
           <group_name></group_name>
         </tab>
         <tab>
-          <name>SofSeq2</name>
+          <name>Soft 2</name>
           <file>_sequencer.bob</file>
           <macros>
             <SS>SoftSeq2</SS>
@@ -1920,16 +1712,450 @@
           <group_name></group_name>
         </tab>
       </tabs>
-      <x>5</x>
-      <y>15</y>
-      <width>755</width>
-      <height>493</height>
+      <x>19</x>
+      <y>40</y>
+      <width>880</width>
+      <height>776</height>
       <direction>0</direction>
-      <tab_height>20</tab_height>
+      <tab_height>24</tab_height>
       <font>
-        <font name="Fine Print" family="Source Sans Pro" style="REGULAR" size="14.0">
+        <font family="Source Sans Pro Semibold" style="REGULAR" size="14.0">
         </font>
       </font>
     </widget>
+    <widget type="label" version="2.0.0">
+      <name>Label_16</name>
+      <class>HEADER3</class>
+      <text>Sequencers</text>
+      <width>919</width>
+      <height>40</height>
+      <font use_class="true">
+        <font name="Header 3" family="Source Sans Pro" style="BOLD_ITALIC" size="18.0">
+        </font>
+      </font>
+      <foreground_color use_class="true">
+        <color name="Text" red="25" green="25" blue="25">
+        </color>
+      </foreground_color>
+      <horizontal_alignment>1</horizontal_alignment>
+      <vertical_alignment>1</vertical_alignment>
+    </widget>
+  </widget>
+  <widget type="group" version="2.0.0">
+    <name>Status</name>
+    <x>20</x>
+    <y>70</y>
+    <width>270</width>
+    <height>540</height>
+    <style>3</style>
+    <font>
+      <font name="NORMAL-SANS-BOLD-ITALIC" family="Source Sans Pro" style="BOLD_ITALIC" size="16.0">
+      </font>
+    </font>
+    <foreground_color>
+      <color name="PRIMARY-DARK" red="31" green="83" blue="102">
+      </color>
+    </foreground_color>
+    <transparent>true</transparent>
+    <actions>
+    </actions>
+    <widget type="rectangle" version="2.0.0">
+      <name>Rectangle_Group_1</name>
+      <width>270</width>
+      <height>540</height>
+      <line_width>0</line_width>
+      <line_color>
+        <color name="GROUP-BORDER" red="150" green="155" blue="151">
+        </color>
+      </line_color>
+      <background_color>
+        <color name="GROUP-BACKGROUND" red="200" green="205" blue="201">
+        </color>
+      </background_color>
+      <corner_width>5</corner_width>
+      <corner_height>5</corner_height>
+    </widget>
+    <widget type="label" version="2.0.0">
+      <name>Label_17</name>
+      <text>Status</text>
+      <width>270</width>
+      <height>40</height>
+      <font>
+        <font family="Source Sans Pro" style="BOLD_ITALIC" size="17.0">
+        </font>
+      </font>
+      <horizontal_alignment>1</horizontal_alignment>
+      <vertical_alignment>1</vertical_alignment>
+    </widget>
+    <widget type="label" version="2.0.0">
+      <name>Label_6</name>
+      <text>Enabled:</text>
+      <x>10</x>
+      <y>50</y>
+      <foreground_color>
+        <color red="0" green="0" blue="0">
+        </color>
+      </foreground_color>
+      <background_color>
+        <color red="255" green="255" blue="255">
+        </color>
+      </background_color>
+      <horizontal_alignment>2</horizontal_alignment>
+      <vertical_alignment>1</vertical_alignment>
+      <actions>
+      </actions>
+      <border_color>
+        <color red="0" green="128" blue="255">
+        </color>
+      </border_color>
+    </widget>
+    <widget type="label" version="2.0.0">
+      <name>Label_7</name>
+      <text>Link:</text>
+      <x>10</x>
+      <y>100</y>
+      <foreground_color>
+        <color red="0" green="0" blue="0">
+        </color>
+      </foreground_color>
+      <background_color>
+        <color red="255" green="255" blue="255">
+        </color>
+      </background_color>
+      <horizontal_alignment>2</horizontal_alignment>
+      <vertical_alignment>1</vertical_alignment>
+      <actions>
+      </actions>
+      <border_color>
+        <color red="0" green="128" blue="255">
+        </color>
+      </border_color>
+    </widget>
+    <widget type="label" version="2.0.0">
+      <name>Label_8</name>
+      <text>PLL:</text>
+      <x>10</x>
+      <y>140</y>
+      <foreground_color>
+        <color red="0" green="0" blue="0">
+        </color>
+      </foreground_color>
+      <background_color>
+        <color red="255" green="255" blue="255">
+        </color>
+      </background_color>
+      <horizontal_alignment>2</horizontal_alignment>
+      <vertical_alignment>1</vertical_alignment>
+      <actions>
+      </actions>
+      <border_color>
+        <color red="0" green="128" blue="255">
+        </color>
+      </border_color>
+    </widget>
+    <widget type="label" version="2.0.0">
+      <name>Label_11</name>
+      <text>Time:</text>
+      <x>10</x>
+      <y>190</y>
+      <foreground_color>
+        <color red="0" green="0" blue="0">
+        </color>
+      </foreground_color>
+      <background_color>
+        <color red="255" green="255" blue="255">
+        </color>
+      </background_color>
+      <horizontal_alignment>2</horizontal_alignment>
+      <vertical_alignment>1</vertical_alignment>
+      <actions>
+      </actions>
+      <border_color>
+        <color red="0" green="128" blue="255">
+        </color>
+      </border_color>
+    </widget>
+    <widget type="label" version="2.0.0">
+      <name>Label_9</name>
+      <text>Link Err Cnt:</text>
+      <x>10</x>
+      <y>240</y>
+      <foreground_color>
+        <color red="0" green="0" blue="0">
+        </color>
+      </foreground_color>
+      <background_color>
+        <color red="255" green="255" blue="255">
+        </color>
+      </background_color>
+      <horizontal_alignment>2</horizontal_alignment>
+      <vertical_alignment>1</vertical_alignment>
+      <actions>
+      </actions>
+      <border_color>
+        <color red="0" green="128" blue="255">
+        </color>
+      </border_color>
+    </widget>
+    <widget type="label" version="2.0.0">
+      <name>Label_10</name>
+      <text>HBt TIMO Cnt:</text>
+      <x>10</x>
+      <y>280</y>
+      <foreground_color>
+        <color red="0" green="0" blue="0">
+        </color>
+      </foreground_color>
+      <background_color>
+        <color red="255" green="255" blue="255">
+        </color>
+      </background_color>
+      <horizontal_alignment>2</horizontal_alignment>
+      <vertical_alignment>1</vertical_alignment>
+      <wrap_words>false</wrap_words>
+      <actions>
+      </actions>
+      <border_color>
+        <color red="0" green="128" blue="255">
+        </color>
+      </border_color>
+    </widget>
+    <widget type="label" version="2.0.0">
+      <name>Label_12</name>
+      <text>Fw Version:</text>
+      <x>10</x>
+      <y>330</y>
+      <foreground_color>
+        <color red="0" green="0" blue="0">
+        </color>
+      </foreground_color>
+      <background_color>
+        <color red="255" green="255" blue="255">
+        </color>
+      </background_color>
+      <horizontal_alignment>2</horizontal_alignment>
+      <vertical_alignment>1</vertical_alignment>
+      <actions>
+      </actions>
+      <border_color>
+        <color red="0" green="128" blue="255">
+        </color>
+      </border_color>
+    </widget>
+    <widget type="textupdate" version="2.0.0">
+      <name>Text Update_6</name>
+      <pv_name>$(P)$(R)Ena-Sel</pv_name>
+      <x>120</x>
+      <y>50</y>
+      <width>128</width>
+      <height>25</height>
+      <horizontal_alignment>1</horizontal_alignment>
+      <vertical_alignment>1</vertical_alignment>
+      <wrap_words>false</wrap_words>
+      <actions>
+      </actions>
+    </widget>
+    <widget type="textupdate" version="2.0.0">
+      <name>Text Update_7</name>
+      <pv_name>$(P)$(R)Link-Sts</pv_name>
+      <x>120</x>
+      <y>100</y>
+      <width>128</width>
+      <height>25</height>
+      <horizontal_alignment>1</horizontal_alignment>
+      <vertical_alignment>1</vertical_alignment>
+      <wrap_words>false</wrap_words>
+      <actions>
+      </actions>
+    </widget>
+    <widget type="textupdate" version="2.0.0">
+      <name>Text Update_8</name>
+      <pv_name>$(P)$(R)Pll-Sts</pv_name>
+      <x>120</x>
+      <y>140</y>
+      <width>128</width>
+      <height>25</height>
+      <horizontal_alignment>1</horizontal_alignment>
+      <vertical_alignment>1</vertical_alignment>
+      <wrap_words>false</wrap_words>
+      <actions>
+      </actions>
+    </widget>
+    <widget type="textupdate" version="2.0.0">
+      <name>Text Update_11</name>
+      <pv_name>$(P)$(R)Time-Valid-Sts</pv_name>
+      <x>120</x>
+      <y>190</y>
+      <width>128</width>
+      <height>25</height>
+      <horizontal_alignment>1</horizontal_alignment>
+      <vertical_alignment>1</vertical_alignment>
+      <wrap_words>false</wrap_words>
+      <actions>
+      </actions>
+    </widget>
+    <widget type="textupdate" version="2.0.0">
+      <name>Text Update_9</name>
+      <pv_name>$(P)$(R)Cnt-RxErr-I</pv_name>
+      <x>120</x>
+      <y>240</y>
+      <width>128</width>
+      <height>25</height>
+      <horizontal_alignment>1</horizontal_alignment>
+      <vertical_alignment>1</vertical_alignment>
+      <wrap_words>false</wrap_words>
+      <actions>
+      </actions>
+    </widget>
+    <widget type="textupdate" version="2.0.0">
+      <name>Text Update_10</name>
+      <pv_name>$(P)$(R)Cnt-LinkTimo-I</pv_name>
+      <x>120</x>
+      <y>280</y>
+      <width>128</width>
+      <height>25</height>
+      <horizontal_alignment>1</horizontal_alignment>
+      <vertical_alignment>1</vertical_alignment>
+      <wrap_words>false</wrap_words>
+      <actions>
+      </actions>
+    </widget>
+    <widget type="textupdate" version="2.0.0">
+      <name>Text Update_12</name>
+      <pv_name>$(P)$(R)FwVer-I</pv_name>
+      <x>120</x>
+      <y>330</y>
+      <width>128</width>
+      <height>25</height>
+      <horizontal_alignment>1</horizontal_alignment>
+      <vertical_alignment>1</vertical_alignment>
+      <wrap_words>false</wrap_words>
+      <actions>
+      </actions>
+    </widget>
+    <widget type="label" version="2.0.0">
+      <name>Label_13</name>
+      <text>Sw Version:</text>
+      <x>10</x>
+      <y>395</y>
+      <foreground_color>
+        <color red="0" green="0" blue="0">
+        </color>
+      </foreground_color>
+      <background_color>
+        <color red="255" green="255" blue="255">
+        </color>
+      </background_color>
+      <horizontal_alignment>2</horizontal_alignment>
+      <vertical_alignment>1</vertical_alignment>
+      <actions>
+      </actions>
+      <border_color>
+        <color red="0" green="128" blue="255">
+        </color>
+      </border_color>
+    </widget>
+    <widget type="textupdate" version="2.0.0">
+      <name>Text Update_13</name>
+      <pv_name>$(P)$(R)SwVer-I</pv_name>
+      <x>120</x>
+      <y>395</y>
+      <width>130</width>
+      <height>25</height>
+      <horizontal_alignment>1</horizontal_alignment>
+      <vertical_alignment>1</vertical_alignment>
+      <wrap_words>false</wrap_words>
+      <actions>
+      </actions>
+    </widget>
+    <widget type="label" version="2.0.0">
+      <name>Label_14</name>
+      <text>HW Model:</text>
+      <x>10</x>
+      <y>435</y>
+      <foreground_color>
+        <color red="0" green="0" blue="0">
+        </color>
+      </foreground_color>
+      <background_color>
+        <color red="255" green="255" blue="255">
+        </color>
+      </background_color>
+      <horizontal_alignment>2</horizontal_alignment>
+      <vertical_alignment>1</vertical_alignment>
+      <actions>
+      </actions>
+      <border_color>
+        <color red="0" green="128" blue="255">
+        </color>
+      </border_color>
+    </widget>
+    <widget type="textupdate" version="2.0.0">
+      <name>Text Update_14</name>
+      <pv_name>$(P)$(R)HwType-I</pv_name>
+      <x>120</x>
+      <y>435</y>
+      <width>130</width>
+      <height>25</height>
+      <horizontal_alignment>1</horizontal_alignment>
+      <vertical_alignment>1</vertical_alignment>
+      <wrap_words>false</wrap_words>
+      <actions>
+      </actions>
+    </widget>
+    <widget type="textupdate" version="2.0.0">
+      <name>Text Update_15</name>
+      <pv_name>$(P)$(R)Pos-I</pv_name>
+      <x>120</x>
+      <y>485</y>
+      <width>130</width>
+      <height>25</height>
+      <horizontal_alignment>1</horizontal_alignment>
+      <vertical_alignment>1</vertical_alignment>
+      <wrap_words>false</wrap_words>
+      <actions>
+      </actions>
+    </widget>
+    <widget type="label" version="2.0.0">
+      <name>Label_15</name>
+      <text>Position:</text>
+      <x>10</x>
+      <y>485</y>
+      <foreground_color>
+        <color red="0" green="0" blue="0">
+        </color>
+      </foreground_color>
+      <background_color>
+        <color red="255" green="255" blue="255">
+        </color>
+      </background_color>
+      <horizontal_alignment>2</horizontal_alignment>
+      <vertical_alignment>1</vertical_alignment>
+      <actions>
+      </actions>
+      <border_color>
+        <color red="0" green="128" blue="255">
+        </color>
+      </border_color>
+    </widget>
+  </widget>
+  <widget type="label" version="2.0.0">
+    <name>subtitle</name>
+    <text>Expert Panel</text>
+    <x>1632</x>
+    <y>20</y>
+    <width>230</width>
+    <height>30</height>
+    <font>
+      <font name="Header 2" family="Source Sans Pro" style="BOLD_ITALIC" size="21.0">
+      </font>
+    </font>
+    <foreground_color>
+      <color name="HEADER-TEXT" red="0" green="0" blue="0">
+      </color>
+    </foreground_color>
+    <horizontal_alignment>2</horizontal_alignment>
+    <vertical_alignment>2</vertical_alignment>
+    <wrap_words>false</wrap_words>
   </widget>
 </display>

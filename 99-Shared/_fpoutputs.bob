@@ -1,16 +1,21 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <display version="2.0.0">
   <name>FP_Outputs</name>
-  <width>480</width>
-  <height>240</height>
+  <width>730</width>
+  <height>215</height>
+  <background_color>
+    <color name="GROUP-BACKGROUND" red="200" green="205" blue="201">
+    </color>
+  </background_color>
   <widget type="embedded" version="2.0.0">
     <name>Embedded Display</name>
     <macros>
       <O>$(O0)</O>
     </macros>
     <file>_evroutput.bob</file>
-    <width>480</width>
-    <height>60</height>
+    <y>40</y>
+    <width>730</width>
+    <height>40</height>
     <resize>2</resize>
     <border_color>
       <color name="WHITE" red="255" green="255" blue="255">
@@ -23,9 +28,9 @@
       <O>$(O1)</O>
     </macros>
     <file>_evroutput.bob</file>
-    <y>60</y>
-    <width>480</width>
-    <height>60</height>
+    <y>85</y>
+    <width>730</width>
+    <height>40</height>
     <resize>2</resize>
     <border_color>
       <color name="WHITE" red="255" green="255" blue="255">
@@ -38,9 +43,9 @@
       <O>$(O2)</O>
     </macros>
     <file>_evroutput.bob</file>
-    <y>120</y>
-    <width>480</width>
-    <height>60</height>
+    <y>130</y>
+    <width>730</width>
+    <height>40</height>
     <resize>2</resize>
     <border_color>
       <color name="WHITE" red="255" green="255" blue="255">
@@ -53,13 +58,110 @@
       <O>$(O3)</O>
     </macros>
     <file>_evroutput.bob</file>
-    <y>180</y>
-    <width>480</width>
-    <height>60</height>
+    <y>175</y>
+    <width>730</width>
+    <height>40</height>
     <resize>2</resize>
     <border_color>
       <color name="WHITE" red="255" green="255" blue="255">
       </color>
     </border_color>
+  </widget>
+  <widget type="label" version="2.0.0">
+    <name>Label_58</name>
+    <text>Output Source Options</text>
+    <x>240</x>
+    <width>260</width>
+    <font>
+      <font family="Source Sans Pro Semibold" style="REGULAR" size="16.0">
+      </font>
+    </font>
+    <vertical_alignment>1</vertical_alignment>
+  </widget>
+  <widget type="label" version="2.0.0">
+    <name>Label_61</name>
+    <text>Constants</text>
+    <x>520</x>
+    <y>23</y>
+    <font>
+      <font family="Source Sans Pro" style="BOLD" size="12.0">
+      </font>
+    </font>
+    <horizontal_alignment>1</horizontal_alignment>
+    <vertical_alignment>1</vertical_alignment>
+  </widget>
+  <widget type="label" version="2.0.0">
+    <name>Label_62</name>
+    <text>Output</text>
+    <x>640</x>
+    <y>10</y>
+    <width>80</width>
+    <font>
+      <font family="Source Sans Pro Semibold" style="REGULAR" size="16.0">
+      </font>
+    </font>
+    <horizontal_alignment>1</horizontal_alignment>
+    <vertical_alignment>1</vertical_alignment>
+  </widget>
+  <widget type="label" version="2.0.0">
+    <name>Label_63</name>
+    <text>Label</text>
+    <x>90</x>
+    <y>10</y>
+    <width>80</width>
+    <font>
+      <font family="Source Sans Pro Semibold" style="REGULAR" size="16.0">
+      </font>
+    </font>
+    <vertical_alignment>1</vertical_alignment>
+  </widget>
+  <widget type="label" version="2.0.0">
+    <name>Label_64</name>
+    <text>ID</text>
+    <x>20</x>
+    <y>10</y>
+    <width>50</width>
+    <font>
+      <font family="Source Sans Pro Semibold" style="REGULAR" size="16.0">
+      </font>
+    </font>
+    <horizontal_alignment>1</horizontal_alignment>
+    <vertical_alignment>1</vertical_alignment>
+  </widget>
+  <widget type="label" version="2.0.0">
+    <name>Label_65</name>
+    <text>Pulsers</text>
+    <x>240</x>
+    <y>23</y>
+    <width>80</width>
+    <font>
+      <font family="Source Sans Pro" style="BOLD" size="12.0">
+      </font>
+    </font>
+    <vertical_alignment>1</vertical_alignment>
+  </widget>
+  <widget type="label" version="2.0.0">
+    <name>Label_66</name>
+    <text>Prescalers</text>
+    <x>330</x>
+    <y>23</y>
+    <width>80</width>
+    <font>
+      <font family="Source Sans Pro" style="BOLD" size="12.0">
+      </font>
+    </font>
+    <vertical_alignment>1</vertical_alignment>
+  </widget>
+  <widget type="label" version="2.0.0">
+    <name>Label_67</name>
+    <text>DBUS</text>
+    <x>420</x>
+    <y>23</y>
+    <width>80</width>
+    <font>
+      <font family="Source Sans Pro" style="BOLD" size="12.0">
+      </font>
+    </font>
+    <vertical_alignment>1</vertical_alignment>
   </widget>
 </display>

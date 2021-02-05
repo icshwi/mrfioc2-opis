@@ -1,15 +1,26 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <display version="2.0.0">
   <name>MRF EVR-MTCA-300U - $(P)$(R)</name>
-  <width>1270</width>
-  <height>1080</height>
+  <width>1594</width>
+  <height>1075</height>
+  <grid_visible>false</grid_visible>
+  <widget type="rectangle" version="2.0.0">
+    <name>Tiltlebar</name>
+    <width>1594</width>
+    <height>50</height>
+    <line_width>0</line_width>
+    <background_color>
+      <color name="PRIMARY-HEADER-BACKGROUND" red="151" green="188" blue="202">
+      </color>
+    </background_color>
+  </widget>
   <widget type="group" version="2.0.0">
     <name>Delay Generators (Pulsers)</name>
-    <x>10</x>
-    <y>192</y>
-    <width>680</width>
-    <height>620</height>
-    <style>1</style>
+    <x>20</x>
+    <y>280</y>
+    <width>757</width>
+    <height>570</height>
+    <style>3</style>
     <font>
       <font family="Source Sans Pro" style="BOLD_ITALIC" size="16.0">
       </font>
@@ -18,158 +29,76 @@
       <color name="PRIMARY-DARK" red="31" green="83" blue="102">
       </color>
     </foreground_color>
-    <widget type="embedded" version="2.0.0">
-      <name>Embedded Display_11</name>
-      <macros>
-        <N>0</N>
-        <Q>DlyGen0</Q>
-      </macros>
-      <file>_evrdlygen.bob</file>
-      <x>20</x>
-      <y>30</y>
-      <width>640</width>
-      <height>50</height>
-      <resize>2</resize>
-      <border_width>10</border_width>
-      <border_color>
-        <color name="GREEN" red="61" green="216" blue="61">
+    <widget type="rectangle" version="2.0.0">
+      <name>Group</name>
+      <width>757</width>
+      <height>580</height>
+      <line_width>0</line_width>
+      <line_color>
+        <color name="BLACK-BORDER" red="121" green="121" blue="121">
         </color>
-      </border_color>
+      </line_color>
+      <background_color>
+        <color name="GROUP-BACKGROUND" red="200" green="205" blue="201">
+        </color>
+      </background_color>
+      <corner_width>5</corner_width>
+      <corner_height>5</corner_height>
     </widget>
-    <widget type="embedded" version="2.0.0">
-      <name>Embedded Display_12</name>
-      <macros>
-        <N>1</N>
-        <Q>DlyGen1</Q>
-      </macros>
-      <file>_evrdlygen.bob</file>
-      <x>20</x>
-      <y>100</y>
-      <width>640</width>
-      <height>50</height>
-      <resize>2</resize>
-      <border_width>10</border_width>
-      <border_color>
-        <color name="YELLOW" red="252" green="242" blue="17">
+    <widget type="label" version="2.0.0">
+      <name>Title</name>
+      <class>HEADER3</class>
+      <text>Delay Generators (Pulsers)</text>
+      <width>757</width>
+      <height>40</height>
+      <font use_class="true">
+        <font name="Header 3" family="Source Sans Pro" style="BOLD_ITALIC" size="18.0">
+        </font>
+      </font>
+      <foreground_color use_class="true">
+        <color name="Text" red="25" green="25" blue="25">
         </color>
-      </border_color>
+      </foreground_color>
+      <horizontal_alignment>1</horizontal_alignment>
+      <vertical_alignment>1</vertical_alignment>
     </widget>
-    <widget type="embedded" version="2.0.0">
-      <name>Embedded Display_13</name>
-      <macros>
-        <N>2</N>
-        <Q>DlyGen2</Q>
-      </macros>
-      <file>_evrdlygen.bob</file>
-      <x>20</x>
-      <y>170</y>
-      <width>640</width>
-      <height>50</height>
-      <resize>2</resize>
-      <border_width>10</border_width>
-      <border_color>
-        <color name="ORANGE" red="254" green="194" blue="81">
-        </color>
-      </border_color>
-    </widget>
-    <widget type="embedded" version="2.0.0">
-      <name>Embedded Display_14</name>
-      <macros>
-        <N>3</N>
-        <Q>DlyGen3</Q>
-      </macros>
-      <file>_evrdlygen.bob</file>
-      <x>20</x>
-      <y>240</y>
-      <width>640</width>
-      <height>50</height>
-      <resize>2</resize>
-      <border_width>10</border_width>
-      <border_color>
-        <color name="RED" red="252" green="13" blue="27">
-        </color>
-      </border_color>
-    </widget>
-    <widget type="embedded" version="2.0.0">
-      <name>Embedded Display_15</name>
-      <macros>
-        <N>4</N>
-        <Q>DlyGen4</Q>
-      </macros>
-      <file>_evrdlygen.bob</file>
-      <x>20</x>
-      <y>310</y>
-      <width>640</width>
-      <height>50</height>
-      <resize>2</resize>
-      <border_width>10</border_width>
-      <border_color>
-        <color name="MAGENTA" red="211" green="45" blue="156">
-        </color>
-      </border_color>
-    </widget>
-    <widget type="embedded" version="2.0.0">
-      <name>Embedded Display_16</name>
-      <macros>
-        <N>5</N>
-        <Q>DlyGen5</Q>
-      </macros>
-      <file>_evrdlygen.bob</file>
-      <x>20</x>
-      <y>380</y>
-      <width>640</width>
-      <height>50</height>
-      <resize>2</resize>
-      <border_width>10</border_width>
-      <border_color>
-        <color name="BLUE" red="79" green="228" blue="250">
-        </color>
-      </border_color>
-    </widget>
-    <widget type="embedded" version="2.0.0">
-      <name>Embedded Display_17</name>
-      <macros>
-        <N>6</N>
-        <Q>DlyGen6</Q>
-      </macros>
-      <file>_evrdlygen.bob</file>
-      <x>20</x>
-      <y>450</y>
-      <width>640</width>
-      <height>50</height>
-      <resize>2</resize>
-      <border_width>10</border_width>
-      <border_color>
-        <color name="GRAY" red="169" green="169" blue="169">
-        </color>
-      </border_color>
-    </widget>
-    <widget type="embedded" version="2.0.0">
-      <name>Embedded Display_18</name>
-      <macros>
-        <N>7</N>
-        <Q>DlyGen7</Q>
-      </macros>
-      <file>_evrdlygen.bob</file>
-      <x>20</x>
-      <y>520</y>
-      <width>640</width>
-      <height>50</height>
-      <resize>2</resize>
-      <border_width>10</border_width>
-      <border_color>
-        <color name="ORANGE-BORDER" red="153" green="117" blue="49">
-        </color>
-      </border_color>
+    <widget type="navtabs" version="2.0.0">
+      <name>Navigation Tabs_1</name>
+      <tabs>
+        <tab>
+          <name>Pulser 0..7</name>
+          <file>_pulsers_0_7.bob</file>
+          <macros>
+          </macros>
+          <group_name></group_name>
+        </tab>
+        <tab>
+          <name>Pulser 8..15</name>
+          <file>_pulsers_8_15.bob</file>
+          <macros>
+          </macros>
+          <group_name></group_name>
+        </tab>
+      </tabs>
+      <x>10</x>
+      <y>40</y>
+      <width>736</width>
+      <height>530</height>
+      <direction>0</direction>
+      <tab_height>25</tab_height>
+      <font>
+        <font family="Source Sans Pro Semibold" style="REGULAR" size="14.0">
+        </font>
+      </font>
     </widget>
   </widget>
   <widget type="group" version="2.0.0">
     <name>Front-panel Outputs</name>
-    <x>706</x>
-    <y>192</y>
-    <width>529</width>
-    <height>320</height>
-    <style>1</style>
+    <x>792</x>
+    <y>754</y>
+    <width>782</width>
+    <height>301</height>
+    <style>3</style>
     <font>
       <font family="Source Sans Pro" style="BOLD_ITALIC" size="16.0">
       </font>
@@ -179,6 +108,34 @@
       </color>
     </foreground_color>
     <transparent>true</transparent>
+    <widget type="rectangle" version="2.0.0">
+      <name>Group_1</name>
+      <width>782</width>
+      <height>301</height>
+      <line_width>0</line_width>
+      <line_color>
+        <color name="GROUP-BORDER" red="150" green="155" blue="151">
+        </color>
+      </line_color>
+      <background_color>
+        <color name="GROUP-BACKGROUND" red="200" green="205" blue="201">
+        </color>
+      </background_color>
+      <corner_width>5</corner_width>
+      <corner_height>5</corner_height>
+    </widget>
+    <widget type="label" version="2.0.0">
+      <name>Prescalers_3</name>
+      <text>Front-panel Outputs</text>
+      <width>783</width>
+      <height>40</height>
+      <font>
+        <font family="Source Sans Pro" style="BOLD_ITALIC" size="17.0">
+        </font>
+      </font>
+      <horizontal_alignment>1</horizontal_alignment>
+      <vertical_alignment>1</vertical_alignment>
+    </widget>
     <widget type="navtabs" version="2.0.0">
       <name>Navigation Tabs</name>
       <tabs>
@@ -205,26 +162,26 @@
           <group_name></group_name>
         </tab>
       </tabs>
-      <x>10</x>
-      <y>10</y>
-      <width>505</width>
-      <height>275</height>
+      <x>20</x>
+      <y>30</y>
+      <width>743</width>
+      <height>254</height>
       <direction>0</direction>
       <tab_width>120</tab_width>
-      <tab_height>20</tab_height>
+      <tab_height>24</tab_height>
       <font>
-        <font name="Fine Print" family="Source Sans Pro" style="REGULAR" size="14.0">
+        <font family="Source Sans Pro Semibold" style="REGULAR" size="14.0">
         </font>
       </font>
     </widget>
   </widget>
   <widget type="group" version="2.0.0">
     <name>Backplane Outputs</name>
-    <x>706</x>
-    <y>524</y>
-    <width>529</width>
-    <height>548</height>
-    <style>1</style>
+    <x>792</x>
+    <y>280</y>
+    <width>782</width>
+    <height>459</height>
+    <style>3</style>
     <font>
       <font family="Source Sans Pro" style="BOLD_ITALIC" size="16.0">
       </font>
@@ -234,16 +191,32 @@
       </color>
     </foreground_color>
     <transparent>true</transparent>
+    <widget type="rectangle" version="2.0.0">
+      <name>Group_2</name>
+      <width>782</width>
+      <height>459</height>
+      <line_width>0</line_width>
+      <line_color>
+        <color name="GROUP-BORDER" red="150" green="155" blue="151">
+        </color>
+      </line_color>
+      <background_color>
+        <color name="GROUP-BACKGROUND" red="200" green="205" blue="201">
+        </color>
+      </background_color>
+      <corner_width>5</corner_width>
+      <corner_height>5</corner_height>
+    </widget>
     <widget type="embedded" version="2.0.0">
       <name>Embedded Display_6</name>
       <macros>
         <O>Back0</O>
       </macros>
       <file>_evroutput.bob</file>
-      <x>20</x>
-      <y>19</y>
-      <width>480</width>
-      <height>60</height>
+      <x>25</x>
+      <y>76</y>
+      <width>730</width>
+      <height>40</height>
       <resize>2</resize>
       <border_color>
         <color name="WHITE" red="255" green="255" blue="255">
@@ -256,10 +229,10 @@
         <O>Back1</O>
       </macros>
       <file>_evroutput.bob</file>
-      <x>20</x>
-      <y>79</y>
-      <width>480</width>
-      <height>60</height>
+      <x>25</x>
+      <y>122</y>
+      <width>730</width>
+      <height>40</height>
       <resize>2</resize>
       <border_color>
         <color name="WHITE" red="255" green="255" blue="255">
@@ -272,10 +245,10 @@
         <O>Back2</O>
       </macros>
       <file>_evroutput.bob</file>
-      <x>20</x>
-      <y>138</y>
-      <width>480</width>
-      <height>60</height>
+      <x>25</x>
+      <y>167</y>
+      <width>730</width>
+      <height>40</height>
       <resize>2</resize>
       <border_color>
         <color name="WHITE" red="255" green="255" blue="255">
@@ -288,10 +261,10 @@
         <O>Back3</O>
       </macros>
       <file>_evroutput.bob</file>
-      <x>20</x>
-      <y>198</y>
-      <width>480</width>
-      <height>60</height>
+      <x>25</x>
+      <y>213</y>
+      <width>730</width>
+      <height>40</height>
       <resize>2</resize>
       <border_color>
         <color name="WHITE" red="255" green="255" blue="255">
@@ -304,10 +277,10 @@
         <O>Back4</O>
       </macros>
       <file>_evroutput.bob</file>
-      <x>20</x>
-      <y>258</y>
-      <width>480</width>
-      <height>60</height>
+      <x>25</x>
+      <y>259</y>
+      <width>730</width>
+      <height>40</height>
       <resize>2</resize>
       <border_color>
         <color name="WHITE" red="255" green="255" blue="255">
@@ -320,10 +293,10 @@
         <O>Back5</O>
       </macros>
       <file>_evroutput.bob</file>
-      <x>20</x>
-      <y>318</y>
-      <width>480</width>
-      <height>60</height>
+      <x>25</x>
+      <y>305</y>
+      <width>730</width>
+      <height>40</height>
       <resize>2</resize>
       <border_color>
         <color name="WHITE" red="255" green="255" blue="255">
@@ -336,10 +309,10 @@
         <O>Back6</O>
       </macros>
       <file>_evroutput.bob</file>
-      <x>20</x>
-      <y>377</y>
-      <width>480</width>
-      <height>60</height>
+      <x>25</x>
+      <y>350</y>
+      <width>730</width>
+      <height>40</height>
       <resize>2</resize>
       <border_color>
         <color name="WHITE" red="255" green="255" blue="255">
@@ -352,24 +325,121 @@
         <O>Back7</O>
       </macros>
       <file>_evroutput.bob</file>
-      <x>20</x>
-      <y>437</y>
-      <width>480</width>
-      <height>60</height>
+      <x>25</x>
+      <y>395</y>
+      <width>730</width>
+      <height>40</height>
       <resize>2</resize>
       <border_color>
         <color name="WHITE" red="255" green="255" blue="255">
         </color>
       </border_color>
     </widget>
+    <widget type="label" version="2.0.0">
+      <name>Prescalers_4</name>
+      <text>Backplane Outputs</text>
+      <width>783</width>
+      <height>40</height>
+      <font>
+        <font family="Source Sans Pro" style="BOLD_ITALIC" size="17.0">
+        </font>
+      </font>
+      <horizontal_alignment>1</horizontal_alignment>
+      <vertical_alignment>1</vertical_alignment>
+    </widget>
+    <widget type="label" version="2.0.0">
+      <name>Label_64</name>
+      <text>ID</text>
+      <x>44</x>
+      <y>45</y>
+      <width>50</width>
+      <font>
+        <font family="Source Sans Pro Semibold" style="REGULAR" size="16.0">
+        </font>
+      </font>
+      <horizontal_alignment>1</horizontal_alignment>
+      <vertical_alignment>1</vertical_alignment>
+    </widget>
+    <widget type="label" version="2.0.0">
+      <name>Label_65</name>
+      <text>Label</text>
+      <x>114</x>
+      <y>45</y>
+      <width>80</width>
+      <font>
+        <font family="Source Sans Pro Semibold" style="REGULAR" size="16.0">
+        </font>
+      </font>
+      <vertical_alignment>1</vertical_alignment>
+    </widget>
+    <widget type="label" version="2.0.0">
+      <name>Label_66</name>
+      <text>Pulser</text>
+      <x>265</x>
+      <y>45</y>
+      <width>80</width>
+      <font>
+        <font family="Source Sans Pro Semibold" style="REGULAR" size="16.0">
+        </font>
+      </font>
+      <vertical_alignment>1</vertical_alignment>
+    </widget>
+    <widget type="label" version="2.0.0">
+      <name>Label_67</name>
+      <text>Wave</text>
+      <x>354</x>
+      <y>45</y>
+      <width>80</width>
+      <font>
+        <font family="Source Sans Pro Semibold" style="REGULAR" size="16.0">
+        </font>
+      </font>
+      <vertical_alignment>1</vertical_alignment>
+    </widget>
+    <widget type="label" version="2.0.0">
+      <name>Label_68</name>
+      <text>Bus</text>
+      <x>454</x>
+      <y>45</y>
+      <width>80</width>
+      <font>
+        <font family="Source Sans Pro Semibold" style="REGULAR" size="16.0">
+        </font>
+      </font>
+      <vertical_alignment>1</vertical_alignment>
+    </widget>
+    <widget type="label" version="2.0.0">
+      <name>Label_69</name>
+      <text>Dont Know</text>
+      <x>544</x>
+      <y>45</y>
+      <width>80</width>
+      <font>
+        <font family="Source Sans Pro Semibold" style="REGULAR" size="16.0">
+        </font>
+      </font>
+      <vertical_alignment>1</vertical_alignment>
+    </widget>
+    <widget type="label" version="2.0.0">
+      <name>Label_70</name>
+      <text>Output</text>
+      <x>664</x>
+      <y>45</y>
+      <width>80</width>
+      <font>
+        <font family="Source Sans Pro Semibold" style="REGULAR" size="16.0">
+        </font>
+      </font>
+      <vertical_alignment>1</vertical_alignment>
+    </widget>
   </widget>
   <widget type="group" version="2.0.0">
     <name>Front-panel Inputs</name>
-    <x>10</x>
-    <y>822</y>
-    <width>680</width>
-    <height>150</height>
-    <style>1</style>
+    <x>20</x>
+    <y>870</y>
+    <width>759</width>
+    <height>199</height>
+    <style>3</style>
     <font>
       <font family="Source Sans Pro" style="BOLD_ITALIC" size="16.0">
       </font>
@@ -379,17 +449,58 @@
       </color>
     </foreground_color>
     <transparent>true</transparent>
+    <widget type="rectangle" version="2.0.0">
+      <name>Group</name>
+      <width>759</width>
+      <height>199</height>
+      <line_width>0</line_width>
+      <line_color>
+        <color name="GROUP-BORDER" red="150" green="155" blue="151">
+        </color>
+      </line_color>
+      <background_color>
+        <color name="GROUP-BACKGROUND" red="200" green="205" blue="201">
+        </color>
+      </background_color>
+      <corner_width>5</corner_width>
+      <corner_height>5</corner_height>
+    </widget>
+    <widget type="rectangle" version="2.0.0">
+      <name>Rectangle_In0_Background</name>
+      <x>61</x>
+      <y>78</y>
+      <width>676</width>
+      <height>40</height>
+      <line_width>0</line_width>
+      <background_color>
+        <color name="Background" red="220" green="225" blue="221">
+        </color>
+      </background_color>
+    </widget>
+    <widget type="rectangle" version="2.0.0">
+      <name>Rectangle_In1_Background</name>
+      <x>61</x>
+      <y>133</y>
+      <width>676</width>
+      <height>40</height>
+      <line_width>0</line_width>
+      <background_color>
+        <color name="Background" red="220" green="225" blue="221">
+        </color>
+      </background_color>
+    </widget>
     <widget type="embedded" version="2.0.0">
       <name>Embedded Display_24</name>
       <macros>
         <Q>In0</Q>
       </macros>
       <file>_evrinput.bob</file>
-      <x>10</x>
-      <y>15</y>
-      <width>540</width>
-      <height>50</height>
+      <x>22</x>
+      <y>78</y>
+      <width>715</width>
+      <height>40</height>
       <resize>2</resize>
+      <transparent>true</transparent>
     </widget>
     <widget type="embedded" version="2.0.0">
       <name>Embedded Display_25</name>
@@ -397,274 +508,106 @@
         <Q>In1</Q>
       </macros>
       <file>_evrinput.bob</file>
-      <x>9</x>
-      <y>69</y>
-      <width>540</width>
-      <height>50</height>
+      <x>22</x>
+      <y>133</y>
+      <width>715</width>
+      <height>40</height>
       <resize>2</resize>
-    </widget>
-  </widget>
-  <widget type="textentry" version="3.0.0">
-    <name>Text Input</name>
-    <pv_name>$(P)$(R)Label-I</pv_name>
-    <x>10</x>
-    <y>155</y>
-    <width>270</width>
-    <height>25</height>
-    <format>6</format>
-    <actions>
-    </actions>
-    <border_alarm_sensitive>false</border_alarm_sensitive>
-    <border_color>
-      <color red="0" green="128" blue="255">
-      </color>
-    </border_color>
-  </widget>
-  <widget type="textupdate" version="2.0.0">
-    <name>Text Update_10</name>
-    <pv_name>$(P)$(R)Time-I</pv_name>
-    <x>10</x>
-    <y>66</y>
-    <width>270</width>
-    <height>25</height>
-    <horizontal_alignment>1</horizontal_alignment>
-    <vertical_alignment>1</vertical_alignment>
-    <wrap_words>false</wrap_words>
-    <actions>
-    </actions>
-  </widget>
-  <widget type="group" version="2.0.0">
-    <name>Prescalers</name>
-    <x>696</x>
-    <y>55</y>
-    <width>230</width>
-    <height>135</height>
-    <font>
-      <font family="Source Sans Pro" style="REGULAR" size="14.0">
-      </font>
-    </font>
-    <foreground_color>
-      <color name="GRAY-BORDER" red="121" green="121" blue="121">
-      </color>
-    </foreground_color>
-    <transparent>true</transparent>
-    <widget type="textupdate" version="2.0.0">
-      <name>Text Update_14</name>
-      <pv_name>$(P)$(R)PS2-Rate-I</pv_name>
-      <x>106</x>
-      <y>65</y>
-      <width>90</width>
-      <font>
-        <font family="Source Sans Pro" style="REGULAR" size="14.0">
-        </font>
-      </font>
-      <format>1</format>
-      <precision>6</precision>
-      <vertical_alignment>1</vertical_alignment>
-      <wrap_words>false</wrap_words>
-      <actions>
-      </actions>
-    </widget>
-    <widget type="textupdate" version="2.0.0">
-      <name>Text Update_15</name>
-      <pv_name>$(P)$(R)PS1-Rate-I</pv_name>
-      <x>106</x>
-      <y>40</y>
-      <width>90</width>
-      <font>
-        <font family="Source Sans Pro" style="REGULAR" size="14.0">
-        </font>
-      </font>
-      <format>1</format>
-      <precision>6</precision>
-      <vertical_alignment>1</vertical_alignment>
-      <wrap_words>false</wrap_words>
-      <actions>
-      </actions>
-    </widget>
-    <widget type="textupdate" version="2.0.0">
-      <name>Text Update_16</name>
-      <pv_name>$(P)$(R)PS0-Rate-I</pv_name>
-      <x>106</x>
-      <y>15</y>
-      <width>90</width>
-      <font>
-        <font family="Source Sans Pro" style="REGULAR" size="14.0">
-        </font>
-      </font>
-      <format>1</format>
-      <precision>6</precision>
-      <vertical_alignment>1</vertical_alignment>
-      <wrap_words>false</wrap_words>
-      <actions>
-      </actions>
-    </widget>
-    <widget type="textentry" version="3.0.0">
-      <name>Text Input_1</name>
-      <pv_name>$(P)$(R)PS0-Div-SP</pv_name>
-      <x>18</x>
-      <y>15</y>
-      <width>78</width>
-      <font>
-        <font family="Source Sans Pro" style="REGULAR" size="14.0">
-        </font>
-      </font>
-      <actions>
-      </actions>
-      <border_alarm_sensitive>false</border_alarm_sensitive>
-      <border_color>
-        <color red="0" green="128" blue="255">
-        </color>
-      </border_color>
-    </widget>
-    <widget type="textentry" version="3.0.0">
-      <name>Text Input_2</name>
-      <pv_name>$(P)$(R)PS1-Div-SP</pv_name>
-      <x>18</x>
-      <y>40</y>
-      <width>78</width>
-      <font>
-        <font family="Source Sans Pro" style="REGULAR" size="14.0">
-        </font>
-      </font>
-      <actions>
-      </actions>
-      <border_alarm_sensitive>false</border_alarm_sensitive>
-      <border_color>
-        <color red="0" green="128" blue="255">
-        </color>
-      </border_color>
-    </widget>
-    <widget type="textentry" version="3.0.0">
-      <name>Text Input_3</name>
-      <pv_name>$(P)$(R)PS2-Div-SP</pv_name>
-      <x>18</x>
-      <y>65</y>
-      <width>78</width>
-      <font>
-        <font family="Source Sans Pro" style="REGULAR" size="14.0">
-        </font>
-      </font>
-      <actions>
-      </actions>
-      <border_alarm_sensitive>false</border_alarm_sensitive>
-      <border_color>
-        <color red="0" green="128" blue="255">
-        </color>
-      </border_color>
+      <transparent>true</transparent>
     </widget>
     <widget type="label" version="2.0.0">
-      <name>Label_17</name>
-      <text>2</text>
-      <x>2</x>
-      <y>62</y>
-      <width>14</width>
-      <foreground_color>
-        <color red="0" green="0" blue="0">
-        </color>
-      </foreground_color>
-      <background_color>
-        <color red="255" green="255" blue="255">
-        </color>
-      </background_color>
-      <horizontal_alignment>1</horizontal_alignment>
-      <vertical_alignment>1</vertical_alignment>
-      <actions>
-      </actions>
-      <border_color>
-        <color red="0" green="128" blue="255">
-        </color>
-      </border_color>
+      <name>Label_16</name>
+      <text>Active Low/High</text>
+      <x>75</x>
+      <y>46</y>
+      <width>110</width>
+      <font>
+        <font family="Source Sans Pro Semibold" style="REGULAR" size="16.0">
+        </font>
+      </font>
     </widget>
     <widget type="label" version="2.0.0">
-      <name>Label_18</name>
-      <text>1</text>
-      <x>2</x>
-      <y>37</y>
-      <width>14</width>
-      <foreground_color>
-        <color red="0" green="0" blue="0">
-        </color>
-      </foreground_color>
-      <background_color>
-        <color red="255" green="255" blue="255">
-        </color>
-      </background_color>
-      <horizontal_alignment>1</horizontal_alignment>
-      <vertical_alignment>1</vertical_alignment>
-      <actions>
-      </actions>
-      <border_color>
-        <color red="0" green="128" blue="255">
-        </color>
-      </border_color>
+      <name>Label_50</name>
+      <text>Edge (rising/falling)</text>
+      <x>217</x>
+      <y>46</y>
+      <width>110</width>
+      <font>
+        <font family="Source Sans Pro Semibold" style="REGULAR" size="16.0">
+        </font>
+      </font>
     </widget>
     <widget type="label" version="2.0.0">
-      <name>Label_19</name>
-      <text>0</text>
-      <x>2</x>
-      <y>12</y>
-      <width>13</width>
-      <foreground_color>
-        <color red="0" green="0" blue="0">
-        </color>
-      </foreground_color>
-      <background_color>
-        <color red="255" green="255" blue="255">
-        </color>
-      </background_color>
+      <name>Label_51</name>
+      <text>Local Event</text>
+      <x>408</x>
+      <y>46</y>
+      <width>120</width>
+      <font>
+        <font family="Source Sans Pro Semibold" style="REGULAR" size="16.0">
+        </font>
+      </font>
+    </widget>
+    <widget type="label" version="2.0.0">
+      <name>Label_52</name>
+      <text>Uplink Event</text>
+      <x>583</x>
+      <y>46</y>
+      <width>120</width>
+      <font>
+        <font family="Source Sans Pro Semibold" style="REGULAR" size="16.0">
+        </font>
+      </font>
+    </widget>
+    <widget type="label" version="2.0.0">
+      <name>Title</name>
+      <text>Front-panel Inputs</text>
+      <width>759</width>
+      <height>40</height>
+      <font>
+        <font family="Source Sans Pro" style="BOLD_ITALIC" size="17.0">
+        </font>
+      </font>
       <horizontal_alignment>1</horizontal_alignment>
-      <actions>
-      </actions>
-      <border_color>
-        <color red="0" green="128" blue="255">
-        </color>
-      </border_color>
+      <vertical_alignment>1</vertical_alignment>
+    </widget>
+    <widget type="label" version="2.0.0">
+      <name>Label_55</name>
+      <text>Nr.</text>
+      <x>33</x>
+      <y>46</y>
+      <width>20</width>
+      <font>
+        <font family="Source Sans Pro Semibold" style="REGULAR" size="16.0">
+        </font>
+      </font>
+      <horizontal_alignment>1</horizontal_alignment>
     </widget>
   </widget>
   <widget type="label" version="2.0.0">
     <name>Label_24</name>
-    <text>  MTCA EVR Control Panel [$(EVR)]</text>
-    <width>1235</width>
-    <height>40</height>
-    <font>
-      <font family="Source Sans Pro" style="BOLD_ITALIC" size="21.0">
+    <class>TITLE</class>
+    <text>  MTCA-EVR-300U [$(EVR)]</text>
+    <x use_class="true">20</x>
+    <y use_class="true">0</y>
+    <width>1135</width>
+    <height use_class="true">50</height>
+    <font use_class="true">
+      <font name="Header 1" family="Source Sans Pro" style="BOLD_ITALIC" size="36.0">
       </font>
     </font>
-    <foreground_color>
-      <color name="Background" red="220" green="225" blue="221">
+    <foreground_color use_class="true">
+      <color name="HEADER-TEXT" red="0" green="0" blue="0">
       </color>
     </foreground_color>
     <background_color>
-      <color name="PRIMARY-DARK" red="31" green="83" blue="102">
+      <color name="PRIMARY-HEADER-BACKGROUND" red="151" green="188" blue="202">
       </color>
     </background_color>
-    <transparent>false</transparent>
-    <vertical_alignment>1</vertical_alignment>
-  </widget>
-  <widget type="label" version="2.0.0">
-    <name>Label_25</name>
-    <text>EVR Time</text>
-    <x>10</x>
-    <y>46</y>
-    <width>130</width>
-    <font>
-      <font family="Source Sans Pro" style="REGULAR" size="14.0">
-      </font>
-    </font>
-    <vertical_alignment>1</vertical_alignment>
-  </widget>
-  <widget type="label" version="2.0.0">
-    <name>Label_26</name>
-    <text>EVR Identification</text>
-    <x>10</x>
-    <y>135</y>
-    <width>130</width>
-    <font>
-      <font family="Source Sans Pro" style="REGULAR" size="14.0">
-      </font>
-    </font>
-    <vertical_alignment>1</vertical_alignment>
+    <transparent use_class="true">true</transparent>
+    <horizontal_alignment use_class="true">0</horizontal_alignment>
+    <vertical_alignment use_class="true">1</vertical_alignment>
+    <wrap_words use_class="true">false</wrap_words>
   </widget>
   <widget type="action_button" version="3.0.0">
     <name>Action Button</name>
@@ -675,58 +618,598 @@
         <description>Open Display</description>
       </action>
     </actions>
-    <text>Expert OPI</text>
-    <x>1110</x>
-    <y>8</y>
+    <text>Expert</text>
+    <x>1460</x>
+    <y>12</y>
     <width>116</width>
     <height>25</height>
-    <font>
-      <font name="Fine Print" family="Source Sans Pro" style="REGULAR" size="14.0">
-      </font>
-    </font>
     <tooltip>$(actions)</tooltip>
   </widget>
-  <widget type="picture" version="2.0.0">
-    <name>Picture</name>
-    <file>mtca-evr-frontpanel.jpg</file>
-    <x>10</x>
-    <y>992</y>
-    <width>680</width>
-    <height>82</height>
-  </widget>
-  <widget type="label" version="2.0.0">
-    <name>Label_27</name>
-    <text>Clock Frequency</text>
-    <x>10</x>
-    <y>91</y>
-    <width>130</width>
+  <widget type="group" version="2.0.0">
+    <name>Prescalers_1</name>
+    <x>876</x>
+    <y>70</y>
+    <width>269</width>
+    <height>194</height>
+    <style>3</style>
     <font>
       <font family="Source Sans Pro" style="REGULAR" size="14.0">
       </font>
     </font>
-    <vertical_alignment>1</vertical_alignment>
-  </widget>
-  <widget type="textupdate" version="2.0.0">
-    <name>Text Update_11</name>
-    <pv_name>$(P)$(R)Link-Clk-I</pv_name>
-    <x>10</x>
-    <y>111</y>
-    <width>270</width>
-    <height>25</height>
-    <format>1</format>
-    <precision>6</precision>
-    <horizontal_alignment>1</horizontal_alignment>
-    <vertical_alignment>1</vertical_alignment>
-    <wrap_words>false</wrap_words>
-    <actions>
-    </actions>
+    <foreground_color>
+      <color name="GRAY-BORDER" red="121" green="121" blue="121">
+      </color>
+    </foreground_color>
+    <transparent>true</transparent>
+    <widget type="rectangle" version="2.0.0">
+      <name>Rectangle_Group_5</name>
+      <width>269</width>
+      <height>194</height>
+      <line_width>0</line_width>
+      <line_color>
+        <color name="GROUP-BORDER" red="150" green="155" blue="151">
+        </color>
+      </line_color>
+      <background_color>
+        <color name="GROUP-BACKGROUND" red="200" green="205" blue="201">
+        </color>
+      </background_color>
+      <corner_width>5</corner_width>
+      <corner_height>5</corner_height>
+    </widget>
+    <widget type="textupdate" version="2.0.0">
+      <name>Text Update_21</name>
+      <pv_name>$(P)$(R)PS2-Rate-I</pv_name>
+      <x>152</x>
+      <y>154</y>
+      <width>90</width>
+      <font>
+        <font family="Source Sans Pro" style="REGULAR" size="14.0">
+        </font>
+      </font>
+      <format>1</format>
+      <precision>6</precision>
+      <vertical_alignment>1</vertical_alignment>
+      <wrap_words>false</wrap_words>
+      <actions>
+      </actions>
+    </widget>
+    <widget type="textupdate" version="2.0.0">
+      <name>Text Update_22</name>
+      <pv_name>$(P)$(R)PS1-Rate-I</pv_name>
+      <x>152</x>
+      <y>120</y>
+      <width>90</width>
+      <font>
+        <font family="Source Sans Pro" style="REGULAR" size="14.0">
+        </font>
+      </font>
+      <format>1</format>
+      <precision>6</precision>
+      <vertical_alignment>1</vertical_alignment>
+      <wrap_words>false</wrap_words>
+      <actions>
+      </actions>
+    </widget>
+    <widget type="textupdate" version="2.0.0">
+      <name>Text Update_23</name>
+      <pv_name>$(P)$(R)PS0-Rate-I</pv_name>
+      <x>152</x>
+      <y>86</y>
+      <width>90</width>
+      <font>
+        <font family="Source Sans Pro" style="REGULAR" size="14.0">
+        </font>
+      </font>
+      <format>1</format>
+      <precision>6</precision>
+      <vertical_alignment>1</vertical_alignment>
+      <wrap_words>false</wrap_words>
+      <actions>
+      </actions>
+    </widget>
+    <widget type="textentry" version="3.0.0">
+      <name>Text Input_4</name>
+      <pv_name>$(P)$(R)PS0-Div-SP</pv_name>
+      <x>50</x>
+      <y>86</y>
+      <width>78</width>
+      <font>
+        <font family="Source Sans Pro" style="REGULAR" size="14.0">
+        </font>
+      </font>
+      <actions>
+      </actions>
+      <border_alarm_sensitive>false</border_alarm_sensitive>
+      <border_color>
+        <color red="0" green="128" blue="255">
+        </color>
+      </border_color>
+    </widget>
+    <widget type="textentry" version="3.0.0">
+      <name>Text Input_5</name>
+      <pv_name>$(P)$(R)PS1-Div-SP</pv_name>
+      <x>50</x>
+      <y>120</y>
+      <width>78</width>
+      <font>
+        <font family="Source Sans Pro" style="REGULAR" size="14.0">
+        </font>
+      </font>
+      <actions>
+      </actions>
+      <border_alarm_sensitive>false</border_alarm_sensitive>
+      <border_color>
+        <color red="0" green="128" blue="255">
+        </color>
+      </border_color>
+    </widget>
+    <widget type="textentry" version="3.0.0">
+      <name>Text Input_6</name>
+      <pv_name>$(P)$(R)PS2-Div-SP</pv_name>
+      <x>50</x>
+      <y>154</y>
+      <width>78</width>
+      <font>
+        <font family="Source Sans Pro" style="REGULAR" size="14.0">
+        </font>
+      </font>
+      <actions>
+      </actions>
+      <border_alarm_sensitive>false</border_alarm_sensitive>
+      <border_color>
+        <color red="0" green="128" blue="255">
+        </color>
+      </border_color>
+    </widget>
+    <widget type="label" version="2.0.0">
+      <name>Label_28</name>
+      <text>2</text>
+      <x>24</x>
+      <y>151</y>
+      <width>20</width>
+      <foreground_color>
+        <color red="0" green="0" blue="0">
+        </color>
+      </foreground_color>
+      <background_color>
+        <color red="255" green="255" blue="255">
+        </color>
+      </background_color>
+      <horizontal_alignment>1</horizontal_alignment>
+      <vertical_alignment>1</vertical_alignment>
+      <actions>
+      </actions>
+      <border_color>
+        <color red="0" green="128" blue="255">
+        </color>
+      </border_color>
+    </widget>
+    <widget type="label" version="2.0.0">
+      <name>Label_29</name>
+      <text>1</text>
+      <x>24</x>
+      <y>117</y>
+      <width>20</width>
+      <foreground_color>
+        <color red="0" green="0" blue="0">
+        </color>
+      </foreground_color>
+      <background_color>
+        <color red="255" green="255" blue="255">
+        </color>
+      </background_color>
+      <horizontal_alignment>1</horizontal_alignment>
+      <vertical_alignment>1</vertical_alignment>
+      <actions>
+      </actions>
+      <border_color>
+        <color red="0" green="128" blue="255">
+        </color>
+      </border_color>
+    </widget>
+    <widget type="label" version="2.0.0">
+      <name>Label_30</name>
+      <text>0</text>
+      <x>24</x>
+      <y>84</y>
+      <width>20</width>
+      <foreground_color>
+        <color red="0" green="0" blue="0">
+        </color>
+      </foreground_color>
+      <background_color>
+        <color red="255" green="255" blue="255">
+        </color>
+      </background_color>
+      <horizontal_alignment>1</horizontal_alignment>
+      <actions>
+      </actions>
+      <border_color>
+        <color red="0" green="128" blue="255">
+        </color>
+      </border_color>
+    </widget>
+    <widget type="label" version="2.0.0">
+      <name>Label_53</name>
+      <text>Set Value</text>
+      <x>50</x>
+      <y>50</y>
+      <width>78</width>
+      <height>23</height>
+      <horizontal_alignment>1</horizontal_alignment>
+      <vertical_alignment>1</vertical_alignment>
+      <tooltip>Loaded/Unloaded</tooltip>
+    </widget>
+    <widget type="label" version="2.0.0">
+      <name>Label_54</name>
+      <text>Value</text>
+      <x>152</x>
+      <y>50</y>
+      <width>90</width>
+      <height>23</height>
+      <horizontal_alignment>1</horizontal_alignment>
+      <vertical_alignment>1</vertical_alignment>
+      <tooltip>Enabled/Disabled</tooltip>
+    </widget>
+    <widget type="label" version="2.0.0">
+      <name>Prescalers</name>
+      <class>HEADER3</class>
+      <text>Prescalers</text>
+      <width>269</width>
+      <height>40</height>
+      <font use_class="true">
+        <font name="Header 3" family="Source Sans Pro" style="BOLD_ITALIC" size="18.0">
+        </font>
+      </font>
+      <foreground_color use_class="true">
+        <color name="Text" red="25" green="25" blue="25">
+        </color>
+      </foreground_color>
+      <horizontal_alignment>1</horizontal_alignment>
+      <vertical_alignment>1</vertical_alignment>
+    </widget>
   </widget>
   <widget type="group" version="2.0.0">
-    <name>Diagnostics</name>
-    <x>280</x>
-    <y>55</y>
-    <width>315</width>
-    <height>135</height>
+    <name>Event Monitors_1</name>
+    <x>1160</x>
+    <y>70</y>
+    <width>414</width>
+    <height>194</height>
+    <style>3</style>
+    <font>
+      <font family="Source Sans Pro" style="REGULAR" size="14.0">
+      </font>
+    </font>
+    <foreground_color>
+      <color name="GRAY-BORDER" red="121" green="121" blue="121">
+      </color>
+    </foreground_color>
+    <transparent>true</transparent>
+    <widget type="rectangle" version="2.0.0">
+      <name>Rectangle_Group_6</name>
+      <width>414</width>
+      <height>194</height>
+      <line_width>0</line_width>
+      <line_color>
+        <color name="GROUP-BORDER" red="150" green="155" blue="151">
+        </color>
+      </line_color>
+      <background_color>
+        <color name="GROUP-BACKGROUND" red="200" green="205" blue="201">
+        </color>
+      </background_color>
+      <corner_width>5</corner_width>
+      <corner_height>5</corner_height>
+    </widget>
+    <widget type="label" version="2.0.0">
+      <name>Prescalers_2</name>
+      <text>Event Monitors</text>
+      <width>414</width>
+      <height>40</height>
+      <font>
+        <font family="Source Sans Pro" style="BOLD_ITALIC" size="17.0">
+        </font>
+      </font>
+      <horizontal_alignment>1</horizontal_alignment>
+      <vertical_alignment>1</vertical_alignment>
+    </widget>
+    <widget type="textupdate" version="2.0.0">
+      <name>Text Update_28</name>
+      <pv_name>$(P)$(R)EvtACnt-I</pv_name>
+      <x>112</x>
+      <y>50</y>
+      <width>70</width>
+      <font>
+        <font name="Fine Print" family="Source Sans Pro" style="REGULAR" size="14.0">
+        </font>
+      </font>
+      <horizontal_alignment>2</horizontal_alignment>
+      <vertical_alignment>1</vertical_alignment>
+      <wrap_words>false</wrap_words>
+      <actions>
+      </actions>
+      <border_alarm_sensitive>false</border_alarm_sensitive>
+    </widget>
+    <widget type="textupdate" version="2.0.0">
+      <name>Text Update_33</name>
+      <pv_name>$(P)$(R)EvtBCnt-I</pv_name>
+      <x>111</x>
+      <y>86</y>
+      <width>70</width>
+      <font>
+        <font name="Fine Print" family="Source Sans Pro" style="REGULAR" size="14.0">
+        </font>
+      </font>
+      <horizontal_alignment>2</horizontal_alignment>
+      <vertical_alignment>1</vertical_alignment>
+      <wrap_words>false</wrap_words>
+      <actions>
+      </actions>
+      <border_alarm_sensitive>false</border_alarm_sensitive>
+    </widget>
+    <widget type="textupdate" version="2.0.0">
+      <name>Text Update_34</name>
+      <pv_name>$(P)$(R)EvtCCnt-I</pv_name>
+      <x>112</x>
+      <y>120</y>
+      <width>70</width>
+      <font>
+        <font name="Fine Print" family="Source Sans Pro" style="REGULAR" size="14.0">
+        </font>
+      </font>
+      <horizontal_alignment>2</horizontal_alignment>
+      <vertical_alignment>1</vertical_alignment>
+      <wrap_words>false</wrap_words>
+      <actions>
+      </actions>
+      <border_alarm_sensitive>false</border_alarm_sensitive>
+    </widget>
+    <widget type="textupdate" version="2.0.0">
+      <name>Text Update_35</name>
+      <pv_name>$(P)$(R)EvtDCnt-I</pv_name>
+      <x>112</x>
+      <y>154</y>
+      <width>70</width>
+      <font>
+        <font name="Fine Print" family="Source Sans Pro" style="REGULAR" size="14.0">
+        </font>
+      </font>
+      <horizontal_alignment>2</horizontal_alignment>
+      <vertical_alignment>1</vertical_alignment>
+      <wrap_words>false</wrap_words>
+      <actions>
+      </actions>
+      <border_alarm_sensitive>false</border_alarm_sensitive>
+    </widget>
+    <widget type="textupdate" version="2.0.0">
+      <name>Text Update_36</name>
+      <pv_name>$(P)$(R)EvtDCnt-I</pv_name>
+      <x>301</x>
+      <y>50</y>
+      <width>70</width>
+      <font>
+        <font name="Fine Print" family="Source Sans Pro" style="REGULAR" size="14.0">
+        </font>
+      </font>
+      <horizontal_alignment>2</horizontal_alignment>
+      <vertical_alignment>1</vertical_alignment>
+      <wrap_words>false</wrap_words>
+      <actions>
+      </actions>
+      <border_alarm_sensitive>false</border_alarm_sensitive>
+    </widget>
+    <widget type="textupdate" version="2.0.0">
+      <name>Text Update_37</name>
+      <pv_name>$(P)$(R)EvtECnt-I</pv_name>
+      <x>300</x>
+      <y>86</y>
+      <width>70</width>
+      <font>
+        <font name="Fine Print" family="Source Sans Pro" style="REGULAR" size="14.0">
+        </font>
+      </font>
+      <horizontal_alignment>2</horizontal_alignment>
+      <vertical_alignment>1</vertical_alignment>
+      <wrap_words>false</wrap_words>
+      <actions>
+      </actions>
+      <border_alarm_sensitive>false</border_alarm_sensitive>
+    </widget>
+    <widget type="textupdate" version="2.0.0">
+      <name>Text Update_38</name>
+      <pv_name>$(P)$(R)EvtFCnt-I</pv_name>
+      <x>301</x>
+      <y>120</y>
+      <width>70</width>
+      <font>
+        <font name="Fine Print" family="Source Sans Pro" style="REGULAR" size="14.0">
+        </font>
+      </font>
+      <horizontal_alignment>2</horizontal_alignment>
+      <vertical_alignment>1</vertical_alignment>
+      <wrap_words>false</wrap_words>
+      <actions>
+      </actions>
+      <border_alarm_sensitive>false</border_alarm_sensitive>
+    </widget>
+    <widget type="textupdate" version="2.0.0">
+      <name>Text Update_39</name>
+      <pv_name>$(P)$(R)EvtGCnt-I</pv_name>
+      <x>301</x>
+      <y>154</y>
+      <width>70</width>
+      <font>
+        <font name="Fine Print" family="Source Sans Pro" style="REGULAR" size="14.0">
+        </font>
+      </font>
+      <horizontal_alignment>2</horizontal_alignment>
+      <vertical_alignment>1</vertical_alignment>
+      <wrap_words>false</wrap_words>
+      <actions>
+      </actions>
+      <border_alarm_sensitive>false</border_alarm_sensitive>
+    </widget>
+    <widget type="label" version="2.0.0">
+      <name>Label_43</name>
+      <text>Monitor E:</text>
+      <x>220</x>
+      <y>50</y>
+      <width>70</width>
+      <font>
+        <font family="Source Sans Pro" style="REGULAR" size="14.0">
+        </font>
+      </font>
+      <horizontal_alignment>2</horizontal_alignment>
+      <vertical_alignment>1</vertical_alignment>
+      <actions>
+      </actions>
+      <border_color>
+        <color red="0" green="128" blue="255">
+        </color>
+      </border_color>
+    </widget>
+    <widget type="label" version="2.0.0">
+      <name>Label_44</name>
+      <text>Monitor F:</text>
+      <x>220</x>
+      <y>86</y>
+      <width>70</width>
+      <font>
+        <font family="Source Sans Pro" style="REGULAR" size="14.0">
+        </font>
+      </font>
+      <horizontal_alignment>2</horizontal_alignment>
+      <vertical_alignment>1</vertical_alignment>
+      <actions>
+      </actions>
+      <border_color>
+        <color red="0" green="128" blue="255">
+        </color>
+      </border_color>
+    </widget>
+    <widget type="label" version="2.0.0">
+      <name>Label_45</name>
+      <text>Monitor G:</text>
+      <x>220</x>
+      <y>120</y>
+      <width>70</width>
+      <font>
+        <font family="Source Sans Pro" style="REGULAR" size="14.0">
+        </font>
+      </font>
+      <horizontal_alignment>2</horizontal_alignment>
+      <vertical_alignment>1</vertical_alignment>
+      <actions>
+      </actions>
+      <border_color>
+        <color red="0" green="128" blue="255">
+        </color>
+      </border_color>
+    </widget>
+    <widget type="label" version="2.0.0">
+      <name>Label_46</name>
+      <text>Monitor H:</text>
+      <x>220</x>
+      <y>154</y>
+      <width>70</width>
+      <font>
+        <font family="Source Sans Pro" style="REGULAR" size="14.0">
+        </font>
+      </font>
+      <horizontal_alignment>2</horizontal_alignment>
+      <vertical_alignment>1</vertical_alignment>
+      <actions>
+      </actions>
+      <border_color>
+        <color red="0" green="128" blue="255">
+        </color>
+      </border_color>
+    </widget>
+    <widget type="label" version="2.0.0">
+      <name>Label_39</name>
+      <text>Monitor A:</text>
+      <x>32</x>
+      <y>50</y>
+      <width>70</width>
+      <font>
+        <font family="Source Sans Pro" style="REGULAR" size="14.0">
+        </font>
+      </font>
+      <horizontal_alignment>2</horizontal_alignment>
+      <vertical_alignment>1</vertical_alignment>
+      <actions>
+      </actions>
+      <border_color>
+        <color red="0" green="128" blue="255">
+        </color>
+      </border_color>
+    </widget>
+    <widget type="label" version="2.0.0">
+      <name>Label_40</name>
+      <text>Monitor B:</text>
+      <x>34</x>
+      <y>86</y>
+      <width>68</width>
+      <font>
+        <font family="Source Sans Pro" style="REGULAR" size="14.0">
+        </font>
+      </font>
+      <horizontal_alignment>2</horizontal_alignment>
+      <vertical_alignment>1</vertical_alignment>
+      <actions>
+      </actions>
+      <border_color>
+        <color red="0" green="128" blue="255">
+        </color>
+      </border_color>
+    </widget>
+    <widget type="label" version="2.0.0">
+      <name>Label_42</name>
+      <text>Monitor D:</text>
+      <x>36</x>
+      <y>154</y>
+      <width>66</width>
+      <font>
+        <font family="Source Sans Pro" style="REGULAR" size="14.0">
+        </font>
+      </font>
+      <horizontal_alignment>2</horizontal_alignment>
+      <vertical_alignment>1</vertical_alignment>
+      <actions>
+      </actions>
+      <border_color>
+        <color red="0" green="128" blue="255">
+        </color>
+      </border_color>
+    </widget>
+    <widget type="label" version="2.0.0">
+      <name>Label_41</name>
+      <text>Monitor C:</text>
+      <x>35</x>
+      <y>120</y>
+      <width>67</width>
+      <font>
+        <font family="Source Sans Pro" style="REGULAR" size="14.0">
+        </font>
+      </font>
+      <horizontal_alignment>2</horizontal_alignment>
+      <vertical_alignment>1</vertical_alignment>
+      <actions>
+      </actions>
+      <border_color>
+        <color red="0" green="128" blue="255">
+        </color>
+      </border_color>
+    </widget>
+  </widget>
+  <widget type="group" version="2.0.0">
+    <name>Sequencers_1</name>
+    <x>705</x>
+    <y>70</y>
+    <width>156</width>
+    <height>194</height>
+    <style>3</style>
     <font>
       <font name="Fine Print" family="Source Sans Pro" style="REGULAR" size="14.0">
       </font>
@@ -736,12 +1219,248 @@
       </color>
     </foreground_color>
     <transparent>true</transparent>
+    <widget type="rectangle" version="2.0.0">
+      <name>Rectangle_Group_4</name>
+      <width>156</width>
+      <height>194</height>
+      <line_width>0</line_width>
+      <line_color>
+        <color name="GROUP-BORDER" red="150" green="155" blue="151">
+        </color>
+      </line_color>
+      <background_color>
+        <color name="GROUP-BACKGROUND" red="200" green="205" blue="201">
+        </color>
+      </background_color>
+      <corner_width>5</corner_width>
+      <corner_height>5</corner_height>
+    </widget>
+    <widget type="label" version="2.0.0">
+      <name>Label_47</name>
+      <text>Loaded</text>
+      <x>15</x>
+      <y>50</y>
+      <width>55</width>
+      <horizontal_alignment>2</horizontal_alignment>
+      <vertical_alignment>1</vertical_alignment>
+      <tooltip>Loaded/Unloaded</tooltip>
+    </widget>
+    <widget type="label" version="2.0.0">
+      <name>Label_48</name>
+      <text>Enabled</text>
+      <x>86</x>
+      <y>50</y>
+      <width>59</width>
+      <vertical_alignment>1</vertical_alignment>
+      <tooltip>Enabled/Disabled</tooltip>
+    </widget>
+    <widget type="led" version="2.0.0">
+      <name>LED_11</name>
+      <pv_name>$(P)$(R)SoftSeq2-Enable-RB</pv_name>
+      <x>87</x>
+      <y>152</y>
+      <square>true</square>
+    </widget>
+    <widget type="led" version="2.0.0">
+      <name>LED_12</name>
+      <pv_name>$(P)$(R)SoftSeq2-Load-RB</pv_name>
+      <x>51</x>
+      <y>152</y>
+      <square>true</square>
+    </widget>
+    <widget type="led" version="2.0.0">
+      <name>LED_9</name>
+      <pv_name>$(P)$(R)SoftSeq1-Enable-RB</pv_name>
+      <x>87</x>
+      <y>118</y>
+      <square>true</square>
+    </widget>
+    <widget type="led" version="2.0.0">
+      <name>LED_10</name>
+      <pv_name>$(P)$(R)SoftSeq1-Load-RB</pv_name>
+      <x>51</x>
+      <y>118</y>
+      <square>true</square>
+    </widget>
+    <widget type="led" version="2.0.0">
+      <name>LED_7</name>
+      <pv_name>$(P)$(R)SoftSeq0-Enable-RB</pv_name>
+      <x>87</x>
+      <y>84</y>
+      <square>true</square>
+    </widget>
+    <widget type="led" version="2.0.0">
+      <name>LED_8</name>
+      <pv_name>$(P)$(R)SoftSeq0-Load-RB</pv_name>
+      <x>51</x>
+      <y>84</y>
+      <square>true</square>
+    </widget>
+  </widget>
+  <widget type="group" version="2.0.0">
+    <name>Delay Generators (Pulsers)</name>
+    <x>20</x>
+    <y>70</y>
+    <width>310</width>
+    <height>194</height>
+    <style>3</style>
+    <transparent>true</transparent>
+    <widget type="rectangle" version="2.0.0">
+      <name>Rectangle_Group_1</name>
+      <width>310</width>
+      <height>194</height>
+      <line_width>0</line_width>
+      <line_color>
+        <color name="GROUP-BORDER" red="150" green="155" blue="151">
+        </color>
+      </line_color>
+      <background_color>
+        <color name="GROUP-BACKGROUND" red="200" green="205" blue="201">
+        </color>
+      </background_color>
+      <corner_width>5</corner_width>
+      <corner_height>5</corner_height>
+    </widget>
+    <widget type="textentry" version="3.0.0">
+      <name>Text Input</name>
+      <pv_name>$(P)$(R)Label-I</pv_name>
+      <x>20</x>
+      <y>149</y>
+      <width>270</width>
+      <height>25</height>
+      <format>6</format>
+      <actions>
+      </actions>
+      <border_alarm_sensitive>false</border_alarm_sensitive>
+      <border_color>
+        <color red="0" green="128" blue="255">
+        </color>
+      </border_color>
+    </widget>
+    <widget type="textupdate" version="2.0.0">
+      <name>Text Update_10</name>
+      <pv_name>$(P)$(R)Time-I</pv_name>
+      <x>20</x>
+      <y>49</y>
+      <width>270</width>
+      <height>25</height>
+      <horizontal_alignment>1</horizontal_alignment>
+      <vertical_alignment>1</vertical_alignment>
+      <wrap_words>false</wrap_words>
+      <actions>
+      </actions>
+    </widget>
+    <widget type="label" version="2.0.0">
+      <name>Label_25</name>
+      <text>EVR Time</text>
+      <x>20</x>
+      <y>29</y>
+      <width>130</width>
+      <font>
+        <font family="Source Sans Pro Semibold" style="REGULAR" size="14.0">
+        </font>
+      </font>
+      <vertical_alignment>1</vertical_alignment>
+    </widget>
+    <widget type="label" version="2.0.0">
+      <name>Label_26</name>
+      <text>EVR Identification</text>
+      <x>20</x>
+      <y>129</y>
+      <width>130</width>
+      <font>
+        <font family="Source Sans Pro Semibold" style="REGULAR" size="14.0">
+        </font>
+      </font>
+      <vertical_alignment>1</vertical_alignment>
+    </widget>
+    <widget type="label" version="2.0.0">
+      <name>Label_27</name>
+      <text>Clock Frequency</text>
+      <x>20</x>
+      <y>81</y>
+      <width>130</width>
+      <font>
+        <font family="Source Sans Pro Semibold" style="REGULAR" size="14.0">
+        </font>
+      </font>
+      <vertical_alignment>1</vertical_alignment>
+    </widget>
+    <widget type="textupdate" version="2.0.0">
+      <name>Text Update_11</name>
+      <pv_name>$(P)$(R)Link-Clk-I</pv_name>
+      <x>20</x>
+      <y>101</y>
+      <width>270</width>
+      <height>25</height>
+      <format>1</format>
+      <precision>6</precision>
+      <horizontal_alignment>1</horizontal_alignment>
+      <vertical_alignment>1</vertical_alignment>
+      <wrap_words>false</wrap_words>
+      <actions>
+      </actions>
+    </widget>
+    <widget type="label" version="2.0.0">
+      <name>Label_3</name>
+      <text>Status</text>
+      <width>309</width>
+      <height>40</height>
+      <font>
+        <font family="Source Sans Pro" style="BOLD_ITALIC" size="17.0">
+        </font>
+      </font>
+      <horizontal_alignment>1</horizontal_alignment>
+      <vertical_alignment>1</vertical_alignment>
+    </widget>
+  </widget>
+  <widget type="group" version="2.0.0">
+    <name>Diagnostics</name>
+    <x>345</x>
+    <y>70</y>
+    <width>345</width>
+    <height>194</height>
+    <style>3</style>
+    <transparent>true</transparent>
+    <widget type="rectangle" version="2.0.0">
+      <name>Rectangle_Group_2</name>
+      <width>345</width>
+      <height>194</height>
+      <line_width>0</line_width>
+      <line_color>
+        <color name="GROUP-BORDER" red="150" green="155" blue="151">
+        </color>
+      </line_color>
+      <background_color>
+        <color name="GROUP-BACKGROUND" red="200" green="205" blue="201">
+        </color>
+      </background_color>
+      <corner_width>5</corner_width>
+      <corner_height>5</corner_height>
+    </widget>
+    <widget type="label" version="2.0.0">
+      <name>Label_4</name>
+      <class>HEADER3</class>
+      <text>Diagnostics</text>
+      <width>345</width>
+      <height>40</height>
+      <font use_class="true">
+        <font name="Header 3" family="Source Sans Pro" style="BOLD_ITALIC" size="18.0">
+        </font>
+      </font>
+      <foreground_color use_class="true">
+        <color name="Text" red="25" green="25" blue="25">
+        </color>
+      </foreground_color>
+      <horizontal_alignment>1</horizontal_alignment>
+      <vertical_alignment>1</vertical_alignment>
+    </widget>
     <widget type="label" version="2.0.0">
       <name>Label_6</name>
-      <text>Enabled</text>
-      <y>10</y>
-      <width>63</width>
-      <height>17</height>
+      <text>Enabled:</text>
+      <x>15</x>
+      <y>50</y>
+      <width>60</width>
       <font>
         <font family="Source Sans Pro" style="REGULAR" size="14.0">
         </font>
@@ -758,8 +1477,8 @@
     <widget type="textupdate" version="2.0.0">
       <name>Text Update_1</name>
       <pv_name>$(P)$(R)Ena-Sel</pv_name>
-      <x>64</x>
-      <y>10</y>
+      <x>83</x>
+      <y>50</y>
       <width>65</width>
       <font>
         <font family="Source Sans Pro" style="REGULAR" size="14.0">
@@ -773,10 +1492,10 @@
     </widget>
     <widget type="label" version="2.0.0">
       <name>Label_7</name>
-      <text>Link Status</text>
-      <y>31</y>
-      <width>63</width>
-      <height>17</height>
+      <text>Link:</text>
+      <x>16</x>
+      <y>84</y>
+      <width>60</width>
       <font>
         <font family="Source Sans Pro" style="REGULAR" size="14.0">
         </font>
@@ -793,8 +1512,8 @@
     <widget type="textupdate" version="2.0.0">
       <name>Text Update_2</name>
       <pv_name>$(P)$(R)Link-Sts</pv_name>
-      <x>64</x>
-      <y>31</y>
+      <x>83</x>
+      <y>84</y>
       <width>65</width>
       <font>
         <font family="Source Sans Pro" style="REGULAR" size="14.0">
@@ -808,10 +1527,10 @@
     </widget>
     <widget type="label" version="2.0.0">
       <name>Label_8</name>
-      <text>PLL Status</text>
-      <y>55</y>
-      <width>63</width>
-      <height>17</height>
+      <text>PLL:</text>
+      <x>16</x>
+      <y>118</y>
+      <width>60</width>
       <font>
         <font family="Source Sans Pro" style="REGULAR" size="14.0">
         </font>
@@ -828,8 +1547,8 @@
     <widget type="textupdate" version="2.0.0">
       <name>Text Update_3</name>
       <pv_name>$(P)$(R)Pll-Sts</pv_name>
-      <x>64</x>
-      <y>52</y>
+      <x>83</x>
+      <y>118</y>
       <width>65</width>
       <font>
         <font family="Source Sans Pro" style="REGULAR" size="14.0">
@@ -843,10 +1562,10 @@
     </widget>
     <widget type="label" version="2.0.0">
       <name>Label_11</name>
-      <text>Time Status</text>
-      <y>73</y>
-      <width>63</width>
-      <height>17</height>
+      <text>Time:</text>
+      <x>16</x>
+      <y>152</y>
+      <width>60</width>
       <font>
         <font family="Source Sans Pro" style="REGULAR" size="14.0">
         </font>
@@ -863,8 +1582,8 @@
     <widget type="textupdate" version="2.0.0">
       <name>Text Update_6</name>
       <pv_name>$(P)$(R)Time-Valid-Sts</pv_name>
-      <x>64</x>
-      <y>73</y>
+      <x>83</x>
+      <y>152</y>
       <width>65</width>
       <font>
         <font family="Source Sans Pro" style="REGULAR" size="14.0">
@@ -878,11 +1597,10 @@
     </widget>
     <widget type="label" version="2.0.0">
       <name>Label_20</name>
-      <text>Link Err Cnt</text>
-      <x>147</x>
-      <y>76</y>
-      <width>63</width>
-      <height>17</height>
+      <text>Link Err Cnt:</text>
+      <x>160</x>
+      <y>152</y>
+      <width>90</width>
       <font>
         <font family="Source Sans Pro" style="REGULAR" size="14.0">
         </font>
@@ -899,8 +1617,8 @@
     <widget type="textupdate" version="2.0.0">
       <name>Text Update_17</name>
       <pv_name>$(P)$(R)Cnt-RxErr-I</pv_name>
-      <x>212</x>
-      <y>74</y>
+      <x>258</x>
+      <y>152</y>
       <width>65</width>
       <font>
         <font family="Source Sans Pro" style="REGULAR" size="14.0">
@@ -915,8 +1633,8 @@
     <widget type="textupdate" version="2.0.0">
       <name>Text Update_18</name>
       <pv_name>$(P)$(R)Cnt-LinkTimo-I</pv_name>
-      <x>212</x>
-      <y>11</y>
+      <x>258</x>
+      <y>50</y>
       <width>65</width>
       <font>
         <font family="Source Sans Pro" style="REGULAR" size="14.0">
@@ -930,11 +1648,10 @@
     </widget>
     <widget type="label" version="2.0.0">
       <name>Label_21</name>
-      <text>FIFO OFlw</text>
-      <x>147</x>
-      <y>31</y>
-      <width>63</width>
-      <height>17</height>
+      <text>FIFO OFlw:</text>
+      <x>160</x>
+      <y>84</y>
+      <width>90</width>
       <font>
         <font family="Source Sans Pro" style="REGULAR" size="14.0">
         </font>
@@ -951,8 +1668,8 @@
     <widget type="textupdate" version="2.0.0">
       <name>Text Update_19</name>
       <pv_name>$(P)$(R)Cnt-HwOflw-I</pv_name>
-      <x>212</x>
-      <y>32</y>
+      <x>258</x>
+      <y>84</y>
       <width>65</width>
       <font>
         <font family="Source Sans Pro" style="REGULAR" size="14.0">
@@ -967,8 +1684,8 @@
     <widget type="textupdate" version="2.0.0">
       <name>Text Update_20</name>
       <pv_name>$(P)$(R)Cnt-SwOflw-I</pv_name>
-      <x>212</x>
-      <y>53</y>
+      <x>258</x>
+      <y>118</y>
       <width>65</width>
       <font>
         <font family="Source Sans Pro" style="REGULAR" size="14.0">
@@ -982,11 +1699,10 @@
     </widget>
     <widget type="label" version="2.0.0">
       <name>Label_22</name>
-      <text>HBt TIMO Cnt</text>
-      <x>122</x>
-      <y>10</y>
-      <width>88</width>
-      <height>17</height>
+      <text>HBt TIMO Cnt:</text>
+      <x>160</x>
+      <y>50</y>
+      <width>90</width>
       <font>
         <font family="Source Sans Pro" style="REGULAR" size="14.0">
         </font>
@@ -1002,11 +1718,10 @@
     </widget>
     <widget type="label" version="2.0.0">
       <name>Label_23</name>
-      <text>Sw OFlw</text>
-      <x>136</x>
-      <y>54</y>
-      <width>73</width>
-      <height>17</height>
+      <text>Sw OFlw:</text>
+      <x>160</x>
+      <y>118</y>
+      <width>90</width>
       <font>
         <font family="Source Sans Pro" style="REGULAR" size="14.0">
         </font>
@@ -1021,488 +1736,110 @@
       </border_color>
     </widget>
   </widget>
-  <widget type="group" version="2.0.0">
-    <name>Event Monitors</name>
-    <x>920</x>
-    <y>55</y>
-    <width>319</width>
-    <height>135</height>
+  <widget type="label" version="2.0.0">
+    <name>Action Button_7</name>
+    <text>2</text>
+    <x>720</x>
+    <y>219</y>
+    <width>20</width>
     <font>
-      <font family="Source Sans Pro" style="REGULAR" size="14.0">
+      <font name="Default Bold" family="Source Sans Pro" style="BOLD" size="16.0">
       </font>
     </font>
-    <foreground_color>
-      <color name="GRAY-BORDER" red="121" green="121" blue="121">
+    <background_color>
+      <color name="Button_Background" red="236" green="236" blue="236">
       </color>
-    </foreground_color>
-    <transparent>true</transparent>
-    <widget type="textupdate" version="2.0.0">
-      <name>Text Update_24</name>
-      <pv_name>$(P)$(R)EvtACnt-I</pv_name>
-      <x>62</x>
-      <y>14</y>
-      <width>70</width>
-      <font>
-        <font name="Fine Print" family="Source Sans Pro" style="REGULAR" size="14.0">
-        </font>
-      </font>
-      <horizontal_alignment>2</horizontal_alignment>
-      <vertical_alignment>1</vertical_alignment>
-      <wrap_words>false</wrap_words>
-      <actions>
-      </actions>
-      <border_alarm_sensitive>false</border_alarm_sensitive>
-    </widget>
-    <widget type="textupdate" version="2.0.0">
-      <name>Text Update_25</name>
-      <pv_name>$(P)$(R)EvtBCnt-I</pv_name>
-      <x>62</x>
-      <y>37</y>
-      <width>70</width>
-      <font>
-        <font name="Fine Print" family="Source Sans Pro" style="REGULAR" size="14.0">
-        </font>
-      </font>
-      <horizontal_alignment>2</horizontal_alignment>
-      <vertical_alignment>1</vertical_alignment>
-      <wrap_words>false</wrap_words>
-      <actions>
-      </actions>
-      <border_alarm_sensitive>false</border_alarm_sensitive>
-    </widget>
-    <widget type="textupdate" version="2.0.0">
-      <name>Text Update_26</name>
-      <pv_name>$(P)$(R)EvtCCnt-I</pv_name>
-      <x>62</x>
-      <y>60</y>
-      <width>70</width>
-      <font>
-        <font name="Fine Print" family="Source Sans Pro" style="REGULAR" size="14.0">
-        </font>
-      </font>
-      <horizontal_alignment>2</horizontal_alignment>
-      <vertical_alignment>1</vertical_alignment>
-      <wrap_words>false</wrap_words>
-      <actions>
-      </actions>
-      <border_alarm_sensitive>false</border_alarm_sensitive>
-    </widget>
-    <widget type="textupdate" version="2.0.0">
-      <name>Text Update_27</name>
-      <pv_name>$(P)$(R)EvtDCnt-I</pv_name>
-      <x>62</x>
-      <y>83</y>
-      <width>70</width>
-      <font>
-        <font name="Fine Print" family="Source Sans Pro" style="REGULAR" size="14.0">
-        </font>
-      </font>
-      <horizontal_alignment>2</horizontal_alignment>
-      <vertical_alignment>1</vertical_alignment>
-      <wrap_words>false</wrap_words>
-      <actions>
-      </actions>
-      <border_alarm_sensitive>false</border_alarm_sensitive>
-    </widget>
-    <widget type="textupdate" version="2.0.0">
-      <name>Text Update_29</name>
-      <pv_name>$(P)$(R)EvtDCnt-I</pv_name>
-      <x>207</x>
-      <y>13</y>
-      <width>70</width>
-      <font>
-        <font name="Fine Print" family="Source Sans Pro" style="REGULAR" size="14.0">
-        </font>
-      </font>
-      <horizontal_alignment>2</horizontal_alignment>
-      <vertical_alignment>1</vertical_alignment>
-      <wrap_words>false</wrap_words>
-      <actions>
-      </actions>
-      <border_alarm_sensitive>false</border_alarm_sensitive>
-    </widget>
-    <widget type="textupdate" version="2.0.0">
-      <name>Text Update_30</name>
-      <pv_name>$(P)$(R)EvtECnt-I</pv_name>
-      <x>207</x>
-      <y>37</y>
-      <width>70</width>
-      <font>
-        <font name="Fine Print" family="Source Sans Pro" style="REGULAR" size="14.0">
-        </font>
-      </font>
-      <horizontal_alignment>2</horizontal_alignment>
-      <vertical_alignment>1</vertical_alignment>
-      <wrap_words>false</wrap_words>
-      <actions>
-      </actions>
-      <border_alarm_sensitive>false</border_alarm_sensitive>
-    </widget>
-    <widget type="textupdate" version="2.0.0">
-      <name>Text Update_31</name>
-      <pv_name>$(P)$(R)EvtFCnt-I</pv_name>
-      <x>207</x>
-      <y>60</y>
-      <width>70</width>
-      <font>
-        <font name="Fine Print" family="Source Sans Pro" style="REGULAR" size="14.0">
-        </font>
-      </font>
-      <horizontal_alignment>2</horizontal_alignment>
-      <vertical_alignment>1</vertical_alignment>
-      <wrap_words>false</wrap_words>
-      <actions>
-      </actions>
-      <border_alarm_sensitive>false</border_alarm_sensitive>
-    </widget>
-    <widget type="textupdate" version="2.0.0">
-      <name>Text Update_32</name>
-      <pv_name>$(P)$(R)EvtGCnt-I</pv_name>
-      <x>207</x>
-      <y>83</y>
-      <width>70</width>
-      <font>
-        <font name="Fine Print" family="Source Sans Pro" style="REGULAR" size="14.0">
-        </font>
-      </font>
-      <horizontal_alignment>2</horizontal_alignment>
-      <vertical_alignment>1</vertical_alignment>
-      <wrap_words>false</wrap_words>
-      <actions>
-      </actions>
-      <border_alarm_sensitive>false</border_alarm_sensitive>
-    </widget>
-    <widget type="label" version="2.0.0">
-      <name>Label_31</name>
-      <text>Monitor A</text>
-      <y>13</y>
-      <width>57</width>
-      <height>21</height>
-      <font>
-        <font family="Source Sans Pro" style="REGULAR" size="14.0">
-        </font>
-      </font>
-      <horizontal_alignment>1</horizontal_alignment>
-      <vertical_alignment>1</vertical_alignment>
-      <auto_size>true</auto_size>
-      <actions>
-      </actions>
-      <border_color>
-        <color red="0" green="128" blue="255">
-        </color>
-      </border_color>
-    </widget>
-    <widget type="label" version="2.0.0">
-      <name>Label_32</name>
-      <text>Monitor B</text>
-      <y>37</y>
-      <width>58</width>
-      <height>21</height>
-      <font>
-        <font family="Source Sans Pro" style="REGULAR" size="14.0">
-        </font>
-      </font>
-      <horizontal_alignment>1</horizontal_alignment>
-      <vertical_alignment>1</vertical_alignment>
-      <auto_size>true</auto_size>
-      <actions>
-      </actions>
-      <border_color>
-        <color red="0" green="128" blue="255">
-        </color>
-      </border_color>
-    </widget>
-    <widget type="label" version="2.0.0">
-      <name>Label_33</name>
-      <text>Monitor C</text>
-      <y>60</y>
-      <width>57</width>
-      <height>21</height>
-      <font>
-        <font family="Source Sans Pro" style="REGULAR" size="14.0">
-        </font>
-      </font>
-      <horizontal_alignment>1</horizontal_alignment>
-      <vertical_alignment>1</vertical_alignment>
-      <auto_size>true</auto_size>
-      <actions>
-      </actions>
-      <border_color>
-        <color red="0" green="128" blue="255">
-        </color>
-      </border_color>
-    </widget>
-    <widget type="label" version="2.0.0">
-      <name>Label_34</name>
-      <text>Monitor D</text>
-      <y>83</y>
-      <width>58</width>
-      <height>21</height>
-      <font>
-        <font family="Source Sans Pro" style="REGULAR" size="14.0">
-        </font>
-      </font>
-      <horizontal_alignment>1</horizontal_alignment>
-      <vertical_alignment>1</vertical_alignment>
-      <auto_size>true</auto_size>
-      <actions>
-      </actions>
-      <border_color>
-        <color red="0" green="128" blue="255">
-        </color>
-      </border_color>
-    </widget>
-    <widget type="label" version="2.0.0">
-      <name>Label_35</name>
-      <text>Monitor E</text>
-      <x>147</x>
-      <y>12</y>
-      <width>57</width>
-      <height>21</height>
-      <font>
-        <font family="Source Sans Pro" style="REGULAR" size="14.0">
-        </font>
-      </font>
-      <horizontal_alignment>1</horizontal_alignment>
-      <vertical_alignment>1</vertical_alignment>
-      <auto_size>true</auto_size>
-      <actions>
-      </actions>
-      <border_color>
-        <color red="0" green="128" blue="255">
-        </color>
-      </border_color>
-    </widget>
-    <widget type="label" version="2.0.0">
-      <name>Label_36</name>
-      <text>Monitor F</text>
-      <x>147</x>
-      <y>36</y>
-      <width>56</width>
-      <height>21</height>
-      <font>
-        <font family="Source Sans Pro" style="REGULAR" size="14.0">
-        </font>
-      </font>
-      <horizontal_alignment>1</horizontal_alignment>
-      <vertical_alignment>1</vertical_alignment>
-      <auto_size>true</auto_size>
-      <actions>
-      </actions>
-      <border_color>
-        <color red="0" green="128" blue="255">
-        </color>
-      </border_color>
-    </widget>
-    <widget type="label" version="2.0.0">
-      <name>Label_37</name>
-      <text>Monitor G</text>
-      <x>147</x>
-      <y>59</y>
-      <width>58</width>
-      <height>21</height>
-      <font>
-        <font family="Source Sans Pro" style="REGULAR" size="14.0">
-        </font>
-      </font>
-      <horizontal_alignment>1</horizontal_alignment>
-      <vertical_alignment>1</vertical_alignment>
-      <auto_size>true</auto_size>
-      <actions>
-      </actions>
-      <border_color>
-        <color red="0" green="128" blue="255">
-        </color>
-      </border_color>
-    </widget>
-    <widget type="label" version="2.0.0">
-      <name>Label_38</name>
-      <text>Monitor H</text>
-      <x>147</x>
-      <y>82</y>
-      <width>59</width>
-      <height>21</height>
-      <font>
-        <font family="Source Sans Pro" style="REGULAR" size="14.0">
-        </font>
-      </font>
-      <horizontal_alignment>1</horizontal_alignment>
-      <vertical_alignment>1</vertical_alignment>
-      <auto_size>true</auto_size>
-      <actions>
-      </actions>
-      <border_color>
-        <color red="0" green="128" blue="255">
-        </color>
-      </border_color>
-    </widget>
+    </background_color>
+    <horizontal_alignment>1</horizontal_alignment>
+    <vertical_alignment>1</vertical_alignment>
+    <wrap_words>false</wrap_words>
+    <actions>
+      <action type="open_display">
+        <file>old/evg-seq.bob</file>
+        <macros>
+          <SS>SoftSeq2</SS>
+        </macros>
+        <target>replace</target>
+        <description>Open Display</description>
+      </action>
+    </actions>
+    <tooltip>$(actions)</tooltip>
   </widget>
-  <widget type="group" version="2.0.0">
-    <name>Sequencers</name>
-    <x>585</x>
-    <y>55</y>
-    <width>115</width>
-    <height>135</height>
+  <widget type="label" version="2.0.0">
+    <name>Action Button_6</name>
+    <text>1</text>
+    <x>720</x>
+    <y>188</y>
+    <width>20</width>
     <font>
-      <font name="Fine Print" family="Source Sans Pro" style="REGULAR" size="14.0">
+      <font name="Default Bold" family="Source Sans Pro" style="BOLD" size="16.0">
       </font>
     </font>
-    <foreground_color>
-      <color name="GRAY-BORDER" red="121" green="121" blue="121">
+    <background_color>
+      <color name="Button_Background" red="236" green="236" blue="236">
+      </color>
+    </background_color>
+    <horizontal_alignment>1</horizontal_alignment>
+    <vertical_alignment>1</vertical_alignment>
+    <wrap_words>false</wrap_words>
+    <actions>
+      <action type="open_display">
+        <file>old/evg-seq.bob</file>
+        <macros>
+          <SS>SoftSeq1</SS>
+        </macros>
+        <target>replace</target>
+        <description>Open Display</description>
+      </action>
+    </actions>
+    <tooltip>$(actions)</tooltip>
+  </widget>
+  <widget type="label" version="2.0.0">
+    <name>Action Button_2</name>
+    <text>0</text>
+    <x>720</x>
+    <y>152</y>
+    <width>20</width>
+    <font>
+      <font name="Default Bold" family="Source Sans Pro" style="BOLD" size="16.0">
+      </font>
+    </font>
+    <background_color>
+      <color name="Button_Background" red="236" green="236" blue="236">
+      </color>
+    </background_color>
+    <horizontal_alignment>1</horizontal_alignment>
+    <vertical_alignment>1</vertical_alignment>
+    <wrap_words>false</wrap_words>
+    <actions>
+      <action type="open_display">
+        <file>old/evg-seq.bob</file>
+        <macros>
+          <SS>SoftSeq0</SS>
+        </macros>
+        <target>replace</target>
+        <description>Open Display</description>
+      </action>
+    </actions>
+    <tooltip>$(actions)</tooltip>
+  </widget>
+  <widget type="label" version="2.0.0">
+    <name>Label_49</name>
+    <class>HEADER3</class>
+    <text>Sequencers</text>
+    <x>705</x>
+    <y>70</y>
+    <width>156</width>
+    <height>40</height>
+    <font use_class="true">
+      <font name="Header 3" family="Source Sans Pro" style="BOLD_ITALIC" size="18.0">
+      </font>
+    </font>
+    <foreground_color use_class="true">
+      <color name="Text" red="25" green="25" blue="25">
       </color>
     </foreground_color>
-    <transparent>true</transparent>
-    <widget type="label" version="2.0.0">
-      <name>Action Button_1</name>
-      <text>Seq 0</text>
-      <y>19</y>
-      <width>35</width>
-      <font>
-        <font family="Source Sans Pro" style="REGULAR" size="14.0">
-        </font>
-      </font>
-      <background_color>
-        <color name="Button_Background" red="236" green="236" blue="236">
-        </color>
-      </background_color>
-      <transparent>false</transparent>
-      <vertical_alignment>1</vertical_alignment>
-      <wrap_words>false</wrap_words>
-      <actions>
-        <action type="open_display">
-          <file>old/evg-seq.bob</file>
-          <macros>
-            <SS>SoftSeq0</SS>
-          </macros>
-          <target>replace</target>
-          <description>Open Display</description>
-        </action>
-      </actions>
-      <tooltip>$(actions)</tooltip>
-    </widget>
-    <widget type="label" version="2.0.0">
-      <name>Action Button_4</name>
-      <text>Seq 1</text>
-      <y>45</y>
-      <width>35</width>
-      <font>
-        <font family="Source Sans Pro" style="REGULAR" size="14.0">
-        </font>
-      </font>
-      <background_color>
-        <color name="Button_Background" red="236" green="236" blue="236">
-        </color>
-      </background_color>
-      <transparent>false</transparent>
-      <vertical_alignment>1</vertical_alignment>
-      <wrap_words>false</wrap_words>
-      <actions>
-        <action type="open_display">
-          <file>old/evg-seq.bob</file>
-          <macros>
-            <SS>SoftSeq1</SS>
-          </macros>
-          <target>replace</target>
-          <description>Open Display</description>
-        </action>
-      </actions>
-      <tooltip>$(actions)</tooltip>
-    </widget>
-    <widget type="label" version="2.0.0">
-      <name>Action Button_5</name>
-      <text>Seq 2</text>
-      <y>71</y>
-      <width>35</width>
-      <font>
-        <font family="Source Sans Pro" style="REGULAR" size="14.0">
-        </font>
-      </font>
-      <background_color>
-        <color name="Button_Background" red="236" green="236" blue="236">
-        </color>
-      </background_color>
-      <transparent>false</transparent>
-      <vertical_alignment>1</vertical_alignment>
-      <wrap_words>false</wrap_words>
-      <actions>
-        <action type="open_display">
-          <file>old/evg-seq.bob</file>
-          <macros>
-            <SS>SoftSeq2</SS>
-          </macros>
-          <target>replace</target>
-          <description>Open Display</description>
-        </action>
-      </actions>
-      <tooltip>$(actions)</tooltip>
-    </widget>
-    <widget type="led" version="2.0.0">
-      <name>LED_1</name>
-      <pv_name>$(P)$(R)SoftSeq0-Enable-RB</pv_name>
-      <x>55</x>
-      <y>19</y>
-      <square>true</square>
-    </widget>
-    <widget type="led" version="2.0.0">
-      <name>LED_2</name>
-      <pv_name>$(P)$(R)SoftSeq0-Load-RB</pv_name>
-      <x>35</x>
-      <y>19</y>
-      <square>true</square>
-    </widget>
-    <widget type="led" version="2.0.0">
-      <name>LED_3</name>
-      <pv_name>$(P)$(R)SoftSeq1-Enable-RB</pv_name>
-      <x>55</x>
-      <y>45</y>
-      <square>true</square>
-    </widget>
-    <widget type="led" version="2.0.0">
-      <name>LED_4</name>
-      <pv_name>$(P)$(R)SoftSeq1-Load-RB</pv_name>
-      <x>35</x>
-      <y>45</y>
-      <square>true</square>
-    </widget>
-    <widget type="led" version="2.0.0">
-      <name>LED_5</name>
-      <pv_name>$(P)$(R)SoftSeq2-Enable-RB</pv_name>
-      <x>55</x>
-      <y>71</y>
-      <square>true</square>
-    </widget>
-    <widget type="led" version="2.0.0">
-      <name>LED_6</name>
-      <pv_name>$(P)$(R)SoftSeq2-Load-RB</pv_name>
-      <x>35</x>
-      <y>71</y>
-      <square>true</square>
-    </widget>
-    <widget type="label" version="2.0.0">
-      <name>Label</name>
-      <text>L</text>
-      <x>40</x>
-      <width>7</width>
-      <height>21</height>
-      <font>
-        <font name="Fine Print" family="Source Sans Pro" style="REGULAR" size="14.0">
-        </font>
-      </font>
-      <auto_size>true</auto_size>
-      <tooltip>Loaded/Unloaded</tooltip>
-    </widget>
-    <widget type="label" version="2.0.0">
-      <name>Label_1</name>
-      <text>E</text>
-      <x>60</x>
-      <width>8</width>
-      <height>21</height>
-      <font>
-        <font name="Fine Print" family="Source Sans Pro" style="REGULAR" size="14.0">
-        </font>
-      </font>
-      <auto_size>true</auto_size>
-      <tooltip>Enabled/Disabled</tooltip>
-    </widget>
+    <horizontal_alignment>1</horizontal_alignment>
+    <vertical_alignment>1</vertical_alignment>
   </widget>
 </display>
