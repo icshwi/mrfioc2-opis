@@ -5,7 +5,7 @@
     <TITLE>EVR Expert: $(P)$(R)</TITLE>
   </macros>
   <width>1884</width>
-  <height>930</height>
+  <height>928</height>
   <background_color>
     <color name="BACKGROUND" red="220" green="225" blue="221">
     </color>

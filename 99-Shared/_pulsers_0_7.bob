@@ -1,12 +1,12 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <display version="2.0.0">
-  <name>Display</name>
-  <width>720</width>
-  <height>490</height>
+  <name>pulsers_0_7</name>
+  <width>750</width>
+  <height>567</height>
   <widget type="group" version="2.0.0">
     <name>Delay Generators (Pulsers 0..7)</name>
-    <width>720</width>
-    <height>490</height>
+    <width>750</width>
+    <height>567</height>
     <style>3</style>
     <font>
       <font family="Source Sans Pro" style="BOLD_ITALIC" size="16.0">
@@ -23,8 +23,8 @@
     <widget type="rectangle" version="2.0.0">
       <name>Rectangle 0 green_4</name>
       <x>43</x>
-      <y>30</y>
-      <width>675</width>
+      <y>40</y>
+      <width>692</width>
       <height>40</height>
       <line_width>0</line_width>
       <line_color>
@@ -43,8 +43,8 @@
         <Q>DlyGen0</Q>
       </macros>
       <file>_evrdlygen.bob</file>
-      <y>30</y>
-      <width>715</width>
+      <y>40</y>
+      <width>735</width>
       <height>40</height>
       <resize>2</resize>
       <transparent>true</transparent>
@@ -56,8 +56,8 @@
     <widget type="rectangle" version="2.0.0">
       <name>Border 0 green_4</name>
       <x>43</x>
-      <y>30</y>
-      <width>675</width>
+      <y>40</y>
+      <width>692</width>
       <height>40</height>
       <line_width>2</line_width>
       <line_color>
@@ -69,8 +69,8 @@
     <widget type="rectangle" version="2.0.0">
       <name>Rectangle 1 yellow_4</name>
       <x>43</x>
-      <y>89</y>
-      <width>675</width>
+      <y>105</y>
+      <width>692</width>
       <height>40</height>
       <line_width>0</line_width>
       <line_color>
@@ -89,8 +89,8 @@
         <Q>DlyGen1</Q>
       </macros>
       <file>_evrdlygen.bob</file>
-      <y>89</y>
-      <width>715</width>
+      <y>105</y>
+      <width>735</width>
       <height>40</height>
       <resize>2</resize>
       <transparent>true</transparent>
@@ -102,8 +102,8 @@
     <widget type="rectangle" version="2.0.0">
       <name>Border 1 yelllow_4</name>
       <x>43</x>
-      <y>89</y>
-      <width>675</width>
+      <y>105</y>
+      <width>692</width>
       <height>40</height>
       <line_width>2</line_width>
       <line_color>
@@ -115,8 +115,8 @@
     <widget type="rectangle" version="2.0.0">
       <name>Rectangle 2 orange_4</name>
       <x>43</x>
-      <y>148</y>
-      <width>675</width>
+      <y>174</y>
+      <width>692</width>
       <height>40</height>
       <line_width>0</line_width>
       <line_color>
@@ -135,8 +135,8 @@
         <Q>DlyGen2</Q>
       </macros>
       <file>_evrdlygen.bob</file>
-      <y>148</y>
-      <width>715</width>
+      <y>174</y>
+      <width>735</width>
       <height>40</height>
       <resize>2</resize>
       <transparent>true</transparent>
@@ -148,8 +148,8 @@
     <widget type="rectangle" version="2.0.0">
       <name>Border 1 orange_4</name>
       <x>43</x>
-      <y>148</y>
-      <width>675</width>
+      <y>174</y>
+      <width>692</width>
       <height>40</height>
       <line_width>2</line_width>
       <line_color>
@@ -161,8 +161,8 @@
     <widget type="rectangle" version="2.0.0">
       <name>Rectangle 3 red_4</name>
       <x>43</x>
-      <y>207</y>
-      <width>675</width>
+      <y>241</y>
+      <width>692</width>
       <height>40</height>
       <line_width>0</line_width>
       <line_color>
@@ -181,8 +181,8 @@
         <Q>DlyGen3</Q>
       </macros>
       <file>_evrdlygen.bob</file>
-      <y>207</y>
-      <width>715</width>
+      <y>241</y>
+      <width>735</width>
       <height>40</height>
       <resize>2</resize>
       <transparent>true</transparent>
@@ -194,8 +194,8 @@
     <widget type="rectangle" version="2.0.0">
       <name>Border 3 red_4</name>
       <x>43</x>
-      <y>207</y>
-      <width>675</width>
+      <y>241</y>
+      <width>692</width>
       <height>40</height>
       <line_width>2</line_width>
       <line_color>
@@ -207,8 +207,8 @@
     <widget type="rectangle" version="2.0.0">
       <name>Rectangle 4 mangenta_4</name>
       <x>43</x>
-      <y>266</y>
-      <width>675</width>
+      <y>308</y>
+      <width>692</width>
       <height>40</height>
       <line_width>0</line_width>
       <line_color>
@@ -227,8 +227,8 @@
         <Q>DlyGen4</Q>
       </macros>
       <file>_evrdlygen.bob</file>
-      <y>266</y>
-      <width>715</width>
+      <y>308</y>
+      <width>735</width>
       <height>40</height>
       <resize>2</resize>
       <transparent>true</transparent>
@@ -240,8 +240,8 @@
     <widget type="rectangle" version="2.0.0">
       <name>Border 4 mangenta_4</name>
       <x>43</x>
-      <y>266</y>
-      <width>675</width>
+      <y>308</y>
+      <width>692</width>
       <height>40</height>
       <line_width>2</line_width>
       <line_color>
@@ -253,8 +253,8 @@
     <widget type="rectangle" version="2.0.0">
       <name>Rectangle 5 blue_4</name>
       <x>43</x>
-      <y>325</y>
-      <width>672</width>
+      <y>375</y>
+      <width>689</width>
       <height>40</height>
       <line_width>0</line_width>
       <line_color>
@@ -273,8 +273,8 @@
         <Q>DlyGen5</Q>
       </macros>
       <file>_evrdlygen.bob</file>
-      <y>325</y>
-      <width>715</width>
+      <y>375</y>
+      <width>735</width>
       <height>40</height>
       <resize>2</resize>
       <transparent>true</transparent>
@@ -286,8 +286,8 @@
     <widget type="rectangle" version="2.0.0">
       <name>Border 5 blue_4</name>
       <x>43</x>
-      <y>325</y>
-      <width>675</width>
+      <y>375</y>
+      <width>692</width>
       <height>40</height>
       <line_width>2</line_width>
       <line_color>
@@ -299,8 +299,8 @@
     <widget type="rectangle" version="2.0.0">
       <name>Rectangle 6 black_4</name>
       <x>43</x>
-      <y>384</y>
-      <width>675</width>
+      <y>442</y>
+      <width>692</width>
       <height>40</height>
       <line_width>0</line_width>
       <line_color>
@@ -319,8 +319,8 @@
         <Q>DlyGen6</Q>
       </macros>
       <file>_evrdlygen.bob</file>
-      <y>384</y>
-      <width>715</width>
+      <y>442</y>
+      <width>735</width>
       <height>40</height>
       <resize>2</resize>
       <transparent>true</transparent>
@@ -328,8 +328,8 @@
     <widget type="rectangle" version="2.0.0">
       <name>Border 6 black_4</name>
       <x>43</x>
-      <y>384</y>
-      <width>675</width>
+      <y>442</y>
+      <width>692</width>
       <height>40</height>
       <line_width>2</line_width>
       <line_color>
@@ -341,8 +341,8 @@
     <widget type="rectangle" version="2.0.0">
       <name>Rectangle 7 dark blue_4</name>
       <x>43</x>
-      <y>443</y>
-      <width>675</width>
+      <y>508</y>
+      <width>692</width>
       <height>40</height>
       <line_width>0</line_width>
       <line_color>
@@ -361,8 +361,8 @@
         <Q>DlyGen7</Q>
       </macros>
       <file>_evrdlygen.bob</file>
-      <y>443</y>
-      <width>715</width>
+      <y>508</y>
+      <width>735</width>
       <height>40</height>
       <resize>2</resize>
       <transparent>true</transparent>
@@ -374,8 +374,8 @@
     <widget type="rectangle" version="2.0.0">
       <name>Border 7 dark blue_4</name>
       <x>43</x>
-      <y>443</y>
-      <width>675</width>
+      <y>508</y>
+      <width>692</width>
       <height>40</height>
       <line_width>2</line_width>
       <line_color>
@@ -391,7 +391,8 @@
     <widget type="label" version="2.0.0">
       <name>Polarity_15</name>
       <text>Polarity</text>
-      <x>114</x>
+      <x>119</x>
+      <y>10</y>
       <width>65</width>
       <font>
         <font family="Source Sans Pro Semibold" style="REGULAR" size="16.0">
@@ -403,7 +404,8 @@
     <widget type="label" version="2.0.0">
       <name>Label_32</name>
       <text>Label</text>
-      <x>198</x>
+      <x>206</x>
+      <y>10</y>
       <width>105</width>
       <font>
         <font family="Source Sans Pro Semibold" style="REGULAR" size="16.0">
@@ -414,7 +416,8 @@
     <widget type="label" version="2.0.0">
       <name>Prescaler_5</name>
       <text>Presc.</text>
-      <x>341</x>
+      <x>350</x>
+      <y>10</y>
       <width>50</width>
       <font>
         <font family="Source Sans Pro Semibold" style="REGULAR" size="16.0">
@@ -425,7 +428,8 @@
     <widget type="label" version="2.0.0">
       <name>Label_33</name>
       <text>Delay</text>
-      <x>406</x>
+      <x>415</x>
+      <y>10</y>
       <width>82</width>
       <font>
         <font family="Source Sans Pro Semibold" style="REGULAR" size="16.0">
@@ -436,7 +440,8 @@
     <widget type="label" version="2.0.0">
       <name>Label_34</name>
       <text>Width</text>
-      <x>506</x>
+      <x>517</x>
+      <y>10</y>
       <width>72</width>
       <font>
         <font family="Source Sans Pro Semibold" style="REGULAR" size="16.0">
@@ -447,7 +452,8 @@
     <widget type="label" version="2.0.0">
       <name>Label_35</name>
       <text>Trigger Events</text>
-      <x>606</x>
+      <x>616</x>
+      <y>10</y>
       <width>92</width>
       <font>
         <font family="Source Sans Pro Semibold" style="REGULAR" size="16.0">
@@ -459,6 +465,7 @@
       <name>Polarity_16</name>
       <text>ID</text>
       <x>9</x>
+      <y>10</y>
       <width>27</width>
       <font>
         <font family="Source Sans Pro Semibold" style="REGULAR" size="16.0">
@@ -470,7 +477,8 @@
     <widget type="label" version="2.0.0">
       <name>Polarity_17</name>
       <text>State</text>
-      <x>57</x>
+      <x>62</x>
+      <y>10</y>
       <width>45</width>
       <font>
         <font family="Source Sans Pro Semibold" style="REGULAR" size="16.0">

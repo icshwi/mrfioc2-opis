@@ -1,14 +1,15 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <display version="2.0.0">
-  <name>Display</name>
-  <width>920</width>
-  <height>700</height>
+  <name>EVR IOC Operator Interface Launcher</name>
+  <width>630</width>
+  <height>400</height>
+  <grid_visible>false</grid_visible>
   <widget type="rectangle" version="2.0.0">
     <name>Titlebar</name>
     <class>TITLE-BAR</class>
     <x use_class="true">0</x>
     <y use_class="true">0</y>
-    <width>920</width>
+    <width>630</width>
     <height use_class="true">50</height>
     <line_width use_class="true">0</line_width>
     <background_color use_class="true">
@@ -17,12 +18,12 @@
     </background_color>
   </widget>
   <widget type="label" version="2.0.0">
-    <name>Title</name>
+    <name>EVR IOC Operator Interface Launcher</name>
     <class>TITLE</class>
     <text>EVR IOC Operator Interface Launcher</text>
     <x use_class="true">20</x>
     <y use_class="true">0</y>
-    <width>900</width>
+    <width>580</width>
     <height use_class="true">50</height>
     <font use_class="true">
       <font name="Header 1" family="Source Sans Pro" style="BOLD_ITALIC" size="36.0">
@@ -37,332 +38,127 @@
     <vertical_alignment use_class="true">1</vertical_alignment>
     <wrap_words use_class="true">false</wrap_words>
   </widget>
-  <widget type="group" version="2.0.0">
-    <name>MGGrey03_5</name>
-    <x>20</x>
-    <y>70</y>
-    <width>280</width>
-    <height>120</height>
-    <style>3</style>
-    <background_color>
-      <color name="BACKGROUND" red="220" green="225" blue="221">
-      </color>
-    </background_color>
-    <widget type="rectangle" version="2.0.0">
-      <name>MGGrey03-background_6</name>
-      <width>280</width>
-      <height>120</height>
-      <line_width>2</line_width>
-      <line_color>
-        <color name="GROUP-BORDER" red="150" green="155" blue="151">
-        </color>
-      </line_color>
-      <background_color>
-        <color name="GROUP-BACKGROUND" red="200" green="205" blue="201">
-        </color>
-      </background_color>
-      <corner_width>10</corner_width>
-      <corner_height>10</corner_height>
-    </widget>
-    <widget type="label" version="2.0.0">
-      <name>MGGrey03-title_6</name>
-      <text>ICS Server Room</text>
-      <x>10</x>
-      <width>260</width>
-      <height>30</height>
-      <font>
-        <font name="SUBSUB-GROUP-HEADER" family="Source Sans Pro" style="BOLD" size="16.0">
-        </font>
+  <widget type="action_button" version="3.0.0">
+    <name>Action Button ICS Server Room</name>
+    <actions>
+      <action type="open_display">
+        <file>../99-Shared/evr-mtca-300u.bob</file>
+        <macros>
+          <P>LAB-010:</P>
+          <R>RFS-EVR-102:</R>
+        </macros>
+        <target>tab</target>
+        <description>Open Display</description>
+      </action>
+    </actions>
+    <text>ICS Server Room</text>
+    <x>50</x>
+    <y>80</y>
+    <width>250</width>
+    <height>50</height>
+    <font>
+      <font family="Source Sans Pro Semibold" style="REGULAR" size="18.0">
       </font>
-      <background_color>
-        <color name="RED-BORDER" red="150" green="8" blue="16">
-        </color>
-      </background_color>
-      <horizontal_alignment>1</horizontal_alignment>
-      <vertical_alignment>1</vertical_alignment>
-    </widget>
-    <widget type="action_button" version="3.0.0">
-      <name>Action Button_5</name>
-      <actions>
-        <action type="open_display">
-          <file>../99-Shared/evr-mtca-300u.bob</file>
-          <macros>
-            <P>LAB-010:</P>
-            <R>RFS-EVR-102:</R>
-          </macros>
-          <target>tab</target>
-          <description>Open Display</description>
-        </action>
-      </actions>
-      <text>Open Display</text>
-      <x>30</x>
-      <y>40</y>
-      <width>220</width>
-      <height>50</height>
-      <tooltip>$(actions)</tooltip>
-    </widget>
+    </font>
+    <tooltip>$(actions)</tooltip>
   </widget>
-  <widget type="group" version="2.0.0">
-    <name>MGGrey03_6</name>
+  <widget type="action_button" version="3.0.0">
+    <name>Action Button RFLab</name>
+    <actions>
+      <action type="open_display">
+        <file>../99-Shared/evr-mtca-300u.bob</file>
+        <macros>
+          <EVR>LAB-010:Ctrl-EVR-101</EVR>
+          <P>LAB-010:</P>
+          <R>Ctrl-EVR-101:</R>
+        </macros>
+        <target>tab</target>
+        <description>Open Display</description>
+      </action>
+    </actions>
+    <text>RFLab</text>
+    <x>50</x>
+    <y>160</y>
+    <width>250</width>
+    <height>50</height>
+    <font>
+      <font family="Source Sans Pro Semibold" style="REGULAR" size="18.0">
+      </font>
+    </font>
+    <tooltip>$(actions)</tooltip>
+  </widget>
+  <widget type="action_button" version="3.0.0">
+    <name>Action Button TS2 System 01</name>
+    <actions>
+      <action type="open_display">
+        <file>../99-Shared/evr-mtca-300u.bob</file>
+        <macros>
+          <EVR>TS2-010:Ctrl-EVR-101</EVR>
+          <P>TS2-010:</P>
+          <R>Ctrl-EVR-101:</R>
+        </macros>
+        <target>tab</target>
+        <description>Open Display</description>
+      </action>
+    </actions>
+    <text>TS2 System 01</text>
+    <x>50</x>
+    <y>240</y>
+    <width>250</width>
+    <height>50</height>
+    <font>
+      <font family="Source Sans Pro Semibold" style="REGULAR" size="18.0">
+      </font>
+    </font>
+    <tooltip>$(actions)</tooltip>
+  </widget>
+  <widget type="action_button" version="3.0.0">
+    <name>Action Button TS2 System 0"</name>
+    <actions>
+      <action type="open_display">
+        <file>../99-Shared/evr-mtca-300u.bob</file>
+        <macros>
+          <EVR>TS2-010:Ctrl-EVR-102</EVR>
+          <P>TS2-010:</P>
+          <R>Ctrl-EVR-102:</R>
+        </macros>
+        <target>tab</target>
+        <description>Open Display</description>
+      </action>
+    </actions>
+    <text>TS2 System 02</text>
+    <x>50</x>
+    <y>320</y>
+    <width>250</width>
+    <height>50</height>
+    <font>
+      <font family="Source Sans Pro Semibold" style="REGULAR" size="18.0">
+      </font>
+    </font>
+    <tooltip>$(actions)</tooltip>
+  </widget>
+  <widget type="action_button" version="3.0.0">
+    <name>Action Button RFQ</name>
+    <actions>
+      <action type="open_display">
+        <file>../99-Shared/evr-mtca-300u.bob</file>
+        <macros>
+          <P>TR-RFQ-LLRF1:</P>
+          <R></R>
+        </macros>
+        <target>tab</target>
+        <description>Open Display</description>
+      </action>
+    </actions>
+    <text>RFQ</text>
     <x>330</x>
-    <y>70</y>
-    <width>280</width>
-    <height>120</height>
-    <style>3</style>
-    <background_color>
-      <color name="BACKGROUND" red="220" green="225" blue="221">
-      </color>
-    </background_color>
-    <widget type="rectangle" version="2.0.0">
-      <name>MGGrey03-background_7</name>
-      <width>280</width>
-      <height>120</height>
-      <line_width>2</line_width>
-      <line_color>
-        <color name="GROUP-BORDER" red="150" green="155" blue="151">
-        </color>
-      </line_color>
-      <background_color>
-        <color name="GROUP-BACKGROUND" red="200" green="205" blue="201">
-        </color>
-      </background_color>
-      <corner_width>10</corner_width>
-      <corner_height>10</corner_height>
-    </widget>
-    <widget type="label" version="2.0.0">
-      <name>MGGrey03-title_7</name>
-      <text>RFQ</text>
-      <x>10</x>
-      <width>260</width>
-      <height>30</height>
-      <font>
-        <font name="SUBSUB-GROUP-HEADER" family="Source Sans Pro" style="BOLD" size="16.0">
-        </font>
+    <y>80</y>
+    <width>250</width>
+    <height>50</height>
+    <font>
+      <font family="Source Sans Pro Semibold" style="REGULAR" size="18.0">
       </font>
-      <background_color>
-        <color name="RED-BORDER" red="150" green="8" blue="16">
-        </color>
-      </background_color>
-      <horizontal_alignment>1</horizontal_alignment>
-      <vertical_alignment>1</vertical_alignment>
-    </widget>
-    <widget type="action_button" version="3.0.0">
-      <name>Action Button_6</name>
-      <actions>
-        <action type="open_display">
-          <file>../99-Shared/evr-mtca-300u.bob</file>
-          <macros>
-            <P>TR-RFQ-LLRF1:</P>
-            <R></R>
-          </macros>
-          <target>tab</target>
-          <description>Open Display</description>
-        </action>
-      </actions>
-      <text>Open Display</text>
-      <x>30</x>
-      <y>40</y>
-      <width>220</width>
-      <height>50</height>
-      <tooltip>$(actions)</tooltip>
-    </widget>
-  </widget>
-  <widget type="group" version="2.0.0">
-    <name>MGGrey03_7</name>
-    <x>20</x>
-    <y>230</y>
-    <width>280</width>
-    <height>120</height>
-    <style>3</style>
-    <background_color>
-      <color name="BACKGROUND" red="220" green="225" blue="221">
-      </color>
-    </background_color>
-    <widget type="rectangle" version="2.0.0">
-      <name>MGGrey03-background_8</name>
-      <width>280</width>
-      <height>120</height>
-      <line_width>2</line_width>
-      <line_color>
-        <color name="GROUP-BORDER" red="150" green="155" blue="151">
-        </color>
-      </line_color>
-      <background_color>
-        <color name="GROUP-BACKGROUND" red="200" green="205" blue="201">
-        </color>
-      </background_color>
-      <corner_width>10</corner_width>
-      <corner_height>10</corner_height>
-    </widget>
-    <widget type="label" version="2.0.0">
-      <name>MGGrey03-title_8</name>
-      <text>RFLab</text>
-      <x>10</x>
-      <width>260</width>
-      <height>30</height>
-      <font>
-        <font name="SUBSUB-GROUP-HEADER" family="Source Sans Pro" style="BOLD" size="16.0">
-        </font>
-      </font>
-      <background_color>
-        <color name="RED-BORDER" red="150" green="8" blue="16">
-        </color>
-      </background_color>
-      <horizontal_alignment>1</horizontal_alignment>
-      <vertical_alignment>1</vertical_alignment>
-    </widget>
-    <widget type="action_button" version="3.0.0">
-      <name>Action Button_7</name>
-      <actions>
-        <action type="open_display">
-          <file>../99-Shared/evr-mtca-300u.bob</file>
-          <macros>
-            <EVR>LAB-010:Ctrl-EVR-101</EVR>
-            <P>LAB-010:</P>
-            <R>Ctrl-EVR-101:</R>
-          </macros>
-          <target>tab</target>
-          <description>Open Display</description>
-        </action>
-      </actions>
-      <text>Open Display</text>
-      <x>30</x>
-      <y>40</y>
-      <width>220</width>
-      <height>50</height>
-      <tooltip>$(actions)</tooltip>
-    </widget>
-  </widget>
-  <widget type="group" version="2.0.0">
-    <name>MGGrey03_8</name>
-    <x>20</x>
-    <y>390</y>
-    <width>280</width>
-    <height>120</height>
-    <style>3</style>
-    <background_color>
-      <color name="BACKGROUND" red="220" green="225" blue="221">
-      </color>
-    </background_color>
-    <widget type="rectangle" version="2.0.0">
-      <name>MGGrey03-background_9</name>
-      <width>280</width>
-      <height>120</height>
-      <line_width>2</line_width>
-      <line_color>
-        <color name="GROUP-BORDER" red="150" green="155" blue="151">
-        </color>
-      </line_color>
-      <background_color>
-        <color name="GROUP-BACKGROUND" red="200" green="205" blue="201">
-        </color>
-      </background_color>
-      <corner_width>10</corner_width>
-      <corner_height>10</corner_height>
-    </widget>
-    <widget type="label" version="2.0.0">
-      <name>MGGrey03-title_9</name>
-      <text>TS2 System 01</text>
-      <x>10</x>
-      <width>260</width>
-      <height>30</height>
-      <font>
-        <font name="SUBSUB-GROUP-HEADER" family="Source Sans Pro" style="BOLD" size="16.0">
-        </font>
-      </font>
-      <background_color>
-        <color name="RED-BORDER" red="150" green="8" blue="16">
-        </color>
-      </background_color>
-      <horizontal_alignment>1</horizontal_alignment>
-      <vertical_alignment>1</vertical_alignment>
-    </widget>
-    <widget type="action_button" version="3.0.0">
-      <name>Action Button_8</name>
-      <actions>
-        <action type="open_display">
-          <file>../99-Shared/evr-mtca-300u.bob</file>
-          <macros>
-            <EVR>TS2-010:Ctrl-EVR-101</EVR>
-            <P>TS2-010:</P>
-            <R>Ctrl-EVR-101:</R>
-          </macros>
-          <target>tab</target>
-          <description>Open Display</description>
-        </action>
-      </actions>
-      <text>Open Display</text>
-      <x>30</x>
-      <y>40</y>
-      <width>220</width>
-      <height>50</height>
-      <tooltip>$(actions)</tooltip>
-    </widget>
-  </widget>
-  <widget type="group" version="2.0.0">
-    <name>MGGrey03_9</name>
-    <x>20</x>
-    <y>530</y>
-    <width>280</width>
-    <height>120</height>
-    <style>3</style>
-    <background_color>
-      <color name="BACKGROUND" red="220" green="225" blue="221">
-      </color>
-    </background_color>
-    <widget type="rectangle" version="2.0.0">
-      <name>MGGrey03-background_10</name>
-      <width>280</width>
-      <height>120</height>
-      <line_width>2</line_width>
-      <line_color>
-        <color name="GROUP-BORDER" red="150" green="155" blue="151">
-        </color>
-      </line_color>
-      <background_color>
-        <color name="GROUP-BACKGROUND" red="200" green="205" blue="201">
-        </color>
-      </background_color>
-      <corner_width>10</corner_width>
-      <corner_height>10</corner_height>
-    </widget>
-    <widget type="label" version="2.0.0">
-      <name>MGGrey03-title_10</name>
-      <text>TS2 System 02</text>
-      <x>10</x>
-      <width>260</width>
-      <height>30</height>
-      <font>
-        <font name="SUBSUB-GROUP-HEADER" family="Source Sans Pro" style="BOLD" size="16.0">
-        </font>
-      </font>
-      <background_color>
-        <color name="RED-BORDER" red="150" green="8" blue="16">
-        </color>
-      </background_color>
-      <horizontal_alignment>1</horizontal_alignment>
-      <vertical_alignment>1</vertical_alignment>
-    </widget>
-    <widget type="action_button" version="3.0.0">
-      <name>Action Button_9</name>
-      <actions>
-        <action type="open_display">
-          <file>../99-Shared/evr-mtca-300u.bob</file>
-          <macros>
-            <EVR>TS2-010:Ctrl-EVR-102</EVR>
-            <P>TS2-010:</P>
-            <R>Ctrl-EVR-102:</R>
-          </macros>
-          <target>tab</target>
-          <description>Open Display</description>
-        </action>
-      </actions>
-      <text>Open Display</text>
-      <x>30</x>
-      <y>40</y>
-      <width>220</width>
-      <height>50</height>
-      <tooltip>$(actions)</tooltip>
-    </widget>
+    </font>
+    <tooltip>$(actions)</tooltip>
   </widget>
 </display>

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <display version="2.0.0">
   <name>EVR Output</name>
-  <width>730</width>
+  <width>745</width>
   <height>40</height>
   <background_color>
     <color name="GROUP-BACKGROUND" red="200" green="205" blue="201">
@@ -12,7 +12,7 @@
   <widget type="rectangle" version="2.0.0">
     <name>Background Script</name>
     <x>80</x>
-    <width>650</width>
+    <width>665</width>
     <height>40</height>
     <line_width>0</line_width>
     <line_color>
@@ -73,9 +73,24 @@ else:
     </scripts>
   </widget>
   <widget type="rectangle" version="2.0.0">
+    <name>Rectangle_1</name>
+    <x>220</x>
+    <width>425</width>
+    <height>40</height>
+    <line_width>0</line_width>
+    <line_color>
+      <color name="BLACK-BORDER" red="121" green="121" blue="121">
+      </color>
+    </line_color>
+    <background_color>
+      <color red="0" green="0" blue="0" alpha="16">
+      </color>
+    </background_color>
+  </widget>
+  <widget type="rectangle" version="2.0.0">
     <name>Border Script</name>
     <x>80</x>
-    <width>650</width>
+    <width>665</width>
     <height>40</height>
     <line_width>0</line_width>
     <line_color>
@@ -149,7 +164,7 @@ else:
   <widget type="combo" version="2.0.0">
     <name>Menu Button</name>
     <pv_name>$(P)$(R)Out$(O)-Src-Pulse-SP</pv_name>
-    <x>220</x>
+    <x>230</x>
     <y>10</y>
     <width>90</width>
     <height>20</height>
@@ -216,7 +231,7 @@ else:
     <pv_name>$(P)$(R)Out$(O)-Src-DBus-SP</pv_name>
     <x>440</x>
     <y>10</y>
-    <width>70</width>
+    <width>80</width>
     <height>20</height>
     <font>
       <font family="Source Sans Pro" style="REGULAR" size="14.0">
@@ -257,9 +272,8 @@ else:
   <widget type="combo" version="2.0.0">
     <name>Menu Button_4</name>
     <pv_name>$(P)$(R)Out$(O)-Src-Scale-SP</pv_name>
-    <x>320</x>
+    <x>330</x>
     <y>10</y>
-    <width>110</width>
     <height>20</height>
     <font>
       <font family="Source Sans Pro" style="REGULAR" size="14.0">
@@ -320,7 +334,7 @@ else:
   <widget type="textupdate" version="2.0.0">
     <name>Text Update_1</name>
     <pv_name>$(P)$(R)Out$(O)-Src-RB</pv_name>
-    <x>640</x>
+    <x>655</x>
     <y>10</y>
     <width>80</width>
     <font>
@@ -345,7 +359,7 @@ else:
     </actions>
     <pv_name>$(P)$(R)Out$(O)-Src-Scale-SP</pv_name>
     <text>High</text>
-    <x>520</x>
+    <x>530</x>
     <y>10</y>
     <width>35</width>
     <height>20</height>
@@ -366,7 +380,7 @@ else:
     </actions>
     <pv_name>$(P)$(R)Out$(O)-Src-Scale-SP</pv_name>
     <text>Low</text>
-    <x>555</x>
+    <x>565</x>
     <y>10</y>
     <width>35</width>
     <height>20</height>
@@ -387,7 +401,7 @@ else:
     </actions>
     <pv_name>$(P)$(R)Out$(O)-Src-Scale-SP</pv_name>
     <text>Tri.</text>
-    <x>590</x>
+    <x>600</x>
     <y>10</y>
     <width>35</width>
     <height>20</height>
