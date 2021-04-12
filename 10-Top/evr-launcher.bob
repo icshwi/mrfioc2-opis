@@ -39,20 +39,20 @@
     <wrap_words use_class="true">false</wrap_words>
   </widget>
   <widget type="action_button" version="3.0.0">
-    <name>Action Button ICS Server Room</name>
+    <name>Action Button ICS Server Room_1</name>
     <actions>
       <action type="open_display">
         <file>../99-Shared/evr-mtca-300u.bob</file>
         <macros>
-          <P>SYS-SUB:</P>
-          <R>Ctrl-EVR-NNN:</R>
+          <P>TR-RFQ-LLRF1:</P>
+          <R></R>
         </macros>
         <target>tab</target>
         <description>Open Display</description>
       </action>
     </actions>
-    <text>SYS-SUB:Ctrl-EVR-NNN</text>
-    <x>50</x>
+    <text>RFQ</text>
+    <x>40</x>
     <y>80</y>
     <width>250</width>
     <height>50</height>
