@@ -62,4 +62,124 @@
     </font>
     <tooltip>$(actions)</tooltip>
   </widget>
+  <widget type="action_button" version="3.0.0">
+    <name>Action Button ICS Server Room_2</name>
+    <actions>
+      <action type="open_display">
+        <file>../99-Shared/evr-mtca-300u.bob</file>
+        <macros>
+          <P>OCTOPUS-010:</P>
+          <R>Ctrl-EVR-101:</R>
+        </macros>
+        <target>tab</target>
+        <description>Open Display</description>
+      </action>
+    </actions>
+    <text>OCTOPUS</text>
+    <x>40</x>
+    <y>150</y>
+    <width>250</width>
+    <height>50</height>
+    <font>
+      <font family="Source Sans Pro Semibold" style="REGULAR" size="18.0">
+      </font>
+    </font>
+    <tooltip>$(actions)</tooltip>
+  </widget>
+  <widget type="action_button" version="3.0.0">
+    <name>Action Button ICS Server Room_3</name>
+    <actions>
+      <action type="open_display">
+        <file>../99-Shared/evr-mtca-300u.bob</file>
+        <macros>
+          <P>TR-DTL-LLRF1:</P>
+          <R></R>
+        </macros>
+        <target>tab</target>
+        <description>Open Display</description>
+      </action>
+    </actions>
+    <text>DTL-1</text>
+    <x>40</x>
+    <y>220</y>
+    <width>250</width>
+    <height>50</height>
+    <font>
+      <font family="Source Sans Pro Semibold" style="REGULAR" size="18.0">
+      </font>
+    </font>
+    <tooltip>$(actions)</tooltip>
+  </widget>
+  <widget type="action_button" version="3.0.0">
+    <name>Action Button ICS Server Room_4</name>
+    <actions>
+      <action type="open_display">
+        <file>../99-Shared/evr-mtca-300u.bob</file>
+        <macros>
+          <P>TIGER-010:</P>
+          <R>Ctrl-EVR-101:</R>
+        </macros>
+        <target>tab</target>
+        <description>Open Display</description>
+      </action>
+    </actions>
+    <text>TIGER</text>
+    <x>330</x>
+    <y>80</y>
+    <width>250</width>
+    <height>50</height>
+    <font>
+      <font family="Source Sans Pro Semibold" style="REGULAR" size="18.0">
+      </font>
+    </font>
+    <tooltip>$(actions)</tooltip>
+  </widget>
+  <widget type="action_button" version="3.0.0">
+    <name>Action Button ICS Server Room_5</name>
+    <actions>
+      <action type="open_display">
+        <file>../99-Shared/evr-mtca-300u.bob</file>
+        <macros>
+          <P>TS2-010:Ctrl-EVR-101:</P>
+          <R></R>
+        </macros>
+        <target>tab</target>
+        <description>Open Display</description>
+      </action>
+    </actions>
+    <text>TS2-1</text>
+    <x>330</x>
+    <y>150</y>
+    <width>250</width>
+    <height>50</height>
+    <font>
+      <font family="Source Sans Pro Semibold" style="REGULAR" size="18.0">
+      </font>
+    </font>
+    <tooltip>$(actions)</tooltip>
+  </widget>
+  <widget type="action_button" version="3.0.0">
+    <name>Action Button ICS Server Room_6</name>
+    <actions>
+      <action type="open_display">
+        <file>../99-Shared/evr-mtca-300u.bob</file>
+        <macros>
+          <P>LION-010:</P>
+          <R>Ctrl-EVR-101:</R>
+        </macros>
+        <target>tab</target>
+        <description>Open Display</description>
+      </action>
+    </actions>
+    <text>LION</text>
+    <x>330</x>
+    <y>220</y>
+    <width>250</width>
+    <height>50</height>
+    <font>
+      <font family="Source Sans Pro Semibold" style="REGULAR" size="18.0">
+      </font>
+    </font>
+    <tooltip>$(actions)</tooltip>
+  </widget>
 </display>
