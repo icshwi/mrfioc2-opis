@@ -1691,7 +1691,7 @@
           <name>Soft 0</name>
           <file>_sequencer.bob</file>
           <macros>
-            <SS>SoftSeq0</SS>
+            <SS>SoftSeq-0</SS>
           </macros>
           <group_name></group_name>
         </tab>
@@ -1699,7 +1699,7 @@
           <name>Soft 1</name>
           <file>_sequencer.bob</file>
           <macros>
-            <SS>SoftSeq1</SS>
+            <SS>SoftSeq-1</SS>
           </macros>
           <group_name></group_name>
         </tab>
@@ -1707,7 +1707,7 @@
           <name>Soft 2</name>
           <file>_sequencer.bob</file>
           <macros>
-            <SS>SoftSeq2</SS>
+            <SS>SoftSeq-2</SS>
           </macros>
           <group_name></group_name>
         </tab>

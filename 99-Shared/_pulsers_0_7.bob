@@ -40,7 +40,7 @@
       <name>Embedded 0_4</name>
       <macros>
         <N>0</N>
-        <Q>DlyGen0</Q>
+        <Q>DlyGen-0</Q>
       </macros>
       <file>_evrdlygen.bob</file>
       <y>40</y>
@@ -86,7 +86,7 @@
       <name>Embedded 1_4</name>
       <macros>
         <N>1</N>
-        <Q>DlyGen1</Q>
+        <Q>DlyGen-1</Q>
       </macros>
       <file>_evrdlygen.bob</file>
       <y>105</y>
@@ -132,7 +132,7 @@
       <name>Embedded 2_4</name>
       <macros>
         <N>2</N>
-        <Q>DlyGen2</Q>
+        <Q>DlyGen-2</Q>
       </macros>
       <file>_evrdlygen.bob</file>
       <y>174</y>
@@ -178,7 +178,7 @@
       <name>Embedded 3_4</name>
       <macros>
         <N>3</N>
-        <Q>DlyGen3</Q>
+        <Q>DlyGen-3</Q>
       </macros>
       <file>_evrdlygen.bob</file>
       <y>241</y>
@@ -224,7 +224,7 @@
       <name>Embedded 4_4</name>
       <macros>
         <N>4</N>
-        <Q>DlyGen4</Q>
+        <Q>DlyGen-4</Q>
       </macros>
       <file>_evrdlygen.bob</file>
       <y>308</y>
@@ -270,7 +270,7 @@
       <name>Embedded 5_4</name>
       <macros>
         <N>5</N>
-        <Q>DlyGen5</Q>
+        <Q>DlyGen-5</Q>
       </macros>
       <file>_evrdlygen.bob</file>
       <y>375</y>
@@ -316,7 +316,7 @@
       <name>Embedded 6_4</name>
       <macros>
         <N>6</N>
-        <Q>DlyGen6</Q>
+        <Q>DlyGen-6</Q>
       </macros>
       <file>_evrdlygen.bob</file>
       <y>442</y>
@@ -358,7 +358,7 @@
       <name>Embedded 7_4</name>
       <macros>
         <N>7</N>
-        <Q>DlyGen7</Q>
+        <Q>DlyGen-7</Q>
       </macros>
       <file>_evrdlygen.bob</file>
       <y>508</y>

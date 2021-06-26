@@ -173,7 +173,6 @@
         <font family="Source Sans Pro Semibold" style="REGULAR" size="14.0">
         </font>
       </font>
-      <active_tab>1</active_tab>
     </widget>
   </widget>
   <widget type="group" version="2.0.0">
@@ -309,7 +308,7 @@
     <widget type="embedded" version="2.0.0">
       <name>Embedded Display_24</name>
       <macros>
-        <Q>In0</Q>
+        <Q>In-0</Q>
       </macros>
       <file>_evrinput.bob</file>
       <x>28</x>
@@ -322,7 +321,7 @@
     <widget type="embedded" version="2.0.0">
       <name>Embedded Display_25</name>
       <macros>
-        <Q>In1</Q>
+        <Q>In-1</Q>
       </macros>
       <file>_evrinput.bob</file>
       <x>28</x>
@@ -476,7 +475,7 @@
     </widget>
     <widget type="textupdate" version="2.0.0">
       <name>Text Update_21</name>
-      <pv_name>$(P)$(R)PS2-Rate-I</pv_name>
+      <pv_name>$(P)$(R)PS-2-Rate-I</pv_name>
       <x>164</x>
       <y>154</y>
       <width>90</width>
@@ -493,7 +492,7 @@
     </widget>
     <widget type="textupdate" version="2.0.0">
       <name>Text Update_22</name>
-      <pv_name>$(P)$(R)PS1-Rate-I</pv_name>
+      <pv_name>$(P)$(R)PS-1-Rate-I</pv_name>
       <x>164</x>
       <y>120</y>
       <width>90</width>
@@ -510,7 +509,7 @@
     </widget>
     <widget type="textupdate" version="2.0.0">
       <name>Text Update_23</name>
-      <pv_name>$(P)$(R)PS0-Rate-I</pv_name>
+      <pv_name>$(P)$(R)PS-0-Rate-I</pv_name>
       <x>164</x>
       <y>86</y>
       <width>90</width>
@@ -527,7 +526,7 @@
     </widget>
     <widget type="textentry" version="3.0.0">
       <name>Text Input_4</name>
-      <pv_name>$(P)$(R)PS0-Div-SP</pv_name>
+      <pv_name>$(P)$(R)PS-0-Div-SP</pv_name>
       <x>58</x>
       <y>86</y>
       <width>78</width>
@@ -545,7 +544,7 @@
     </widget>
     <widget type="textentry" version="3.0.0">
       <name>Text Input_5</name>
-      <pv_name>$(P)$(R)PS1-Div-SP</pv_name>
+      <pv_name>$(P)$(R)PS-1-Div-SP</pv_name>
       <x>58</x>
       <y>120</y>
       <width>78</width>
@@ -563,7 +562,7 @@
     </widget>
     <widget type="textentry" version="3.0.0">
       <name>Text Input_6</name>
-      <pv_name>$(P)$(R)PS2-Div-SP</pv_name>
+      <pv_name>$(P)$(R)PS-2-Div-SP</pv_name>
       <x>58</x>
       <y>154</y>
       <width>78</width>
@@ -1071,42 +1070,42 @@
     </widget>
     <widget type="led" version="2.0.0">
       <name>LED_11</name>
-      <pv_name>$(P)$(R)SoftSeq2-Enable-RB</pv_name>
+      <pv_name>$(P)$(R)SoftSeq-2-Enable-RB</pv_name>
       <x>107</x>
       <y>152</y>
       <square>true</square>
     </widget>
     <widget type="led" version="2.0.0">
       <name>LED_12</name>
-      <pv_name>$(P)$(R)SoftSeq2-Load-RB</pv_name>
+      <pv_name>$(P)$(R)SoftSeq-2-Load-RB</pv_name>
       <x>50</x>
       <y>152</y>
       <square>true</square>
     </widget>
     <widget type="led" version="2.0.0">
       <name>LED_9</name>
-      <pv_name>$(P)$(R)SoftSeq1-Enable-RB</pv_name>
+      <pv_name>$(P)$(R)SoftSeq-1-Enable-RB</pv_name>
       <x>107</x>
       <y>118</y>
       <square>true</square>
     </widget>
     <widget type="led" version="2.0.0">
       <name>LED_10</name>
-      <pv_name>$(P)$(R)SoftSeq1-Load-RB</pv_name>
+      <pv_name>$(P)$(R)SoftSeq-1-Load-RB</pv_name>
       <x>50</x>
       <y>118</y>
       <square>true</square>
     </widget>
     <widget type="led" version="2.0.0">
       <name>LED_7</name>
-      <pv_name>$(P)$(R)SoftSeq0-Enable-RB</pv_name>
+      <pv_name>$(P)$(R)SoftSeq-0-Enable-RB</pv_name>
       <x>107</x>
       <y>84</y>
       <square>true</square>
     </widget>
     <widget type="led" version="2.0.0">
       <name>LED_8</name>
-      <pv_name>$(P)$(R)SoftSeq0-Load-RB</pv_name>
+      <pv_name>$(P)$(R)SoftSeq-0-Load-RB</pv_name>
       <x>50</x>
       <y>84</y>
       <square>true</square>
