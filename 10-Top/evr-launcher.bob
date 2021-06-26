@@ -41,6 +41,7 @@
   <widget type="embedded" version="2.0.0">
     <name>Embedded Display</name>
     <macros>
+      <EVR>Template</EVR>
       <EVR_OPI>../99-Shared/evr-mtca-300u.bob</EVR_OPI>
       <P>SYS-SUB:</P>
       <R>DIS-DEV-ID:</R>
@@ -67,6 +68,7 @@
   <widget type="embedded" version="2.0.0">
     <name>Embedded Display_1</name>
     <macros>
+      <EVR>RFQ LLRF</EVR>
       <EVR_OPI>../99-Shared/deprecated/evr-mtca-300u.bob</EVR_OPI>
       <P>RFQ-010:</P>
       <R>RFS-EVR-101:</R>

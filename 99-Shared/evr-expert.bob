@@ -1616,7 +1616,7 @@
   <widget type="label" version="2.0.0">
     <name>Label_24</name>
     <class>TITLE</class>
-    <text>  MRF EVR-MTCA-300U</text>
+    <text>  PCIe-EVR-300DC [$(EVR)]</text>
     <x use_class="true">20</x>
     <y use_class="true">0</y>
     <width>650</width>
@@ -1672,23 +1672,11 @@
       <corner_width>5</corner_width>
       <corner_height>5</corner_height>
     </widget>
-    <widget type="rectangle" version="2.0.0">
-      <name>Rectangle</name>
-      <x>19</x>
-      <y>66</y>
-      <width>880</width>
-      <height>750</height>
-      <line_width>0</line_width>
-      <background_color>
-        <color name="Background" red="220" green="225" blue="221">
-        </color>
-      </background_color>
-    </widget>
     <widget type="navtabs" version="2.0.0">
-      <name>Navigation Tabs</name>
+      <name>Rectangle</name>
       <tabs>
         <tab>
-          <name>Soft 0</name>
+          <name>Sequencer 0</name>
           <file>_sequencer.bob</file>
           <macros>
             <SS>SoftSeq-0</SS>
@@ -1696,7 +1684,7 @@
           <group_name></group_name>
         </tab>
         <tab>
-          <name>Soft 1</name>
+          <name>Sequencer 1</name>
           <file>_sequencer.bob</file>
           <macros>
             <SS>SoftSeq-1</SS>
@@ -1704,7 +1692,7 @@
           <group_name></group_name>
         </tab>
         <tab>
-          <name>Soft 2</name>
+          <name>Sequencer 2</name>
           <file>_sequencer.bob</file>
           <macros>
             <SS>SoftSeq-2</SS>
@@ -1713,20 +1701,19 @@
         </tab>
       </tabs>
       <x>19</x>
-      <y>40</y>
+      <y>30</y>
       <width>880</width>
-      <height>776</height>
+      <height>800</height>
       <direction>0</direction>
-      <tab_height>24</tab_height>
       <font>
-        <font family="Source Sans Pro Semibold" style="REGULAR" size="14.0">
+        <font family="Source Sans Pro" style="BOLD" size="14.0">
         </font>
       </font>
     </widget>
     <widget type="label" version="2.0.0">
       <name>Label_16</name>
       <class>HEADER3</class>
-      <text>Sequencers</text>
+      <text>Sequencer</text>
       <width>919</width>
       <height>40</height>
       <font use_class="true">

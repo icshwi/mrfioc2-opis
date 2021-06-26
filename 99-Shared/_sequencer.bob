@@ -3,6 +3,26 @@
   <name>_sequencer</name>
   <width>870</width>
   <height>750</height>
+  <grid_step_x>5</grid_step_x>
+  <grid_step_y>5</grid_step_y>
+  <widget type="rectangle" version="2.0.0">
+    <name>Rectangle</name>
+    <x>310</x>
+    <y>10</y>
+    <width>546</width>
+    <height>730</height>
+    <line_width>0</line_width>
+    <line_color>
+      <color name="BLACK" red="0" green="0" blue="0">
+      </color>
+    </line_color>
+    <background_color>
+      <color name="GROUP-BACKGROUND" red="200" green="205" blue="201">
+      </color>
+    </background_color>
+    <corner_width>10</corner_width>
+    <corner_height>10</corner_height>
+  </widget>
   <widget type="label" version="2.0.0">
     <name>Label</name>
     <text>Run Mode</text>
@@ -276,56 +296,17 @@
     </font>
     <tooltip>$(actions)</tooltip>
   </widget>
-  <widget type="embedded" version="2.0.0">
-    <name>Embedded Display</name>
-    <file>_ts_array.bob</file>
-    <x>325</x>
-    <y>55</y>
-    <width>525</width>
-    <height>685</height>
-  </widget>
   <widget type="label" version="2.0.0">
     <name>Label_8</name>
     <text>Timestamp Array</text>
-    <x>365</x>
-    <y>10</y>
-    <width>250</width>
+    <x>335</x>
+    <y>30</y>
+    <width>225</width>
+    <height>25</height>
     <font>
       <font family="Source Sans Pro Semibold" style="REGULAR" size="16.0">
       </font>
     </font>
-    <horizontal_alignment>1</horizontal_alignment>
-    <vertical_alignment>1</vertical_alignment>
-    <wrap_words>false</wrap_words>
-    <actions>
-    </actions>
-    <border_color>
-      <color red="0" green="128" blue="255">
-      </color>
-    </border_color>
-  </widget>
-  <widget type="label" version="2.0.0">
-    <name>Label_9</name>
-    <text>Set-point</text>
-    <x>365</x>
-    <y>35</y>
-    <width>111</width>
-    <horizontal_alignment>1</horizontal_alignment>
-    <vertical_alignment>1</vertical_alignment>
-    <wrap_words>false</wrap_words>
-    <actions>
-    </actions>
-    <border_color>
-      <color red="0" green="128" blue="255">
-      </color>
-    </border_color>
-  </widget>
-  <widget type="label" version="2.0.0">
-    <name>Label_10</name>
-    <text>Readback</text>
-    <x>505</x>
-    <y>35</y>
-    <width>110</width>
     <horizontal_alignment>1</horizontal_alignment>
     <vertical_alignment>1</vertical_alignment>
     <wrap_words>false</wrap_words>
@@ -339,45 +320,13 @@
   <widget type="label" version="2.0.0">
     <name>Label_11</name>
     <text>Events Array</text>
-    <x>680</x>
-    <y>10</y>
-    <width>161</width>
+    <x>610</x>
+    <y>30</y>
+    <width>225</width>
     <font>
       <font family="Source Sans Pro Semibold" style="REGULAR" size="16.0">
       </font>
     </font>
-    <horizontal_alignment>1</horizontal_alignment>
-    <vertical_alignment>1</vertical_alignment>
-    <wrap_words>false</wrap_words>
-    <actions>
-    </actions>
-    <border_color>
-      <color red="0" green="128" blue="255">
-      </color>
-    </border_color>
-  </widget>
-  <widget type="label" version="2.0.0">
-    <name>Label_12</name>
-    <text>Set-point</text>
-    <x>680</x>
-    <y>35</y>
-    <width>65</width>
-    <horizontal_alignment>1</horizontal_alignment>
-    <vertical_alignment>1</vertical_alignment>
-    <wrap_words>false</wrap_words>
-    <actions>
-    </actions>
-    <border_color>
-      <color red="0" green="128" blue="255">
-      </color>
-    </border_color>
-  </widget>
-  <widget type="label" version="2.0.0">
-    <name>Label_13</name>
-    <text>Readback</text>
-    <x>772</x>
-    <y>35</y>
-    <width>69</width>
     <horizontal_alignment>1</horizontal_alignment>
     <vertical_alignment>1</vertical_alignment>
     <wrap_words>false</wrap_words>
@@ -693,5 +642,324 @@
       <color name="ATTENTION" red="252" green="242" blue="17">
       </color>
     </border_color>
+  </widget>
+  <widget type="rectangle" version="2.0.0">
+    <name>Rectangle_1</name>
+    <x>325</x>
+    <y>665</y>
+    <width>520</width>
+    <height>65</height>
+    <line_width>2</line_width>
+    <line_color>
+      <color name="BLACK-BORDER" red="121" green="121" blue="121">
+      </color>
+    </line_color>
+    <background_color>
+      <color red="30" green="144" blue="255" alpha="0">
+      </color>
+    </background_color>
+    <corner_width>5</corner_width>
+    <corner_height>5</corner_height>
+  </widget>
+  <widget type="rectangle" version="2.0.0">
+    <name>Rectangle_2</name>
+    <x>325</x>
+    <y>25</y>
+    <width>245</width>
+    <height>625</height>
+    <line_width>2</line_width>
+    <line_color>
+      <color name="BLACK-BORDER" red="121" green="121" blue="121">
+      </color>
+    </line_color>
+    <background_color>
+      <color red="30" green="144" blue="255" alpha="0">
+      </color>
+    </background_color>
+    <corner_width>5</corner_width>
+    <corner_height>5</corner_height>
+  </widget>
+  <widget type="rectangle" version="2.0.0">
+    <name>Rectangle_3</name>
+    <x>600</x>
+    <y>25</y>
+    <width>245</width>
+    <height>625</height>
+    <line_width>2</line_width>
+    <line_color>
+      <color name="BLACK-BORDER" red="121" green="121" blue="121">
+      </color>
+    </line_color>
+    <background_color>
+      <color red="30" green="144" blue="255" alpha="0">
+      </color>
+    </background_color>
+    <corner_width>5</corner_width>
+    <corner_height>5</corner_height>
+  </widget>
+  <widget type="action_button" version="3.0.0">
+    <name>Action Button_5</name>
+    <actions>
+      <action type="execute">
+        <script file="EmbeddedPy">
+          <text><![CDATA[# Embedded python script
+from org.csstudio.display.builder.runtime.script import PVUtil, ScriptUtil
+from jarray import array
+
+### Timestamp array ###
+tableWidget_0 = ScriptUtil.findWidgetByName(widget, "Table_0")
+value_0 = tableWidget_0.getValue()
+newValue_0 = []
+for idx, val in enumerate(value_0):
+    for idx2, val2 in enumerate(val):
+	newValue_0.append(int(float(val2)))
+
+### EvtCode array ###
+tableWidget_2 = ScriptUtil.findWidgetByName(widget, "Table_2")
+value_2 = tableWidget_2.getValue()
+newValue_2 = []
+for idx, val in enumerate(value_2):
+    for idx2, val2 in enumerate(val):
+	newValue_2.append(int(float(val2)))
+
+pv_0 = ScriptUtil.getPVs(tableWidget_0)[0]
+pv_2 = ScriptUtil.getPVs(tableWidget_2)[0]
+
+a = len(newValue_0)
+b = len(newValue_2)
+if a > 0 and b > 0 and a == b:
+   PVUtil.writePV(str(pv_0), array(newValue_0, 'i'), 1000)
+   PVUtil.writePV(str(pv_2), array(newValue_2, 'i'), 1000)
+]]></text>
+        </script>
+        <description>Execute Script</description>
+      </action>
+    </actions>
+    <text>Write PV</text>
+    <x>405</x>
+    <y>680</y>
+    <tooltip>$(actions)</tooltip>
+  </widget>
+  <widget type="action_button" version="3.0.0">
+    <name>Action Button_7</name>
+    <actions>
+      <action type="execute">
+        <script file="EmbeddedPy">
+          <text><![CDATA[# Embedded python script
+from org.csstudio.display.builder.runtime.script import PVUtil, ScriptUtil
+from jarray import array
+
+tableWidget = ScriptUtil.findWidgetByName(widget, "Table_0")
+tableWidget.setValue([])
+
+tableWidget = ScriptUtil.findWidgetByName(widget, "Table_2")
+tableWidget.setValue([])
+]]></text>
+        </script>
+        <description>Execute Script</description>
+      </action>
+    </actions>
+    <text>Clear Table</text>
+    <x>535</x>
+    <y>680</y>
+    <tooltip>$(actions)</tooltip>
+  </widget>
+  <widget type="action_button" version="3.0.0">
+    <name>Action Button_8</name>
+    <actions>
+      <action type="execute">
+        <script file="EmbeddedPy">
+          <text><![CDATA[# Embedded python script
+from org.csstudio.display.builder.runtime.script import PVUtil, ScriptUtil
+
+### Array Timestamp_RBV ###
+data = []
+tableWidget = ScriptUtil.findWidgetByName(widget, "Table_0")
+array =  PVUtil.getStringArray(ScriptUtil.getPVs(tableWidget)[0])
+
+for element in array:
+	data.append([element])
+
+tableWidget.setValue(data)
+
+
+### Array EvtCode_RBV ###
+data2 = []
+tableWidget2 = ScriptUtil.findWidgetByName(widget, "Table_2")
+array2 =  PVUtil.getStringArray(ScriptUtil.getPVs(tableWidget2)[0])
+
+for element in array2:
+	data2.append([element])
+
+tableWidget2.setValue(data2)
+]]></text>
+        </script>
+        <description>Execute Script</description>
+      </action>
+    </actions>
+    <text>Read PV</text>
+    <x>665</x>
+    <y>680</y>
+    <tooltip>$(actions)</tooltip>
+  </widget>
+  <widget type="table" version="2.0.0">
+    <name>Table_0</name>
+    <x>335</x>
+    <y>60</y>
+    <width>100</width>
+    <height>572</height>
+    <font>
+      <font name="Fine Print" family="Source Sans Pro" style="REGULAR" size="14.0">
+      </font>
+    </font>
+    <background_color>
+      <color name="Write_Background" red="224" green="217" blue="202">
+      </color>
+    </background_color>
+    <columns>
+      <column>
+        <name>Set Delay</name>
+        <width>95</width>
+        <editable>true</editable>
+      </column>
+    </columns>
+    <scripts>
+      <script file="EmbeddedPy">
+        <text><![CDATA[# Embedded python script
+from org.csstudio.display.builder.runtime.script import PVUtil, ValueUtil
+
+array = PVUtil.getStringArray(pvs[0])
+
+data = []
+
+for element in array:
+	data.append([element])
+
+widget.setValue(data)]]></text>
+        <pv_name>$(P)$(R)$(SS)-Timestamp-SP</pv_name>
+      </script>
+    </scripts>
+    <border_alarm_sensitive>false</border_alarm_sensitive>
+  </widget>
+  <widget type="table" version="2.0.0">
+    <name>Table_1</name>
+    <pv_name>$(P)$(R)$(SS)-Timestamp-RB</pv_name>
+    <x>455</x>
+    <y>60</y>
+    <width>100</width>
+    <height>572</height>
+    <font>
+      <font name="Fine Print" family="Source Sans Pro" style="REGULAR" size="14.0">
+      </font>
+    </font>
+    <background_color>
+      <color name="Read_Background" red="230" green="235" blue="232">
+      </color>
+    </background_color>
+    <columns>
+      <column>
+        <name>RBV</name>
+        <width>95</width>
+        <editable>false</editable>
+      </column>
+    </columns>
+    <scripts>
+      <script file="EmbeddedPy">
+        <text><![CDATA[# Embedded python script
+from org.csstudio.display.builder.runtime.script import PVUtil, ValueUtil
+
+array = PVUtil.getStringArray(pvs[0])
+print("array=", array)
+data = []
+
+for element in array:
+	data.append([element])
+
+widget.setValue(data)]]></text>
+        <pv_name>$(P)$(R)$(SS)-Timestamp-RB</pv_name>
+      </script>
+    </scripts>
+    <border_alarm_sensitive>false</border_alarm_sensitive>
+    <editable>false</editable>
+  </widget>
+  <widget type="table" version="2.0.0">
+    <name>Table_2</name>
+    <x>610</x>
+    <y>60</y>
+    <width>100</width>
+    <height>572</height>
+    <font>
+      <font name="Fine Print" family="Source Sans Pro" style="REGULAR" size="14.0">
+      </font>
+    </font>
+    <background_color>
+      <color name="Write_Background" red="224" green="217" blue="202">
+      </color>
+    </background_color>
+    <columns>
+      <column>
+        <name>Set Event</name>
+        <width>95</width>
+        <editable>true</editable>
+      </column>
+    </columns>
+    <scripts>
+      <script file="EmbeddedPy">
+        <text><![CDATA[# Embedded python script
+from org.csstudio.display.builder.runtime.script import PVUtil, ValueUtil
+
+array = PVUtil.getStringArray(pvs[0])
+
+data = []
+
+for element in array:
+	data.append([element])
+
+widget.setValue(data)]]></text>
+        <pv_name>$(P)$(R)$(SS)-EvtCode-SP</pv_name>
+      </script>
+    </scripts>
+    <border_alarm_sensitive>false</border_alarm_sensitive>
+  </widget>
+  <widget type="table" version="2.0.0">
+    <name>Table_3</name>
+    <pv_name>$(P)$(R)$(SS)-EvtCode-RB</pv_name>
+    <x>730</x>
+    <y>60</y>
+    <width>100</width>
+    <height>572</height>
+    <font>
+      <font name="Fine Print" family="Source Sans Pro" style="REGULAR" size="14.0">
+      </font>
+    </font>
+    <background_color>
+      <color name="Read_Background" red="230" green="235" blue="232">
+      </color>
+    </background_color>
+    <columns>
+      <column>
+        <name>RBV</name>
+        <width>95</width>
+        <editable>false</editable>
+      </column>
+    </columns>
+    <scripts>
+      <script file="EmbeddedPy">
+        <text><![CDATA[# Embedded python script
+from org.csstudio.display.builder.runtime.script import PVUtil, ValueUtil
+
+array = PVUtil.getStringArray(pvs[0])
+
+data = []
+
+for element in array:
+	data.append([element])
+
+widget.setValue(data)]]></text>
+        <pv_name>$(P)$(R)$(SS)-EvtCode-RB</pv_name>
+      </script>
+    </scripts>
+    <border_alarm_sensitive>false</border_alarm_sensitive>
+    <editable>false</editable>
   </widget>
 </display>
