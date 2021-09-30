@@ -69,7 +69,7 @@
     <name>Embedded Display_1</name>
     <macros>
       <EVR>RFQ LLRF</EVR>
-      <EVR_OPI>../99-Shared/deprecated/evr-mtca-300u.bob</EVR_OPI>
+      <EVR_OPI>../99-Shared/evr-mtca-300u.bob</EVR_OPI>
       <P>RFQ-010:</P>
       <R>RFS-EVR-101:</R>
     </macros>
@@ -223,5 +223,20 @@
     <horizontal_alignment>1</horizontal_alignment>
     <vertical_alignment>1</vertical_alignment>
     <wrap_words>false</wrap_words>
+  </widget>
+  <widget type="embedded" version="2.0.0">
+    <name>Embedded Display_2</name>
+    <macros>
+      <EVR>DTL-1 LLRF</EVR>
+      <EVR_OPI>../99-Shared/evr-mtca-300u.bob</EVR_OPI>
+      <P>DTL-010:</P>
+      <R>RFS-EVR-101:</R>
+    </macros>
+    <file>instance.bob</file>
+    <x>20</x>
+    <y>165</y>
+    <width>990</width>
+    <height>45</height>
+    <resize>2</resize>
   </widget>
 </display>
