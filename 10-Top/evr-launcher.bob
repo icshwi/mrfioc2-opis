@@ -2,7 +2,7 @@
 <display version="2.0.0">
   <name>EVR IOC Operator Interface Launcher</name>
   <width>1050</width>
-  <height>400</height>
+  <height>1400</height>
   <grid_visible>false</grid_visible>
   <widget type="rectangle" version="2.0.0">
     <name>Titlebar</name>
@@ -237,7 +237,7 @@
     </macros>
     <file>instance.bob</file>
     <x>20</x>
-    <y>1130</y>
+    <y>1480</y>
     <width>990</width>
     <height>45</height>
     <resize>2</resize>
@@ -246,7 +246,7 @@
     <name>Label_9</name>
     <text>TEMPLATE</text>
     <x>20</x>
-    <y>1100</y>
+    <y>1450</y>
     <width>230</width>
     <height>30</height>
     <font>
@@ -489,7 +489,7 @@
     </macros>
     <file>instance.bob</file>
     <x>20</x>
-    <y>980</y>
+    <y>1130</y>
     <width>990</width>
     <height>45</height>
     <resize>2</resize>
@@ -504,7 +504,97 @@
     </macros>
     <file>instance.bob</file>
     <x>20</x>
-    <y>1025</y>
+    <y>1175</y>
+    <width>990</width>
+    <height>45</height>
+    <resize>2</resize>
+  </widget>
+  <widget type="embedded" version="2.0.0">
+    <name>Embedded Display_22</name>
+    <macros>
+      <EVR>OCTOPUS</EVR>
+      <EVR_OPI>../99-Shared/evr-mtca-300u.bob</EVR_OPI>
+      <P>OCTOPUS-010:</P>
+      <R>Ctrl-EVR-101:</R>
+    </macros>
+    <file>instance.bob</file>
+    <x>20</x>
+    <y>1250</y>
+    <width>990</width>
+    <height>45</height>
+    <resize>2</resize>
+  </widget>
+  <widget type="embedded" version="2.0.0">
+    <name>Embedded Display_24</name>
+    <macros>
+      <EVR>MBL-040 2 LLRF</EVR>
+      <EVR_OPI>../99-Shared/evr-mtca-300u.bob</EVR_OPI>
+      <P>MBL-040RFC:</P>
+      <R>RFS-EVR-201:</R>
+    </macros>
+    <file>instance.bob</file>
+    <x>20</x>
+    <y>955</y>
+    <width>990</width>
+    <height>45</height>
+    <resize>2</resize>
+  </widget>
+  <widget type="embedded" version="2.0.0">
+    <name>Embedded Display_25</name>
+    <macros>
+      <EVR>MBL-040 3 LLRF</EVR>
+      <EVR_OPI>../99-Shared/evr-mtca-300u.bob</EVR_OPI>
+      <P>MBL-040RFC:</P>
+      <R>RFS-EVR-301:</R>
+    </macros>
+    <file>instance.bob</file>
+    <x>20</x>
+    <y>1000</y>
+    <width>990</width>
+    <height>45</height>
+    <resize>2</resize>
+  </widget>
+  <widget type="embedded" version="2.0.0">
+    <name>Embedded Display_26</name>
+    <macros>
+      <EVR>MBL-040 4 LLRF</EVR>
+      <EVR_OPI>../99-Shared/evr-mtca-300u.bob</EVR_OPI>
+      <P>MBL-040RFC:</P>
+      <R>RFS-EVR-401:</R>
+    </macros>
+    <file>instance.bob</file>
+    <x>20</x>
+    <y>1045</y>
+    <width>990</width>
+    <height>45</height>
+    <resize>2</resize>
+  </widget>
+  <widget type="embedded" version="2.0.0">
+    <name>Embedded Display_27</name>
+    <macros>
+      <EVR>LION</EVR>
+      <EVR_OPI>../99-Shared/evr-mtca-300u.bob</EVR_OPI>
+      <P>LION-010:</P>
+      <R>RFS-EVR-101:</R>
+    </macros>
+    <file>instance.bob</file>
+    <x>20</x>
+    <y>1295</y>
+    <width>990</width>
+    <height>45</height>
+    <resize>2</resize>
+  </widget>
+  <widget type="embedded" version="2.0.0">
+    <name>Embedded Display_28</name>
+    <macros>
+      <EVR>TIGER</EVR>
+      <EVR_OPI>../99-Shared/evr-mtca-300u.bob</EVR_OPI>
+      <P>TIGER-010:</P>
+      <R>Ctrl-EVR-101:</R>
+    </macros>
+    <file>instance.bob</file>
+    <x>20</x>
+    <y>1340</y>
     <width>990</width>
     <height>45</height>
     <resize>2</resize>
