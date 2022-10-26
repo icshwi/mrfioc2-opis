@@ -2,7 +2,7 @@
 <display version="2.0.0">
   <name>EVR IOC Operator Interface Launcher</name>
   <width>1050</width>
-  <height>2120</height>
+  <height>3120</height>
   <grid_visible>false</grid_visible>
   <widget type="rectangle" version="2.0.0">
     <name>Titlebar</name>
@@ -237,7 +237,7 @@
     </macros>
     <file>instance.bob</file>
     <x>20</x>
-    <y>2070</y>
+    <y>2250</y>
     <width>990</width>
     <height>45</height>
     <resize>2</resize>
@@ -246,7 +246,7 @@
     <name>Label_9</name>
     <text>TEMPLATE</text>
     <x>20</x>
-    <y>2040</y>
+    <y>2220</y>
     <width>230</width>
     <height>30</height>
     <font>
@@ -489,7 +489,7 @@
     </macros>
     <file>instance.bob</file>
     <x>20</x>
-    <y>1720</y>
+    <y>1900</y>
     <width>990</width>
     <height>45</height>
     <resize>2</resize>
@@ -504,7 +504,7 @@
     </macros>
     <file>instance.bob</file>
     <x>20</x>
-    <y>1765</y>
+    <y>1945</y>
     <width>990</width>
     <height>45</height>
     <resize>2</resize>
@@ -519,7 +519,7 @@
     </macros>
     <file>instance.bob</file>
     <x>20</x>
-    <y>1840</y>
+    <y>2020</y>
     <width>990</width>
     <height>45</height>
     <resize>2</resize>
@@ -579,7 +579,7 @@
     </macros>
     <file>instance.bob</file>
     <x>20</x>
-    <y>1885</y>
+    <y>2065</y>
     <width>990</width>
     <height>45</height>
     <resize>2</resize>
@@ -594,7 +594,7 @@
     </macros>
     <file>instance.bob</file>
     <x>20</x>
-    <y>1930</y>
+    <y>2110</y>
     <width>990</width>
     <height>45</height>
     <resize>2</resize>
@@ -775,6 +775,96 @@
     <file>instance.bob</file>
     <x>20</x>
     <y>895</y>
+    <width>990</width>
+    <height>45</height>
+    <resize>2</resize>
+  </widget>
+  <widget type="embedded" version="2.0.0">
+    <name>Embedded Display_40</name>
+    <macros>
+      <EVR>MBL-060 1 LLRF</EVR>
+      <EVR_OPI>../99-Shared/evr-mtca-300u.bob</EVR_OPI>
+      <P>MBL-060RFC:</P>
+      <R>RFS-EVR-101:</R>
+    </macros>
+    <file>instance.bob</file>
+    <x>20</x>
+    <y>1660</y>
+    <width>990</width>
+    <height>45</height>
+    <resize>2</resize>
+  </widget>
+  <widget type="embedded" version="2.0.0">
+    <name>Embedded Display_41</name>
+    <macros>
+      <EVR>MBL-060 2 LLRF</EVR>
+      <EVR_OPI>../99-Shared/evr-mtca-300u.bob</EVR_OPI>
+      <P>MBL-060RFC:</P>
+      <R>RFS-EVR-201:</R>
+    </macros>
+    <file>instance.bob</file>
+    <x>20</x>
+    <y>1705</y>
+    <width>990</width>
+    <height>45</height>
+    <resize>2</resize>
+  </widget>
+  <widget type="embedded" version="2.0.0">
+    <name>Embedded Display_42</name>
+    <macros>
+      <EVR>MBL-060 3 LLRF</EVR>
+      <EVR_OPI>../99-Shared/evr-mtca-300u.bob</EVR_OPI>
+      <P>MBL-060RFC:</P>
+      <R>RFS-EVR-301:</R>
+    </macros>
+    <file>instance.bob</file>
+    <x>20</x>
+    <y>1750</y>
+    <width>990</width>
+    <height>45</height>
+    <resize>2</resize>
+  </widget>
+  <widget type="embedded" version="2.0.0">
+    <name>Embedded Display_43</name>
+    <macros>
+      <EVR>MBL-060 4 LLRF</EVR>
+      <EVR_OPI>../99-Shared/evr-mtca-300u.bob</EVR_OPI>
+      <P>MBL-060RFC:</P>
+      <R>RFS-EVR-401:</R>
+    </macros>
+    <file>instance.bob</file>
+    <x>20</x>
+    <y>1795</y>
+    <width>990</width>
+    <height>45</height>
+    <resize>2</resize>
+  </widget>
+  <widget type="embedded" version="2.0.0">
+    <name>Embedded Display_44</name>
+    <macros>
+      <EVR>OCTOPUS</EVR>
+      <EVR_OPI>../99-Shared/evr-mtca-300u.bob</EVR_OPI>
+      <P>OCTOPUS-010:</P>
+      <R>RFS-EVR-102:</R>
+    </macros>
+    <file>instance.bob</file>
+    <x>20</x>
+    <y>2155</y>
+    <width>990</width>
+    <height>45</height>
+    <resize>2</resize>
+  </widget>
+  <widget type="embedded" version="2.0.0">
+    <name>Embedded Display_45</name>
+    <macros>
+      <EVR>EVRTEST</EVR>
+      <EVR_OPI>../99-Shared/evr-mtca-300u.bob</EVR_OPI>
+      <P>EVRTEST</P>
+      <R>:</R>
+    </macros>
+    <file>instance.bob</file>
+    <x>20</x>
+    <y>1850</y>
     <width>990</width>
     <height>45</height>
     <resize>2</resize>
