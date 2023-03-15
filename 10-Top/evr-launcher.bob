@@ -1,15 +1,15 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <display version="2.0.0">
   <name>EVR IOC Operator Interface Launcher</name>
-  <width>1050</width>
-  <height>3120</height>
+  <width>3100</width>
+  <height>1750</height>
   <grid_visible>false</grid_visible>
   <widget type="rectangle" version="2.0.0">
     <name>Titlebar</name>
     <class>TITLE-BAR</class>
     <x use_class="true">0</x>
     <y use_class="true">0</y>
-    <width>1050</width>
+    <width>3090</width>
     <height use_class="true">50</height>
     <line_width use_class="true">0</line_width>
     <background_color use_class="true">
@@ -221,8 +221,8 @@
       <R>RFS-EVR-101:</R>
     </macros>
     <file>instance.bob</file>
-    <x>20</x>
-    <y>1300</y>
+    <x>1050</x>
+    <y>660</y>
     <width>990</width>
     <height>45</height>
     <resize>2</resize>
@@ -232,12 +232,12 @@
     <macros>
       <EVR>Template</EVR>
       <EVR_OPI>../99-Shared/evr-mtca-300u.bob</EVR_OPI>
-      <P>SYS-SUB:</P>
-      <R>DIS-DEV-ID:</R>
+      <P>TDC-090:</P>
+      <R>RFS-EVR-101:</R>
     </macros>
     <file>instance.bob</file>
-    <x>20</x>
-    <y>2250</y>
+    <x>2100</x>
+    <y>420</y>
     <width>990</width>
     <height>45</height>
     <resize>2</resize>
@@ -245,8 +245,8 @@
   <widget type="label" version="2.0.0">
     <name>Label_9</name>
     <text>TEMPLATE</text>
-    <x>20</x>
-    <y>2220</y>
+    <x>2100</x>
+    <y>650</y>
     <width>230</width>
     <height>30</height>
     <font>
@@ -368,8 +368,8 @@
       <R>RFS-EVR-101:</R>
     </macros>
     <file>instance.bob</file>
-    <x>20</x>
-    <y>940</y>
+    <x>1050</x>
+    <y>300</y>
     <width>990</width>
     <height>45</height>
     <resize>2</resize>
@@ -383,8 +383,8 @@
       <R>RFS-EVR-201:</R>
     </macros>
     <file>instance.bob</file>
-    <x>20</x>
-    <y>985</y>
+    <x>1050</x>
+    <y>345</y>
     <width>990</width>
     <height>45</height>
     <resize>2</resize>
@@ -398,8 +398,8 @@
       <R>RFS-EVR-301:</R>
     </macros>
     <file>instance.bob</file>
-    <x>20</x>
-    <y>1030</y>
+    <x>1050</x>
+    <y>390</y>
     <width>990</width>
     <height>45</height>
     <resize>2</resize>
@@ -413,8 +413,8 @@
       <R>RFS-EVR-401:</R>
     </macros>
     <file>instance.bob</file>
-    <x>20</x>
-    <y>1075</y>
+    <x>1050</x>
+    <y>435</y>
     <width>990</width>
     <height>45</height>
     <resize>2</resize>
@@ -428,8 +428,8 @@
       <R>RFS-EVR-101:</R>
     </macros>
     <file>instance.bob</file>
-    <x>20</x>
-    <y>1120</y>
+    <x>1050</x>
+    <y>480</y>
     <width>990</width>
     <height>45</height>
     <resize>2</resize>
@@ -443,8 +443,8 @@
       <R>RFS-EVR-201:</R>
     </macros>
     <file>instance.bob</file>
-    <x>20</x>
-    <y>1165</y>
+    <x>1050</x>
+    <y>525</y>
     <width>990</width>
     <height>45</height>
     <resize>2</resize>
@@ -458,8 +458,8 @@
       <R>RFS-EVR-301:</R>
     </macros>
     <file>instance.bob</file>
-    <x>20</x>
-    <y>1210</y>
+    <x>1050</x>
+    <y>570</y>
     <width>990</width>
     <height>45</height>
     <resize>2</resize>
@@ -473,8 +473,8 @@
       <R>RFS-EVR-401:</R>
     </macros>
     <file>instance.bob</file>
-    <x>20</x>
-    <y>1255</y>
+    <x>1050</x>
+    <y>615</y>
     <width>990</width>
     <height>45</height>
     <resize>2</resize>
@@ -488,8 +488,8 @@
       <R>Ctrl-EVR-101:</R>
     </macros>
     <file>instance.bob</file>
-    <x>20</x>
-    <y>1900</y>
+    <x>2100</x>
+    <y>120</y>
     <width>990</width>
     <height>45</height>
     <resize>2</resize>
@@ -503,8 +503,8 @@
       <R>Ctrl-EVR-102:</R>
     </macros>
     <file>instance.bob</file>
-    <x>20</x>
-    <y>1945</y>
+    <x>2100</x>
+    <y>165</y>
     <width>990</width>
     <height>45</height>
     <resize>2</resize>
@@ -518,8 +518,8 @@
       <R>RFS-EVR-101:</R>
     </macros>
     <file>instance.bob</file>
-    <x>20</x>
-    <y>2020</y>
+    <x>2100</x>
+    <y>240</y>
     <width>990</width>
     <height>45</height>
     <resize>2</resize>
@@ -533,8 +533,8 @@
       <R>RFS-EVR-201:</R>
     </macros>
     <file>instance.bob</file>
-    <x>20</x>
-    <y>1345</y>
+    <x>1050</x>
+    <y>705</y>
     <width>990</width>
     <height>45</height>
     <resize>2</resize>
@@ -548,8 +548,8 @@
       <R>RFS-EVR-301:</R>
     </macros>
     <file>instance.bob</file>
-    <x>20</x>
-    <y>1390</y>
+    <x>1050</x>
+    <y>750</y>
     <width>990</width>
     <height>45</height>
     <resize>2</resize>
@@ -563,8 +563,8 @@
       <R>RFS-EVR-401:</R>
     </macros>
     <file>instance.bob</file>
-    <x>20</x>
-    <y>1435</y>
+    <x>1050</x>
+    <y>795</y>
     <width>990</width>
     <height>45</height>
     <resize>2</resize>
@@ -578,8 +578,8 @@
       <R>RFS-EVR-101:</R>
     </macros>
     <file>instance.bob</file>
-    <x>20</x>
-    <y>2065</y>
+    <x>2100</x>
+    <y>285</y>
     <width>990</width>
     <height>45</height>
     <resize>2</resize>
@@ -593,8 +593,8 @@
       <R>RFS-EVR-101:</R>
     </macros>
     <file>instance.bob</file>
-    <x>20</x>
-    <y>2110</y>
+    <x>2100</x>
+    <y>330</y>
     <width>990</width>
     <height>45</height>
     <resize>2</resize>
@@ -609,7 +609,7 @@
     </macros>
     <file>instance.bob</file>
     <x>20</x>
-    <y>550</y>
+    <y>725</y>
     <width>990</width>
     <height>45</height>
     <resize>2</resize>
@@ -624,7 +624,7 @@
     </macros>
     <file>instance.bob</file>
     <x>20</x>
-    <y>595</y>
+    <y>770</y>
     <width>990</width>
     <height>45</height>
     <resize>2</resize>
@@ -639,7 +639,7 @@
     </macros>
     <file>instance.bob</file>
     <x>20</x>
-    <y>640</y>
+    <y>815</y>
     <width>990</width>
     <height>45</height>
     <resize>2</resize>
@@ -654,7 +654,7 @@
     </macros>
     <file>instance.bob</file>
     <x>20</x>
-    <y>685</y>
+    <y>860</y>
     <width>990</width>
     <height>45</height>
     <resize>2</resize>
@@ -668,8 +668,8 @@
       <R>RFS-EVR-101:</R>
     </macros>
     <file>instance.bob</file>
-    <x>20</x>
-    <y>1480</y>
+    <x>1050</x>
+    <y>840</y>
     <width>990</width>
     <height>45</height>
     <resize>2</resize>
@@ -683,8 +683,8 @@
       <R>RFS-EVR-201:</R>
     </macros>
     <file>instance.bob</file>
-    <x>20</x>
-    <y>1525</y>
+    <x>1050</x>
+    <y>885</y>
     <width>990</width>
     <height>45</height>
     <resize>2</resize>
@@ -698,8 +698,8 @@
       <R>RFS-EVR-301:</R>
     </macros>
     <file>instance.bob</file>
-    <x>20</x>
-    <y>1570</y>
+    <x>1050</x>
+    <y>930</y>
     <width>990</width>
     <height>45</height>
     <resize>2</resize>
@@ -713,8 +713,8 @@
       <R>RFS-EVR-401:</R>
     </macros>
     <file>instance.bob</file>
-    <x>20</x>
-    <y>1615</y>
+    <x>1050</x>
+    <y>975</y>
     <width>990</width>
     <height>45</height>
     <resize>2</resize>
@@ -728,8 +728,8 @@
       <R>RFS-EVR-101:</R>
     </macros>
     <file>instance.bob</file>
-    <x>20</x>
-    <y>760</y>
+    <x>1050</x>
+    <y>120</y>
     <width>990</width>
     <height>45</height>
     <resize>2</resize>
@@ -743,8 +743,8 @@
       <R>RFS-EVR-301:</R>
     </macros>
     <file>instance.bob</file>
-    <x>20</x>
-    <y>850</y>
+    <x>1050</x>
+    <y>210</y>
     <width>990</width>
     <height>45</height>
     <resize>2</resize>
@@ -758,8 +758,8 @@
       <R>RFS-EVR-201:</R>
     </macros>
     <file>instance.bob</file>
-    <x>20</x>
-    <y>805</y>
+    <x>1050</x>
+    <y>165</y>
     <width>990</width>
     <height>45</height>
     <resize>2</resize>
@@ -773,8 +773,8 @@
       <R>RFS-EVR-401:</R>
     </macros>
     <file>instance.bob</file>
-    <x>20</x>
-    <y>895</y>
+    <x>1050</x>
+    <y>255</y>
     <width>990</width>
     <height>45</height>
     <resize>2</resize>
@@ -788,8 +788,8 @@
       <R>RFS-EVR-101:</R>
     </macros>
     <file>instance.bob</file>
-    <x>20</x>
-    <y>1660</y>
+    <x>1050</x>
+    <y>1020</y>
     <width>990</width>
     <height>45</height>
     <resize>2</resize>
@@ -803,8 +803,8 @@
       <R>RFS-EVR-201:</R>
     </macros>
     <file>instance.bob</file>
-    <x>20</x>
-    <y>1705</y>
+    <x>1050</x>
+    <y>1065</y>
     <width>990</width>
     <height>45</height>
     <resize>2</resize>
@@ -818,8 +818,8 @@
       <R>RFS-EVR-301:</R>
     </macros>
     <file>instance.bob</file>
-    <x>20</x>
-    <y>1750</y>
+    <x>1050</x>
+    <y>1110</y>
     <width>990</width>
     <height>45</height>
     <resize>2</resize>
@@ -833,8 +833,8 @@
       <R>RFS-EVR-401:</R>
     </macros>
     <file>instance.bob</file>
-    <x>20</x>
-    <y>1795</y>
+    <x>1050</x>
+    <y>1155</y>
     <width>990</width>
     <height>45</height>
     <resize>2</resize>
@@ -848,8 +848,8 @@
       <R>RFS-EVR-102:</R>
     </macros>
     <file>instance.bob</file>
-    <x>20</x>
-    <y>2155</y>
+    <x>2100</x>
+    <y>375</y>
     <width>990</width>
     <height>45</height>
     <resize>2</resize>
@@ -857,14 +857,917 @@
   <widget type="embedded" version="2.0.0">
     <name>Embedded Display_45</name>
     <macros>
-      <EVR>EVRTEST</EVR>
+      <EVR>MBL-070 1 LLRF</EVR>
       <EVR_OPI>../99-Shared/evr-mtca-300u.bob</EVR_OPI>
-      <P>EVRTEST</P>
-      <R>:</R>
+      <P>MBL-070RFC:</P>
+      <R>RFS-EVR-101:</R>
+    </macros>
+    <file>instance.bob</file>
+    <x>1050</x>
+    <y>1200</y>
+    <width>990</width>
+    <height>45</height>
+    <resize>2</resize>
+  </widget>
+  <widget type="embedded" version="2.0.0">
+    <name>Embedded Display_46</name>
+    <macros>
+      <EVR>MBL-070 2 LLRF</EVR>
+      <EVR_OPI>../99-Shared/evr-mtca-300u.bob</EVR_OPI>
+      <P>MBL-070RFC:</P>
+      <R>RFS-EVR-201:</R>
+    </macros>
+    <file>instance.bob</file>
+    <x>1050</x>
+    <y>1245</y>
+    <width>990</width>
+    <height>45</height>
+    <resize>2</resize>
+  </widget>
+  <widget type="embedded" version="2.0.0">
+    <name>Embedded Display_47</name>
+    <macros>
+      <EVR>MBL-070 3 LLRF</EVR>
+      <EVR_OPI>../99-Shared/evr-mtca-300u.bob</EVR_OPI>
+      <P>MBL-070RFC:</P>
+      <R>RFS-EVR-301:</R>
+    </macros>
+    <file>instance.bob</file>
+    <x>1050</x>
+    <y>1290</y>
+    <width>990</width>
+    <height>45</height>
+    <resize>2</resize>
+  </widget>
+  <widget type="embedded" version="2.0.0">
+    <name>Embedded Display_48</name>
+    <macros>
+      <EVR>MBL-070 4 LLRF</EVR>
+      <EVR_OPI>../99-Shared/evr-mtca-300u.bob</EVR_OPI>
+      <P>MBL-070RFC:</P>
+      <R>RFS-EVR-401:</R>
+    </macros>
+    <file>instance.bob</file>
+    <x>1050</x>
+    <y>1335</y>
+    <width>990</width>
+    <height>45</height>
+    <resize>2</resize>
+  </widget>
+  <widget type="embedded" version="2.0.0">
+    <name>Embedded Display_49</name>
+    <macros>
+      <EVR>MBL-080 4 LLRF</EVR>
+      <EVR_OPI>../99-Shared/evr-mtca-300u.bob</EVR_OPI>
+      <P>MBL-080RFC:</P>
+      <R>RFS-EVR-401:</R>
+    </macros>
+    <file>instance.bob</file>
+    <x>1050</x>
+    <y>1515</y>
+    <width>990</width>
+    <height>45</height>
+    <resize>2</resize>
+  </widget>
+  <widget type="embedded" version="2.0.0">
+    <name>Embedded Display_50</name>
+    <macros>
+      <EVR>MBL-080 3 LLRF</EVR>
+      <EVR_OPI>../99-Shared/evr-mtca-300u.bob</EVR_OPI>
+      <P>MBL-080RFC:</P>
+      <R>RFS-EVR-301:</R>
+    </macros>
+    <file>instance.bob</file>
+    <x>1050</x>
+    <y>1470</y>
+    <width>990</width>
+    <height>45</height>
+    <resize>2</resize>
+  </widget>
+  <widget type="embedded" version="2.0.0">
+    <name>Embedded Display_51</name>
+    <macros>
+      <EVR>MBL-080 2 LLRF</EVR>
+      <EVR_OPI>../99-Shared/evr-mtca-300u.bob</EVR_OPI>
+      <P>MBL-080RFC:</P>
+      <R>RFS-EVR-201:</R>
+    </macros>
+    <file>instance.bob</file>
+    <x>1050</x>
+    <y>1425</y>
+    <width>990</width>
+    <height>45</height>
+    <resize>2</resize>
+  </widget>
+  <widget type="embedded" version="2.0.0">
+    <name>Embedded Display_52</name>
+    <macros>
+      <EVR>MBL-080 1 LLRF</EVR>
+      <EVR_OPI>../99-Shared/evr-mtca-300u.bob</EVR_OPI>
+      <P>MBL-080RFC:</P>
+      <R>RFS-EVR-101:</R>
+    </macros>
+    <file>instance.bob</file>
+    <x>1050</x>
+    <y>1380</y>
+    <width>990</width>
+    <height>45</height>
+    <resize>2</resize>
+  </widget>
+  <widget type="embedded" version="2.0.0">
+    <name>Embedded Display_53</name>
+    <macros>
+      <EVR>Template</EVR>
+      <EVR_OPI>../99-Shared/evr-mtca-300u.bob</EVR_OPI>
+      <P>LabS-ICS:</P>
+      <R>Ctrl-EVR-421:</R>
+    </macros>
+    <file>instance.bob</file>
+    <x>2100</x>
+    <y>465</y>
+    <width>990</width>
+    <height>45</height>
+    <resize>2</resize>
+  </widget>
+  <widget type="embedded" version="2.0.0">
+    <name>Embedded Display_54</name>
+    <macros>
+      <EVR>Template</EVR>
+      <EVR_OPI>../99-Shared/evr-mtca-300u.bob</EVR_OPI>
+      <P>TDC-060:</P>
+      <R>Ctrl-EVR-101:</R>
+    </macros>
+    <file>instance.bob</file>
+    <x>2100</x>
+    <y>555</y>
+    <width>990</width>
+    <height>45</height>
+    <resize>2</resize>
+  </widget>
+  <widget type="embedded" version="2.0.0">
+    <name>Embedded Display_55</name>
+    <macros>
+      <EVR>Template</EVR>
+      <EVR_OPI>../99-Shared/evr-mtca-300u.bob</EVR_OPI>
+      <P>TDC-060:</P>
+      <R>Ctrl-EVR-102:</R>
+    </macros>
+    <file>instance.bob</file>
+    <x>2100</x>
+    <y>595</y>
+    <width>990</width>
+    <height>45</height>
+    <resize>2</resize>
+  </widget>
+  <widget type="embedded" version="2.0.0">
+    <name>Embedded Display_56</name>
+    <macros>
+      <EVR>Template</EVR>
+      <EVR_OPI>../99-Shared/evr-mtca-300u.bob</EVR_OPI>
+      <P>LAB-010RFC:</P>
+      <R>RFS-EVR-101:</R>
+    </macros>
+    <file>instance.bob</file>
+    <x>2100</x>
+    <y>510</y>
+    <width>990</width>
+    <height>45</height>
+    <resize>2</resize>
+  </widget>
+  <widget type="embedded" version="2.0.0">
+    <name>Embedded Display_57</name>
+    <macros>
+      <EVR>Spk-050 1 LLRF</EVR>
+      <EVR_OPI>../99-Shared/evr-mtca-300u.bob</EVR_OPI>
+      <P>Spk-050RFC:</P>
+      <R>RFS-EVR-101:</R>
     </macros>
     <file>instance.bob</file>
     <x>20</x>
-    <y>1850</y>
+    <y>905</y>
+    <width>990</width>
+    <height>45</height>
+    <resize>2</resize>
+  </widget>
+  <widget type="embedded" version="2.0.0">
+    <name>Embedded Display_59</name>
+    <macros>
+      <EVR>Spk-050 2 LLRF</EVR>
+      <EVR_OPI>../99-Shared/evr-mtca-300u.bob</EVR_OPI>
+      <P>Spk-050RFC:</P>
+      <R>RFS-EVR-201:</R>
+    </macros>
+    <file>instance.bob</file>
+    <x>20</x>
+    <y>950</y>
+    <width>990</width>
+    <height>45</height>
+    <resize>2</resize>
+  </widget>
+  <widget type="label" version="2.0.0">
+    <name>Label_10</name>
+    <text>EVR Name</text>
+    <x>1050</x>
+    <y>90</y>
+    <width>190</width>
+    <font>
+      <font family="Source Sans Pro" style="BOLD_ITALIC" size="18.0">
+      </font>
+    </font>
+    <foreground_color>
+      <color name="GROUP-TEXT" red="25" green="25" blue="25">
+      </color>
+    </foreground_color>
+    <horizontal_alignment>1</horizontal_alignment>
+    <vertical_alignment>1</vertical_alignment>
+    <wrap_words>false</wrap_words>
+  </widget>
+  <widget type="label" version="2.0.0">
+    <name>Label_11</name>
+    <text>Type</text>
+    <x>1260</x>
+    <y>90</y>
+    <width>130</width>
+    <font>
+      <font family="Source Sans Pro" style="BOLD_ITALIC" size="18.0">
+      </font>
+    </font>
+    <foreground_color>
+      <color name="GROUP-TEXT" red="25" green="25" blue="25">
+      </color>
+    </foreground_color>
+    <horizontal_alignment>1</horizontal_alignment>
+    <vertical_alignment>1</vertical_alignment>
+    <wrap_words>false</wrap_words>
+  </widget>
+  <widget type="label" version="2.0.0">
+    <name>Label_12</name>
+    <text>Time</text>
+    <x>1600</x>
+    <y>90</y>
+    <width>220</width>
+    <font>
+      <font family="Source Sans Pro" style="BOLD_ITALIC" size="18.0">
+      </font>
+    </font>
+    <foreground_color>
+      <color name="GROUP-TEXT" red="25" green="25" blue="25">
+      </color>
+    </foreground_color>
+    <horizontal_alignment>1</horizontal_alignment>
+    <vertical_alignment>1</vertical_alignment>
+    <wrap_words>false</wrap_words>
+  </widget>
+  <widget type="label" version="2.0.0">
+    <name>Label_13</name>
+    <text>EVR Main OPI</text>
+    <x>1870</x>
+    <y>90</y>
+    <width>140</width>
+    <font>
+      <font family="Source Sans Pro" style="BOLD_ITALIC" size="18.0">
+      </font>
+    </font>
+    <foreground_color>
+      <color name="GROUP-TEXT" red="25" green="25" blue="25">
+      </color>
+    </foreground_color>
+    <horizontal_alignment>1</horizontal_alignment>
+    <vertical_alignment>1</vertical_alignment>
+    <wrap_words>false</wrap_words>
+  </widget>
+  <widget type="label" version="2.0.0">
+    <name>Label_14</name>
+    <text>Enabled</text>
+    <x>1410</x>
+    <y>100</y>
+    <width>60</width>
+    <font>
+      <font family="Source Sans Pro" style="BOLD" size="14.0">
+      </font>
+    </font>
+    <foreground_color>
+      <color name="GROUP-TEXT" red="25" green="25" blue="25">
+      </color>
+    </foreground_color>
+    <horizontal_alignment>1</horizontal_alignment>
+    <vertical_alignment>1</vertical_alignment>
+    <wrap_words>false</wrap_words>
+  </widget>
+  <widget type="label" version="2.0.0">
+    <name>Label_15</name>
+    <text>Link</text>
+    <x>1462</x>
+    <y>100</y>
+    <width>60</width>
+    <font>
+      <font family="Source Sans Pro" style="BOLD" size="14.0">
+      </font>
+    </font>
+    <foreground_color>
+      <color name="GROUP-TEXT" red="25" green="25" blue="25">
+      </color>
+    </foreground_color>
+    <horizontal_alignment>1</horizontal_alignment>
+    <vertical_alignment>1</vertical_alignment>
+    <wrap_words>false</wrap_words>
+  </widget>
+  <widget type="label" version="2.0.0">
+    <name>Label_16</name>
+    <text>Status</text>
+    <x>1502</x>
+    <y>100</y>
+    <width>60</width>
+    <font>
+      <font family="Source Sans Pro" style="BOLD" size="14.0">
+      </font>
+    </font>
+    <foreground_color>
+      <color name="GROUP-TEXT" red="25" green="25" blue="25">
+      </color>
+    </foreground_color>
+    <horizontal_alignment>1</horizontal_alignment>
+    <vertical_alignment>1</vertical_alignment>
+    <wrap_words>false</wrap_words>
+  </widget>
+  <widget type="label" version="2.0.0">
+    <name>Label_17</name>
+    <text>Valid</text>
+    <x>1558</x>
+    <y>100</y>
+    <width>40</width>
+    <font>
+      <font family="Source Sans Pro" style="BOLD" size="14.0">
+      </font>
+    </font>
+    <foreground_color>
+      <color name="GROUP-TEXT" red="25" green="25" blue="25">
+      </color>
+    </foreground_color>
+    <horizontal_alignment>1</horizontal_alignment>
+    <vertical_alignment>1</vertical_alignment>
+    <wrap_words>false</wrap_words>
+  </widget>
+  <widget type="embedded" version="2.0.0">
+    <name>Embedded Display_60</name>
+    <macros>
+      <EVR>Template</EVR>
+      <EVR_OPI>../99-Shared/evr-mtca-300u.bob</EVR_OPI>
+      <P>TDC-090:</P>
+      <R>RFS-EVR-101:</R>
+    </macros>
+    <file>instance.bob</file>
+    <x>2100</x>
+    <y>690</y>
+    <width>990</width>
+    <height>45</height>
+    <resize>2</resize>
+  </widget>
+  <widget type="embedded" version="2.0.0">
+    <name>Embedded Display_58</name>
+    <macros>
+      <EVR>Spk-060 1 LLRF</EVR>
+      <EVR_OPI>../99-Shared/evr-mtca-300u.bob</EVR_OPI>
+      <P>Spk-060RFC:</P>
+      <R>RFS-EVR-101:</R>
+    </macros>
+    <file>instance.bob</file>
+    <x>20</x>
+    <y>995</y>
+    <width>990</width>
+    <height>45</height>
+    <resize>2</resize>
+  </widget>
+  <widget type="embedded" version="2.0.0">
+    <name>Embedded Display_61</name>
+    <macros>
+      <EVR>Spk-060 2 LLRF</EVR>
+      <EVR_OPI>../99-Shared/evr-mtca-300u.bob</EVR_OPI>
+      <P>Spk-060RFC:</P>
+      <R>RFS-EVR-201:</R>
+    </macros>
+    <file>instance.bob</file>
+    <x>20</x>
+    <y>1040</y>
+    <width>990</width>
+    <height>45</height>
+    <resize>2</resize>
+  </widget>
+  <widget type="embedded" version="2.0.0">
+    <name>Embedded Display_62</name>
+    <macros>
+      <EVR>Template</EVR>
+      <EVR_OPI>../99-Shared/evr-mtca-300u.bob</EVR_OPI>
+      <P>PBI-BPM14:</P>
+      <R>Ctrl-EVR-101:</R>
+    </macros>
+    <file>instance.bob</file>
+    <x>2100</x>
+    <y>750</y>
+    <width>990</width>
+    <height>45</height>
+    <resize>2</resize>
+  </widget>
+  <widget type="embedded" version="2.0.0">
+    <name>Embedded Display_63</name>
+    <macros>
+      <EVR>Spk-010 1 LLRF</EVR>
+      <EVR_OPI>../99-Shared/evr-mtca-300u.bob</EVR_OPI>
+      <P>Spk-010RFC:</P>
+      <R>RFS-EVR-101:</R>
+    </macros>
+    <file>instance.bob</file>
+    <x>20</x>
+    <y>555</y>
+    <width>990</width>
+    <height>45</height>
+    <resize>2</resize>
+  </widget>
+  <widget type="embedded" version="2.0.0">
+    <name>Embedded Display_67</name>
+    <macros>
+      <EVR>Spk-010 2 LLRF</EVR>
+      <EVR_OPI>../99-Shared/evr-mtca-300u.bob</EVR_OPI>
+      <P>Spk-010RFC:</P>
+      <R>RFS-EVR-201:</R>
+    </macros>
+    <file>instance.bob</file>
+    <x>20</x>
+    <y>595</y>
+    <width>990</width>
+    <height>45</height>
+    <resize>2</resize>
+  </widget>
+  <widget type="label" version="2.0.0">
+    <name>Label_18</name>
+    <text>EVR Name</text>
+    <x>2100</x>
+    <y>90</y>
+    <width>190</width>
+    <font>
+      <font family="Source Sans Pro" style="BOLD_ITALIC" size="18.0">
+      </font>
+    </font>
+    <foreground_color>
+      <color name="GROUP-TEXT" red="25" green="25" blue="25">
+      </color>
+    </foreground_color>
+    <horizontal_alignment>1</horizontal_alignment>
+    <vertical_alignment>1</vertical_alignment>
+    <wrap_words>false</wrap_words>
+  </widget>
+  <widget type="label" version="2.0.0">
+    <name>Label_19</name>
+    <text>Type</text>
+    <x>2310</x>
+    <y>90</y>
+    <width>130</width>
+    <font>
+      <font family="Source Sans Pro" style="BOLD_ITALIC" size="18.0">
+      </font>
+    </font>
+    <foreground_color>
+      <color name="GROUP-TEXT" red="25" green="25" blue="25">
+      </color>
+    </foreground_color>
+    <horizontal_alignment>1</horizontal_alignment>
+    <vertical_alignment>1</vertical_alignment>
+    <wrap_words>false</wrap_words>
+  </widget>
+  <widget type="label" version="2.0.0">
+    <name>Label_20</name>
+    <text>Time</text>
+    <x>2650</x>
+    <y>90</y>
+    <width>220</width>
+    <font>
+      <font family="Source Sans Pro" style="BOLD_ITALIC" size="18.0">
+      </font>
+    </font>
+    <foreground_color>
+      <color name="GROUP-TEXT" red="25" green="25" blue="25">
+      </color>
+    </foreground_color>
+    <horizontal_alignment>1</horizontal_alignment>
+    <vertical_alignment>1</vertical_alignment>
+    <wrap_words>false</wrap_words>
+  </widget>
+  <widget type="label" version="2.0.0">
+    <name>Label_21</name>
+    <text>EVR Main OPI</text>
+    <x>2920</x>
+    <y>90</y>
+    <width>140</width>
+    <font>
+      <font family="Source Sans Pro" style="BOLD_ITALIC" size="18.0">
+      </font>
+    </font>
+    <foreground_color>
+      <color name="GROUP-TEXT" red="25" green="25" blue="25">
+      </color>
+    </foreground_color>
+    <horizontal_alignment>1</horizontal_alignment>
+    <vertical_alignment>1</vertical_alignment>
+    <wrap_words>false</wrap_words>
+  </widget>
+  <widget type="label" version="2.0.0">
+    <name>Label_22</name>
+    <text>Enabled</text>
+    <x>2460</x>
+    <y>100</y>
+    <width>60</width>
+    <font>
+      <font family="Source Sans Pro" style="BOLD" size="14.0">
+      </font>
+    </font>
+    <foreground_color>
+      <color name="GROUP-TEXT" red="25" green="25" blue="25">
+      </color>
+    </foreground_color>
+    <horizontal_alignment>1</horizontal_alignment>
+    <vertical_alignment>1</vertical_alignment>
+    <wrap_words>false</wrap_words>
+  </widget>
+  <widget type="label" version="2.0.0">
+    <name>Label_23</name>
+    <text>Link</text>
+    <x>2512</x>
+    <y>100</y>
+    <width>60</width>
+    <font>
+      <font family="Source Sans Pro" style="BOLD" size="14.0">
+      </font>
+    </font>
+    <foreground_color>
+      <color name="GROUP-TEXT" red="25" green="25" blue="25">
+      </color>
+    </foreground_color>
+    <horizontal_alignment>1</horizontal_alignment>
+    <vertical_alignment>1</vertical_alignment>
+    <wrap_words>false</wrap_words>
+  </widget>
+  <widget type="label" version="2.0.0">
+    <name>Label_24</name>
+    <text>Status</text>
+    <x>2552</x>
+    <y>100</y>
+    <width>60</width>
+    <font>
+      <font family="Source Sans Pro" style="BOLD" size="14.0">
+      </font>
+    </font>
+    <foreground_color>
+      <color name="GROUP-TEXT" red="25" green="25" blue="25">
+      </color>
+    </foreground_color>
+    <horizontal_alignment>1</horizontal_alignment>
+    <vertical_alignment>1</vertical_alignment>
+    <wrap_words>false</wrap_words>
+  </widget>
+  <widget type="label" version="2.0.0">
+    <name>Label_25</name>
+    <text>Valid</text>
+    <x>2608</x>
+    <y>100</y>
+    <width>40</width>
+    <font>
+      <font family="Source Sans Pro" style="BOLD" size="14.0">
+      </font>
+    </font>
+    <foreground_color>
+      <color name="GROUP-TEXT" red="25" green="25" blue="25">
+      </color>
+    </foreground_color>
+    <horizontal_alignment>1</horizontal_alignment>
+    <vertical_alignment>1</vertical_alignment>
+    <wrap_words>false</wrap_words>
+  </widget>
+  <widget type="embedded" version="2.0.0">
+    <name>Embedded Display_64</name>
+    <macros>
+      <EVR>Spk-020 1 LLRF</EVR>
+      <EVR_OPI>../99-Shared/evr-mtca-300u.bob</EVR_OPI>
+      <P>Spk-020RFC:</P>
+      <R>RFS-EVR-101:</R>
+    </macros>
+    <file>instance.bob</file>
+    <x>20</x>
+    <y>640</y>
+    <width>990</width>
+    <height>45</height>
+    <resize>2</resize>
+  </widget>
+  <widget type="embedded" version="2.0.0">
+    <name>Embedded Display_68</name>
+    <macros>
+      <EVR>Spk-020 2 LLRF</EVR>
+      <EVR_OPI>../99-Shared/evr-mtca-300u.bob</EVR_OPI>
+      <P>Spk-020RFC:</P>
+      <R>RFS-EVR-201:</R>
+    </macros>
+    <file>instance.bob</file>
+    <x>20</x>
+    <y>680</y>
+    <width>990</width>
+    <height>45</height>
+    <resize>2</resize>
+  </widget>
+  <widget type="embedded" version="2.0.0">
+    <name>Embedded Display_65</name>
+    <macros>
+      <EVR>MBL-090 1 LLRF</EVR>
+      <EVR_OPI>../99-Shared/evr-mtca-300u.bob</EVR_OPI>
+      <P>MBL-090RFC:</P>
+      <R>RFS-EVR-101:</R>
+    </macros>
+    <file>instance.bob</file>
+    <x>1050</x>
+    <y>1560</y>
+    <width>990</width>
+    <height>45</height>
+    <resize>2</resize>
+  </widget>
+  <widget type="embedded" version="2.0.0">
+    <name>Embedded Display_66</name>
+    <macros>
+      <EVR>Template</EVR>
+      <EVR_OPI>../99-Shared/evr-mtca-300u.bob</EVR_OPI>
+      <P>LAB:</P>
+      <R>Ctrl-EVR-999:</R>
+    </macros>
+    <file>instance.bob</file>
+    <x>2100</x>
+    <y>885</y>
+    <width>990</width>
+    <height>45</height>
+    <resize>2</resize>
+  </widget>
+  <widget type="embedded" version="2.0.0">
+    <name>Embedded Display_69</name>
+    <macros>
+      <EVR>Spk-070 1 LLRF</EVR>
+      <EVR_OPI>../99-Shared/evr-mtca-300u.bob</EVR_OPI>
+      <P>Spk-070RFC:</P>
+      <R>RFS-EVR-101:</R>
+    </macros>
+    <file>instance.bob</file>
+    <x>20</x>
+    <y>1085</y>
+    <width>990</width>
+    <height>45</height>
+    <resize>2</resize>
+  </widget>
+  <widget type="embedded" version="2.0.0">
+    <name>Embedded Display_70</name>
+    <macros>
+      <EVR>Spk-070 2 LLRF</EVR>
+      <EVR_OPI>../99-Shared/evr-mtca-300u.bob</EVR_OPI>
+      <P>Spk-070RFC:</P>
+      <R>RFS-EVR-201:</R>
+    </macros>
+    <file>instance.bob</file>
+    <x>20</x>
+    <y>1130</y>
+    <width>990</width>
+    <height>45</height>
+    <resize>2</resize>
+  </widget>
+  <widget type="embedded" version="2.0.0">
+    <name>Embedded Display_71</name>
+    <macros>
+      <EVR>Spk-080 1 LLRF</EVR>
+      <EVR_OPI>../99-Shared/evr-mtca-300u.bob</EVR_OPI>
+      <P>Spk-080RFC:</P>
+      <R>RFS-EVR-101:</R>
+    </macros>
+    <file>instance.bob</file>
+    <x>20</x>
+    <y>1175</y>
+    <width>990</width>
+    <height>45</height>
+    <resize>2</resize>
+  </widget>
+  <widget type="embedded" version="2.0.0">
+    <name>Embedded Display_72</name>
+    <macros>
+      <EVR>Spk-080 2 LLRF</EVR>
+      <EVR_OPI>../99-Shared/evr-mtca-300u.bob</EVR_OPI>
+      <P>Spk-080RFC:</P>
+      <R>RFS-EVR-201:</R>
+    </macros>
+    <file>instance.bob</file>
+    <x>20</x>
+    <y>1220</y>
+    <width>990</width>
+    <height>45</height>
+    <resize>2</resize>
+  </widget>
+  <widget type="embedded" version="2.0.0">
+    <name>Embedded Display_73</name>
+    <macros>
+      <EVR>Spk-090 1 LLRF</EVR>
+      <EVR_OPI>../99-Shared/evr-mtca-300u.bob</EVR_OPI>
+      <P>Spk-090RFC:</P>
+      <R>RFS-EVR-101:</R>
+    </macros>
+    <file>instance.bob</file>
+    <x>20</x>
+    <y>1265</y>
+    <width>990</width>
+    <height>45</height>
+    <resize>2</resize>
+  </widget>
+  <widget type="embedded" version="2.0.0">
+    <name>Embedded Display_74</name>
+    <macros>
+      <EVR>Spk-090 2 LLRF</EVR>
+      <EVR_OPI>../99-Shared/evr-mtca-300u.bob</EVR_OPI>
+      <P>Spk-090RFC:</P>
+      <R>RFS-EVR-201:</R>
+    </macros>
+    <file>instance.bob</file>
+    <x>20</x>
+    <y>1310</y>
+    <width>990</width>
+    <height>45</height>
+    <resize>2</resize>
+  </widget>
+  <widget type="embedded" version="2.0.0">
+    <name>Embedded Display_75</name>
+    <macros>
+      <EVR>Spk-100 1 LLRF</EVR>
+      <EVR_OPI>../99-Shared/evr-mtca-300u.bob</EVR_OPI>
+      <P>Spk-100RFC:</P>
+      <R>RFS-EVR-101:</R>
+    </macros>
+    <file>instance.bob</file>
+    <x>20</x>
+    <y>1355</y>
+    <width>990</width>
+    <height>45</height>
+    <resize>2</resize>
+  </widget>
+  <widget type="embedded" version="2.0.0">
+    <name>Embedded Display_76</name>
+    <macros>
+      <EVR>Spk-100 2 LLRF</EVR>
+      <EVR_OPI>../99-Shared/evr-mtca-300u.bob</EVR_OPI>
+      <P>Spk-100RFC:</P>
+      <R>RFS-EVR-201:</R>
+    </macros>
+    <file>instance.bob</file>
+    <x>20</x>
+    <y>1400</y>
+    <width>990</width>
+    <height>45</height>
+    <resize>2</resize>
+  </widget>
+  <widget type="embedded" version="2.0.0">
+    <name>Embedded Display_77</name>
+    <macros>
+      <EVR>Spk-110 1 LLRF</EVR>
+      <EVR_OPI>../99-Shared/evr-mtca-300u.bob</EVR_OPI>
+      <P>Spk-110RFC:</P>
+      <R>RFS-EVR-101:</R>
+    </macros>
+    <file>instance.bob</file>
+    <x>20</x>
+    <y>1445</y>
+    <width>990</width>
+    <height>45</height>
+    <resize>2</resize>
+  </widget>
+  <widget type="embedded" version="2.0.0">
+    <name>Embedded Display_78</name>
+    <macros>
+      <EVR>Spk-110 2 LLRF</EVR>
+      <EVR_OPI>../99-Shared/evr-mtca-300u.bob</EVR_OPI>
+      <P>Spk-110RFC:</P>
+      <R>RFS-EVR-201:</R>
+    </macros>
+    <file>instance.bob</file>
+    <x>20</x>
+    <y>1490</y>
+    <width>990</width>
+    <height>45</height>
+    <resize>2</resize>
+  </widget>
+  <widget type="embedded" version="2.0.0">
+    <name>Embedded Display_79</name>
+    <macros>
+      <EVR>Spk-120 1 LLRF</EVR>
+      <EVR_OPI>../99-Shared/evr-mtca-300u.bob</EVR_OPI>
+      <P>Spk-120RFC:</P>
+      <R>RFS-EVR-101:</R>
+    </macros>
+    <file>instance.bob</file>
+    <x>20</x>
+    <y>1535</y>
+    <width>990</width>
+    <height>45</height>
+    <resize>2</resize>
+  </widget>
+  <widget type="embedded" version="2.0.0">
+    <name>Embedded Display_80</name>
+    <macros>
+      <EVR>Spk-120 2 LLRF</EVR>
+      <EVR_OPI>../99-Shared/evr-mtca-300u.bob</EVR_OPI>
+      <P>Spk-120RFC:</P>
+      <R>RFS-EVR-201:</R>
+    </macros>
+    <file>instance.bob</file>
+    <x>20</x>
+    <y>1580</y>
+    <width>990</width>
+    <height>45</height>
+    <resize>2</resize>
+  </widget>
+  <widget type="embedded" version="2.0.0">
+    <name>Embedded Display_83</name>
+    <macros>
+      <EVR>Spk-130 1 LLRF</EVR>
+      <EVR_OPI>../99-Shared/evr-mtca-300u.bob</EVR_OPI>
+      <P>Spk-130RFC:</P>
+      <R>RFS-EVR-101:</R>
+    </macros>
+    <file>instance.bob</file>
+    <x>20</x>
+    <y>1625</y>
+    <width>990</width>
+    <height>45</height>
+    <resize>2</resize>
+  </widget>
+  <widget type="embedded" version="2.0.0">
+    <name>Embedded Display_84</name>
+    <macros>
+      <EVR>Spk-130 2 LLRF</EVR>
+      <EVR_OPI>../99-Shared/evr-mtca-300u.bob</EVR_OPI>
+      <P>Spk-130RFC:</P>
+      <R>RFS-EVR-201:</R>
+    </macros>
+    <file>instance.bob</file>
+    <x>20</x>
+    <y>1670</y>
+    <width>990</width>
+    <height>45</height>
+    <resize>2</resize>
+  </widget>
+  <widget type="embedded" version="2.0.0">
+    <name>Embedded Display_85</name>
+    <macros>
+      <EVR>MBL-090 2 LLRF</EVR>
+      <EVR_OPI>../99-Shared/evr-mtca-300u.bob</EVR_OPI>
+      <P>MBL-090RFC:</P>
+      <R>RFS-EVR-201:</R>
+    </macros>
+    <file>instance.bob</file>
+    <x>1050</x>
+    <y>1605</y>
+    <width>990</width>
+    <height>45</height>
+    <resize>2</resize>
+  </widget>
+  <widget type="embedded" version="2.0.0">
+    <name>Embedded Display_86</name>
+    <macros>
+      <EVR>MBL-090 1 LLRF</EVR>
+      <EVR_OPI>../99-Shared/evr-mtca-300u.bob</EVR_OPI>
+      <P>MBL-090RFC:</P>
+      <R>RFS-EVR-301:</R>
+    </macros>
+    <file>instance.bob</file>
+    <x>1050</x>
+    <y>1650</y>
+    <width>990</width>
+    <height>45</height>
+    <resize>2</resize>
+  </widget>
+  <widget type="embedded" version="2.0.0">
+    <name>Embedded Display_87</name>
+    <macros>
+      <EVR>MBL-090 1 LLRF</EVR>
+      <EVR_OPI>../99-Shared/evr-mtca-300u.bob</EVR_OPI>
+      <P>MBL-090RFC:</P>
+      <R>RFS-EVR-401:</R>
+    </macros>
+    <file>instance.bob</file>
+    <x>1050</x>
+    <y>1695</y>
+    <width>990</width>
+    <height>45</height>
+    <resize>2</resize>
+  </widget>
+  <widget type="embedded" version="2.0.0">
+    <name>Embedded Display_81</name>
+    <macros>
+      <EVR>Template</EVR>
+      <EVR_OPI>../99-Shared/evr-mtca-300u.bob</EVR_OPI>
+      <P>LabS-ICS:</P>
+      <R>Ctrl-EVR-411:</R>
+    </macros>
+    <file>instance.bob</file>
+    <x>2100</x>
+    <y>975</y>
     <width>990</width>
     <height>45</height>
     <resize>2</resize>
