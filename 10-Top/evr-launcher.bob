@@ -237,7 +237,7 @@
     </macros>
     <file>instance.bob</file>
     <x>2100</x>
-    <y>420</y>
+    <y>1140</y>
     <width>990</width>
     <height>45</height>
     <resize>2</resize>
@@ -246,7 +246,7 @@
     <name>Label_9</name>
     <text>TEMPLATE</text>
     <x>2100</x>
-    <y>650</y>
+    <y>1370</y>
     <width>230</width>
     <height>30</height>
     <font>
@@ -489,7 +489,7 @@
     </macros>
     <file>instance.bob</file>
     <x>2100</x>
-    <y>120</y>
+    <y>840</y>
     <width>990</width>
     <height>45</height>
     <resize>2</resize>
@@ -504,7 +504,7 @@
     </macros>
     <file>instance.bob</file>
     <x>2100</x>
-    <y>165</y>
+    <y>885</y>
     <width>990</width>
     <height>45</height>
     <resize>2</resize>
@@ -519,7 +519,7 @@
     </macros>
     <file>instance.bob</file>
     <x>2100</x>
-    <y>240</y>
+    <y>960</y>
     <width>990</width>
     <height>45</height>
     <resize>2</resize>
@@ -579,7 +579,7 @@
     </macros>
     <file>instance.bob</file>
     <x>2100</x>
-    <y>285</y>
+    <y>1005</y>
     <width>990</width>
     <height>45</height>
     <resize>2</resize>
@@ -594,7 +594,7 @@
     </macros>
     <file>instance.bob</file>
     <x>2100</x>
-    <y>330</y>
+    <y>1050</y>
     <width>990</width>
     <height>45</height>
     <resize>2</resize>
@@ -849,7 +849,7 @@
     </macros>
     <file>instance.bob</file>
     <x>2100</x>
-    <y>375</y>
+    <y>1095</y>
     <width>990</width>
     <height>45</height>
     <resize>2</resize>
@@ -984,7 +984,7 @@
     </macros>
     <file>instance.bob</file>
     <x>2100</x>
-    <y>465</y>
+    <y>1185</y>
     <width>990</width>
     <height>45</height>
     <resize>2</resize>
@@ -999,7 +999,7 @@
     </macros>
     <file>instance.bob</file>
     <x>2100</x>
-    <y>555</y>
+    <y>1275</y>
     <width>990</width>
     <height>45</height>
     <resize>2</resize>
@@ -1014,7 +1014,7 @@
     </macros>
     <file>instance.bob</file>
     <x>2100</x>
-    <y>595</y>
+    <y>1315</y>
     <width>990</width>
     <height>45</height>
     <resize>2</resize>
@@ -1029,7 +1029,7 @@
     </macros>
     <file>instance.bob</file>
     <x>2100</x>
-    <y>510</y>
+    <y>1230</y>
     <width>990</width>
     <height>45</height>
     <resize>2</resize>
@@ -1218,7 +1218,7 @@
     </macros>
     <file>instance.bob</file>
     <x>2100</x>
-    <y>690</y>
+    <y>1410</y>
     <width>990</width>
     <height>45</height>
     <resize>2</resize>
@@ -1263,7 +1263,7 @@
     </macros>
     <file>instance.bob</file>
     <x>2100</x>
-    <y>750</y>
+    <y>1470</y>
     <width>990</width>
     <height>45</height>
     <resize>2</resize>
@@ -1497,7 +1497,7 @@
     </macros>
     <file>instance.bob</file>
     <x>2100</x>
-    <y>885</y>
+    <y>1605</y>
     <width>990</width>
     <height>45</height>
     <resize>2</resize>
@@ -1767,7 +1767,195 @@
     </macros>
     <file>instance.bob</file>
     <x>2100</x>
-    <y>975</y>
+    <y>1695</y>
+    <width>990</width>
+    <height>45</height>
+    <resize>2</resize>
+  </widget>
+  <widget type="embedded" version="2.0.0">
+    <name>Embedded Display_82</name>
+    <macros>
+      <EVR>Template</EVR>
+      <EVR_OPI>../99-Shared/evr-mtca-300u.bob</EVR_OPI>
+      <P>PBI-WS01:</P>
+      <R>Ctrl-EVR-101:</R>
+    </macros>
+    <file>instance.bob</file>
+    <x>2100</x>
+    <y>1805</y>
+    <width>990</width>
+    <height>45</height>
+    <resize>2</resize>
+  </widget>
+  <widget type="embedded" version="2.0.0">
+    <name>Embedded Display_88</name>
+    <macros>
+      <EVR>Template</EVR>
+      <EVR_OPI>../99-Shared/evr-mtca-300u.bob</EVR_OPI>
+      <P>Tgt-TWDS1000:</P>
+      <R>Ctrl-EVR-02:</R>
+    </macros>
+    <file>instance.bob</file>
+    <x>2100</x>
+    <y>1875</y>
+    <width>990</width>
+    <height>45</height>
+    <resize>2</resize>
+  </widget>
+  <widget type="embedded" version="2.0.0">
+    <name>Embedded Display_89</name>
+    <macros>
+      <EVR>Template</EVR>
+      <EVR_OPI>../99-Shared/evr-mtca-300u.bob</EVR_OPI>
+      <P>LAB-PBI:</P>
+      <R>RFS-EVR-101:</R>
+    </macros>
+    <file>instance.bob</file>
+    <x>2100</x>
+    <y>1965</y>
+    <width>990</width>
+    <height>45</height>
+    <resize>2</resize>
+  </widget>
+  <widget type="embedded" version="2.0.0">
+    <name>Embedded Display_90</name>
+    <macros>
+      <EVR>$(P) $(RFSTATION) LLRF</EVR>
+      <EVR_OPI>../99-Shared/evr-mtca-300u.bob</EVR_OPI>
+      <P>HBL-010RFC:</P>
+      <R>RFS-EVR-$(RFSTATION)01:</R>
+      <RFSTATION>1</RFSTATION>
+    </macros>
+    <file>instance.bob</file>
+    <x>2100</x>
+    <y>120</y>
+    <width>990</width>
+    <height>45</height>
+    <resize>2</resize>
+  </widget>
+  <widget type="embedded" version="2.0.0">
+    <name>Embedded Display_91</name>
+    <macros>
+      <EVR>$(P) $(RFSTATION) LLRF</EVR>
+      <EVR_OPI>../99-Shared/evr-mtca-300u.bob</EVR_OPI>
+      <P>HBL-010RFC:</P>
+      <R>RFS-EVR-$(RFSTATION)01:</R>
+      <RFSTATION>2</RFSTATION>
+    </macros>
+    <file>instance.bob</file>
+    <x>2100</x>
+    <y>165</y>
+    <width>990</width>
+    <height>45</height>
+    <resize>2</resize>
+  </widget>
+  <widget type="embedded" version="2.0.0">
+    <name>Embedded Display_92</name>
+    <macros>
+      <EVR>$(P) $(RFSTATION) LLRF</EVR>
+      <EVR_OPI>../99-Shared/evr-mtca-300u.bob</EVR_OPI>
+      <P>HBL-010RFC:</P>
+      <R>RFS-EVR-$(RFSTATION)01:</R>
+      <RFSTATION>3</RFSTATION>
+    </macros>
+    <file>instance.bob</file>
+    <x>2100</x>
+    <y>210</y>
+    <width>990</width>
+    <height>45</height>
+    <resize>2</resize>
+  </widget>
+  <widget type="embedded" version="2.0.0">
+    <name>Embedded Display_93</name>
+    <macros>
+      <EVR>$(P) $(RFSTATION) LLRF</EVR>
+      <EVR_OPI>../99-Shared/evr-mtca-300u.bob</EVR_OPI>
+      <P>HBL-010RFC:</P>
+      <R>RFS-EVR-$(RFSTATION)01:</R>
+      <RFSTATION>4</RFSTATION>
+    </macros>
+    <file>instance.bob</file>
+    <x>2100</x>
+    <y>255</y>
+    <width>990</width>
+    <height>45</height>
+    <resize>2</resize>
+  </widget>
+  <widget type="embedded" version="2.0.0">
+    <name>Embedded Display_94</name>
+    <macros>
+      <EVR>$(P) $(RFSTATION) LLRF</EVR>
+      <EVR_OPI>../99-Shared/evr-mtca-300u.bob</EVR_OPI>
+      <P>HBL-020RFC:</P>
+      <R>RFS-EVR-$(RFSTATION)01:</R>
+      <RFSTATION>1</RFSTATION>
+    </macros>
+    <file>instance.bob</file>
+    <x>2100</x>
+    <y>300</y>
+    <width>990</width>
+    <height>45</height>
+    <resize>2</resize>
+  </widget>
+  <widget type="embedded" version="2.0.0">
+    <name>Embedded Display_96</name>
+    <macros>
+      <EVR>$(P) $(RFSTATION) LLRF</EVR>
+      <EVR_OPI>../99-Shared/evr-mtca-300u.bob</EVR_OPI>
+      <P>HBL-020RFC:</P>
+      <R>RFS-EVR-$(RFSTATION)01:</R>
+      <RFSTATION>2</RFSTATION>
+    </macros>
+    <file>instance.bob</file>
+    <x>2100</x>
+    <y>345</y>
+    <width>990</width>
+    <height>45</height>
+    <resize>2</resize>
+  </widget>
+  <widget type="embedded" version="2.0.0">
+    <name>Embedded Display_97</name>
+    <macros>
+      <EVR>$(P) $(RFSTATION) LLRF</EVR>
+      <EVR_OPI>../99-Shared/evr-mtca-300u.bob</EVR_OPI>
+      <P>HBL-020RFC:</P>
+      <R>RFS-EVR-$(RFSTATION)01:</R>
+      <RFSTATION>3</RFSTATION>
+    </macros>
+    <file>instance.bob</file>
+    <x>2100</x>
+    <y>390</y>
+    <width>990</width>
+    <height>45</height>
+    <resize>2</resize>
+  </widget>
+  <widget type="embedded" version="2.0.0">
+    <name>Embedded Display_98</name>
+    <macros>
+      <EVR>$(P) $(RFSTATION) LLRF</EVR>
+      <EVR_OPI>../99-Shared/evr-mtca-300u.bob</EVR_OPI>
+      <P>HBL-020RFC:</P>
+      <R>RFS-EVR-$(RFSTATION)01:</R>
+      <RFSTATION>4</RFSTATION>
+    </macros>
+    <file>instance.bob</file>
+    <x>2100</x>
+    <y>435</y>
+    <width>990</width>
+    <height>45</height>
+    <resize>2</resize>
+  </widget>
+  <widget type="embedded" version="2.0.0">
+    <name>Embedded Display_95</name>
+    <macros>
+      <EVR>BPM 01</EVR>
+      <EVR_OPI>../99-Shared/evr-mtca-300u.bob</EVR_OPI>
+      <P>PBI-BPM01:</P>
+      <R>Ctrl-EVR-101:</R>
+    </macros>
+    <file>instance.bob</file>
+    <x>1050</x>
+    <y>1840</y>
     <width>990</width>
     <height>45</height>
     <resize>2</resize>
