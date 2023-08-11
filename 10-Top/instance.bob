@@ -1,4 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
+<!--Saved on 2023-08-11 13:19:40 by gabrielfedel-->
 <display version="2.0.0">
   <name>EVR Instance</name>
   <width>990</width>
@@ -128,7 +129,7 @@
       <name>Action Button ICS Server Room</name>
       <actions>
         <action type="open_display">
-          <file>$(EVR_OPI)</file>
+          <file>$(EVR_OPI=../99-Shared/evr-mtca-300u.bob)</file>
           <target>tab</target>
           <description>Open Display</description>
         </action>

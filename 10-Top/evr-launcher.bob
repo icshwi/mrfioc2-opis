@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<!--Saved on 2023-08-11 13:16:57 by gabrielfedel-->
+<!--Saved on 2023-08-11 13:21:53 by gabrielfedel-->
 <display version="2.0.0">
   <name>EVR IOC Operator Interface Launcher</name>
   <width>3130</width>
@@ -10,7 +10,7 @@
     <class>TITLE-BAR</class>
     <x use_class="true">0</x>
     <y use_class="true">0</y>
-    <width>3090</width>
+    <width>3130</width>
     <height use_class="true">50</height>
     <line_width use_class="true">0</line_width>
     <background_color use_class="true">
@@ -1754,7 +1754,7 @@
             <name>Embedded Display_106</name>
             <macros>
               <EVR>Template</EVR>
-              <EVR_OPI>../99-Shared/evr-mtca-300u.bob</EVR_OPI>
+              <EVR_OPI>../99-Shared/evr-pcie-300dc.bob</EVR_OPI>
               <P>PBI-DPL01:</P>
               <R>Ctrl-EVR-101:</R>
             </macros>
