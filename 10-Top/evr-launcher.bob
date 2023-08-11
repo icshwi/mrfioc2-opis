@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<!--Saved on 2023-08-11 13:21:53 by gabrielfedel-->
+<!--Saved on 2023-08-11 13:49:54 by gabrielfedel-->
 <display version="2.0.0">
   <name>EVR IOC Operator Interface Launcher</name>
   <width>3130</width>
@@ -2288,7 +2288,7 @@
             </macros>
             <file>instance.bob</file>
             <x>30</x>
-            <y>1065</y>
+            <y>580</y>
             <width>990</width>
             <height>45</height>
             <resize>2</resize>
