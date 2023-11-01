@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<!--Saved on 2023-08-11 13:49:54 by gabrielfedel-->
+<!--Saved on 2023-11-01 14:29:04 by gabrielfedel-->
 <display version="2.0.0">
   <name>EVR IOC Operator Interface Launcher</name>
   <width>3130</width>
@@ -1700,6 +1700,134 @@
             <height>45</height>
             <resize>2</resize>
           </widget>
+          <widget type="embedded" version="2.0.0">
+            <name>Embedded Display_95</name>
+            <macros>
+              <EVR>$(P) $(RFSTATION) LLRF</EVR>
+              <EVR_OPI>../99-Shared/evr-mtca-300u.bob</EVR_OPI>
+              <P>HBL-030RFC:</P>
+              <R>RFS-EVR-$(RFSTATION)01:</R>
+              <RFSTATION>1</RFSTATION>
+            </macros>
+            <file>instance.bob</file>
+            <x>2089</x>
+            <y>409</y>
+            <width>990</width>
+            <height>45</height>
+            <resize>2</resize>
+          </widget>
+          <widget type="embedded" version="2.0.0">
+            <name>Embedded Display_99</name>
+            <macros>
+              <EVR>$(P) $(RFSTATION) LLRF</EVR>
+              <EVR_OPI>../99-Shared/evr-mtca-300u.bob</EVR_OPI>
+              <P>HBL-030RFC:</P>
+              <R>RFS-EVR-$(RFSTATION)01:</R>
+              <RFSTATION>2</RFSTATION>
+            </macros>
+            <file>instance.bob</file>
+            <x>2089</x>
+            <y>449</y>
+            <width>990</width>
+            <height>45</height>
+            <resize>2</resize>
+          </widget>
+          <widget type="embedded" version="2.0.0">
+            <name>Embedded Display_100</name>
+            <macros>
+              <EVR>$(P) $(RFSTATION) LLRF</EVR>
+              <EVR_OPI>../99-Shared/evr-mtca-300u.bob</EVR_OPI>
+              <P>HBL-030RFC:</P>
+              <R>RFS-EVR-$(RFSTATION)01:</R>
+              <RFSTATION>3</RFSTATION>
+            </macros>
+            <file>instance.bob</file>
+            <x>2089</x>
+            <y>489</y>
+            <width>990</width>
+            <height>45</height>
+            <resize>2</resize>
+          </widget>
+          <widget type="embedded" version="2.0.0">
+            <name>Embedded Display_127</name>
+            <macros>
+              <EVR>$(P) $(RFSTATION) LLRF</EVR>
+              <EVR_OPI>../99-Shared/evr-mtca-300u.bob</EVR_OPI>
+              <P>HBL-030RFC:</P>
+              <R>RFS-EVR-$(RFSTATION)01:</R>
+              <RFSTATION>4</RFSTATION>
+            </macros>
+            <file>instance.bob</file>
+            <x>2089</x>
+            <y>529</y>
+            <width>990</width>
+            <height>45</height>
+            <resize>2</resize>
+          </widget>
+          <widget type="embedded" version="2.0.0">
+            <name>Embedded Display_128</name>
+            <macros>
+              <EVR>$(P) $(RFSTATION) LLRF</EVR>
+              <EVR_OPI>../99-Shared/evr-mtca-300u.bob</EVR_OPI>
+              <P>HBL-040RFC:</P>
+              <R>RFS-EVR-$(RFSTATION)01:</R>
+              <RFSTATION>1</RFSTATION>
+            </macros>
+            <file>instance.bob</file>
+            <x>2089</x>
+            <y>569</y>
+            <width>990</width>
+            <height>45</height>
+            <resize>2</resize>
+          </widget>
+          <widget type="embedded" version="2.0.0">
+            <name>Embedded Display_129</name>
+            <macros>
+              <EVR>$(P) $(RFSTATION) LLRF</EVR>
+              <EVR_OPI>../99-Shared/evr-mtca-300u.bob</EVR_OPI>
+              <P>HBL-040RFC:</P>
+              <R>RFS-EVR-$(RFSTATION)01:</R>
+              <RFSTATION>2</RFSTATION>
+            </macros>
+            <file>instance.bob</file>
+            <x>2089</x>
+            <y>609</y>
+            <width>990</width>
+            <height>45</height>
+            <resize>2</resize>
+          </widget>
+          <widget type="embedded" version="2.0.0">
+            <name>Embedded Display_130</name>
+            <macros>
+              <EVR>$(P) $(RFSTATION) LLRF</EVR>
+              <EVR_OPI>../99-Shared/evr-mtca-300u.bob</EVR_OPI>
+              <P>HBL-040RFC:</P>
+              <R>RFS-EVR-$(RFSTATION)01:</R>
+              <RFSTATION>3</RFSTATION>
+            </macros>
+            <file>instance.bob</file>
+            <x>2089</x>
+            <y>649</y>
+            <width>990</width>
+            <height>45</height>
+            <resize>2</resize>
+          </widget>
+          <widget type="embedded" version="2.0.0">
+            <name>Embedded Display_131</name>
+            <macros>
+              <EVR>$(P) $(RFSTATION) LLRF</EVR>
+              <EVR_OPI>../99-Shared/evr-mtca-300u.bob</EVR_OPI>
+              <P>HBL-040RFC:</P>
+              <R>RFS-EVR-$(RFSTATION)01:</R>
+              <RFSTATION>4</RFSTATION>
+            </macros>
+            <file>instance.bob</file>
+            <x>2089</x>
+            <y>689</y>
+            <width>990</width>
+            <height>45</height>
+            <resize>2</resize>
+          </widget>
         </children>
       </tab>
       <tab>
@@ -1924,11 +2052,56 @@
             <height>45</height>
             <resize>2</resize>
           </widget>
+          <widget type="embedded" version="2.0.0">
+            <name>Embedded Display_125</name>
+            <macros>
+              <EVR>Template</EVR>
+              <EVR_OPI>../99-Shared/evr-mtca-300u.bob</EVR_OPI>
+              <P>PBI-FC01:</P>
+              <R>Ctrl-EVR-101:</R>
+            </macros>
+            <file>instance.bob</file>
+            <x>9</x>
+            <y>299</y>
+            <width>990</width>
+            <height>45</height>
+            <resize>2</resize>
+          </widget>
         </children>
       </tab>
       <tab>
         <name>FBIS</name>
         <children>
+          <widget type="embedded" version="2.0.0">
+            <name>Embedded Display_122</name>
+            <macros>
+              <EVR>FBIS-DLN01</EVR>
+              <EVR_OPI>../99-Shared/evr-mtca-300u.bob</EVR_OPI>
+              <P>FBIS-DLN01:</P>
+              <R>Ctrl-EVR-01:</R>
+            </macros>
+            <file>instance.bob</file>
+            <x>39</x>
+            <y>49</y>
+            <width>990</width>
+            <height>45</height>
+            <resize>2</resize>
+          </widget>
+          <widget type="embedded" version="2.0.0">
+            <name>Embedded Display_123</name>
+            <macros>
+              <EVR>FBIS-DLN02</EVR>
+              <EVR_OPI>../99-Shared/evr-mtca-300u.bob</EVR_OPI>
+              <P>FBIS-DLN02:</P>
+              <R>Ctrl-EVR-02:</R>
+            </macros>
+            <file>instance.bob</file>
+            <x>39</x>
+            <y>89</y>
+            <width>990</width>
+            <height>45</height>
+            <resize>2</resize>
+          </widget>
         </children>
       </tab>
       <tab>
@@ -2436,6 +2609,81 @@
             <horizontal_alignment>1</horizontal_alignment>
             <vertical_alignment>1</vertical_alignment>
             <wrap_words>false</wrap_words>
+          </widget>
+          <widget type="embedded" version="2.0.0">
+            <name>Embedded Display_124</name>
+            <macros>
+              <EVR>Template</EVR>
+              <EVR_OPI>../99-Shared/evr-mtca-300u.bob</EVR_OPI>
+              <P>LAB-010RFC:</P>
+              <R>RFS-EVR-102:</R>
+            </macros>
+            <file>instance.bob</file>
+            <x>29</x>
+            <y>619</y>
+            <width>990</width>
+            <height>45</height>
+            <resize>2</resize>
+          </widget>
+          <widget type="embedded" version="2.0.0">
+            <name>Embedded Display_126</name>
+            <macros>
+              <EVR>Template</EVR>
+              <EVR_OPI>../99-Shared/evr-mtca-300u.bob</EVR_OPI>
+              <P>LAB:</P>
+              <R>APTMTEST::</R>
+            </macros>
+            <file>instance.bob</file>
+            <x>29</x>
+            <y>659</y>
+            <width>990</width>
+            <height>45</height>
+            <resize>2</resize>
+          </widget>
+          <widget type="embedded" version="2.0.0">
+            <name>Embedded Display_132</name>
+            <macros>
+              <EVR>Template</EVR>
+              <EVR_OPI>../99-Shared/evr-mtca-300u.bob</EVR_OPI>
+              <P>LabS-ICS:</P>
+              <R>Ctrl-EVR-142:</R>
+            </macros>
+            <file>instance.bob</file>
+            <x>69</x>
+            <y>809</y>
+            <width>990</width>
+            <height>45</height>
+            <resize>2</resize>
+          </widget>
+          <widget type="embedded" version="2.0.0">
+            <name>Embedded Display_133</name>
+            <macros>
+              <EVR>Template</EVR>
+              <EVR_OPI>../99-Shared/evr-mtca-300u.bob</EVR_OPI>
+              <P>LAB-ICS:</P>
+              <R>RFS-EVR-101:</R>
+            </macros>
+            <file>instance.bob</file>
+            <x>29</x>
+            <y>729</y>
+            <width>990</width>
+            <height>45</height>
+            <resize>2</resize>
+          </widget>
+          <widget type="embedded" version="2.0.0">
+            <name>Embedded Display_134</name>
+            <macros>
+              <EVR>Template</EVR>
+              <EVR_OPI>../99-Shared/evr-mtca-300u.bob</EVR_OPI>
+              <P>ISrc-TimCon:</P>
+              <R>Ctrl-EVR-101:</R>
+            </macros>
+            <file>instance.bob</file>
+            <x>49</x>
+            <y>909</y>
+            <width>990</width>
+            <height>45</height>
+            <resize>2</resize>
           </widget>
         </children>
       </tab>
