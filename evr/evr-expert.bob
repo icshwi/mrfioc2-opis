@@ -189,7 +189,7 @@
     </widget>
     <widget type="textentry" version="3.0.0">
       <name>Text Input</name>
-      <pv_name>$(P)$(R)Link-Clk-SP</pv_name>
+      <pv_name>$(P)$(R)LinkClk-SP</pv_name>
       <x>110</x>
       <y>146</y>
       <width>150</width>
@@ -209,7 +209,7 @@
     </widget>
     <widget type="textupdate" version="2.0.0">
       <name>Text Update</name>
-      <pv_name>$(P)$(R)Link-Clk-I</pv_name>
+      <pv_name>$(P)$(R)LinkClk-I</pv_name>
       <x>110</x>
       <y>176</y>
       <width>150</width>
@@ -545,7 +545,7 @@
     </widget>
     <widget type="textupdate" version="2.0.0">
       <name>Text Update_1</name>
-      <pv_name>$(P)$(R)SFP-Pwr-RX-I</pv_name>
+      <pv_name>$(P)$(R)SFPPwrRX-I</pv_name>
       <x>155</x>
       <y>55</y>
       <width>130</width>
@@ -558,7 +558,7 @@
     </widget>
     <widget type="textupdate" version="2.0.0">
       <name>Text Update_1</name>
-      <pv_name>$(P)$(R)SFP-Pwr-TX-I</pv_name>
+      <pv_name>$(P)$(R)SFPPwrTX-I</pv_name>
       <x>155</x>
       <y>95</y>
       <width>130</width>
@@ -571,7 +571,7 @@
     </widget>
     <widget type="textupdate" version="2.0.0">
       <name>Text Update_2</name>
-      <pv_name>$(P)$(R)SFP-T-I</pv_name>
+      <pv_name>$(P)$(R)SFPT-I</pv_name>
       <x>155</x>
       <y>135</y>
       <width>130</width>
@@ -584,7 +584,7 @@
     </widget>
     <widget type="textupdate" version="2.0.0">
       <name>Text Update_3</name>
-      <pv_name>$(P)$(R)SFP-Speed-Link-I</pv_name>
+      <pv_name>$(P)$(R)SFPSpeedLink-I</pv_name>
       <x>155</x>
       <y>175</y>
       <width>130</width>
@@ -597,7 +597,7 @@
     </widget>
     <widget type="textupdate" version="2.0.0">
       <name>Text Update_4</name>
-      <pv_name>$(P)$(R)SFP-Vendor-I</pv_name>
+      <pv_name>$(P)$(R)SFPVendor-I</pv_name>
       <x>155</x>
       <y>215</y>
       <width>130</width>
@@ -610,7 +610,7 @@
     </widget>
     <widget type="textupdate" version="2.0.0">
       <name>Text Update_5</name>
-      <pv_name>$(P)$(R)SFP-Part-I</pv_name>
+      <pv_name>$(P)$(R)SFPPart-I</pv_name>
       <x>155</x>
       <y>255</y>
       <width>130</width>
@@ -623,7 +623,7 @@
     </widget>
     <widget type="textupdate" version="2.0.0">
       <name>Text Update_4</name>
-      <pv_name>$(P)$(R)SFP-Serial-I</pv_name>
+      <pv_name>$(P)$(R)SFPSerial-I</pv_name>
       <x>155</x>
       <y>295</y>
       <width>130</width>
@@ -636,7 +636,7 @@
     </widget>
     <widget type="textupdate" version="2.0.0">
       <name>Text Update_4</name>
-      <pv_name>$(P)$(R)SFP-Date-Manu-I</pv_name>
+      <pv_name>$(P)$(R)SFPDateManu-I</pv_name>
       <x>155</x>
       <y>335</y>
       <width>130</width>
@@ -1117,7 +1117,7 @@
     </widget>
     <widget type="textentry" version="3.0.0">
       <name>Text Input</name>
-      <pv_name>$(P)$(R)Evt-Blink0-SP</pv_name>
+      <pv_name>$(P)$(R)EvtBlink0-SP</pv_name>
       <x>95</x>
       <y>52</y>
       <width>70</width>
@@ -1131,7 +1131,7 @@
     </widget>
     <widget type="textentry" version="3.0.0">
       <name>Text Input</name>
-      <pv_name>$(P)$(R)Evt-Blink1-SP</pv_name>
+      <pv_name>$(P)$(R)EvtBlink1-SP</pv_name>
       <x>175</x>
       <y>52</y>
       <width>70</width>
@@ -1145,7 +1145,7 @@
     </widget>
     <widget type="textentry" version="3.0.0">
       <name>Text Input</name>
-      <pv_name>$(P)$(R)Evt-ResetPS-SP</pv_name>
+      <pv_name>$(P)$(R)EvtResetPS-SP</pv_name>
       <x>95</x>
       <y>90</y>
       <width>70</width>
@@ -1382,7 +1382,7 @@
     </widget>
     <widget type="combo" version="2.0.0">
       <name>Menu Button</name>
-      <pv_name>$(P)$(R)DC-Ena-Sel</pv_name>
+      <pv_name>$(P)$(R)DCEna-Sel</pv_name>
       <x>130</x>
       <y>50</y>
       <width>120</width>
@@ -1395,7 +1395,7 @@
     </widget>
     <widget type="textentry" version="3.0.0">
       <name>Text Input</name>
-      <pv_name>$(P)$(R)DC-Tgt-SP</pv_name>
+      <pv_name>$(P)$(R)DCTgt-SP</pv_name>
       <x>130</x>
       <y>100</y>
       <width>120</width>
@@ -1409,7 +1409,7 @@
     </widget>
     <widget type="textupdate" version="2.0.0">
       <name>Text Update_1</name>
-      <pv_name>$(P)$(R)DC-Msrd-I</pv_name>
+      <pv_name>$(P)$(R)DCMsrd-I</pv_name>
       <x>130</x>
       <y>195</y>
       <width>120</width>
@@ -1422,7 +1422,7 @@
     </widget>
     <widget type="textupdate" version="2.0.0">
       <name>Text Update_1</name>
-      <pv_name>$(P)$(R)DC-Corr-I</pv_name>
+      <pv_name>$(P)$(R)DCCorr-I</pv_name>
       <x>130</x>
       <y>235</y>
       <width>120</width>
@@ -1435,7 +1435,7 @@
     </widget>
     <widget type="textupdate" version="2.0.0">
       <name>Text Update_1</name>
-      <pv_name>$(P)$(R)DC-LckTrk-Sts</pv_name>
+      <pv_name>$(P)$(R)DCLckTrk-Sts</pv_name>
       <x>130</x>
       <y>275</y>
       <width>120</width>
@@ -1448,7 +1448,7 @@
     </widget>
     <widget type="textupdate" version="2.0.0">
       <name>Text Update_1</name>
-      <pv_name>$(P)$(R)DC-LckDat-Sts</pv_name>
+      <pv_name>$(P)$(R)DCLckDat-Sts</pv_name>
       <x>130</x>
       <y>315</y>
       <width>120</width>
@@ -1461,7 +1461,7 @@
     </widget>
     <widget type="textupdate" version="2.0.0">
       <name>Text Update_1</name>
-      <pv_name>$(P)$(R)DC-Lck-Sts</pv_name>
+      <pv_name>$(P)$(R)DCLck-Sts</pv_name>
       <x>130</x>
       <y>154</y>
       <width>120</width>
@@ -1474,7 +1474,7 @@
     </widget>
     <widget type="textupdate" version="2.0.0">
       <name>Text Update_1</name>
-      <pv_name>$(P)$(R)DC-ID-I</pv_name>
+      <pv_name>$(P)$(R)DCID-I</pv_name>
       <x>130</x>
       <y>355</y>
       <width>120</width>
@@ -1679,7 +1679,7 @@
           <name>Sequencer 0</name>
           <file>_sequencer.bob</file>
           <macros>
-            <SS>SoftSeq-0</SS>
+            <SS>SoftSeq0</SS>
           </macros>
           <group_name></group_name>
         </tab>
@@ -1687,7 +1687,7 @@
           <name>Sequencer 1</name>
           <file>_sequencer.bob</file>
           <macros>
-            <SS>SoftSeq-1</SS>
+            <SS>SoftSeq1</SS>
           </macros>
           <group_name></group_name>
         </tab>
@@ -1695,7 +1695,7 @@
           <name>Sequencer 2</name>
           <file>_sequencer.bob</file>
           <macros>
-            <SS>SoftSeq-2</SS>
+            <SS>SoftSeq2</SS>
           </macros>
           <group_name></group_name>
         </tab>
@@ -1970,7 +1970,7 @@
     </widget>
     <widget type="textupdate" version="2.0.0">
       <name>Text Update_11</name>
-      <pv_name>$(P)$(R)Time-Valid-Sts</pv_name>
+      <pv_name>$(P)$(R)TimeValid-Sts</pv_name>
       <x>120</x>
       <y>190</y>
       <width>128</width>
@@ -1983,7 +1983,7 @@
     </widget>
     <widget type="textupdate" version="2.0.0">
       <name>Text Update_9</name>
-      <pv_name>$(P)$(R)Cnt-RxErr-I</pv_name>
+      <pv_name>$(P)$(R)CntRxErr-I</pv_name>
       <x>120</x>
       <y>240</y>
       <width>128</width>
@@ -1996,7 +1996,7 @@
     </widget>
     <widget type="textupdate" version="2.0.0">
       <name>Text Update_10</name>
-      <pv_name>$(P)$(R)Cnt-LinkTimo-I</pv_name>
+      <pv_name>$(P)$(R)CntLinkTimo-I</pv_name>
       <x>120</x>
       <y>280</y>
       <width>128</width>

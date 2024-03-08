@@ -1,4 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
+<!--Saved on 2024-02-08 16:24:10 by gabrielfedel-->
 <display version="2.0.0">
   <name>EVR Output 300dc</name>
   <width>745</width>
@@ -74,7 +75,7 @@ elif pv0 == 'Pulser 9':
 	widget.setPropertyValue('background_color', color9)
 else:
 	widget.setPropertyValue('background_color', color_bg)]]></text>
-        <pv_name>$(P)$(R)Out$(O)-Src-RB</pv_name>
+        <pv_name>$(P)$(R)Out$(O)Src-RB</pv_name>
       </script>
     </scripts>
   </widget>
@@ -171,14 +172,14 @@ else:
 	widget.setPropertyValue('line_color', colorCurrent)
 	widget.setPropertyValue('line_width', 0)
 ]]></text>
-        <pv_name>$(P)$(R)Out$(O)-Src-RB</pv_name>
+        <pv_name>$(P)$(R)Out$(O)Src-RB</pv_name>
       </script>
     </scripts>
   </widget>
   <widget type="combo" version="2.0.0">
     <name>Menu Button</name>
-    <pv_name>$(P)$(R)Out$(O)-Src-Pulse-SP</pv_name>
-    <x>230</x>
+    <pv_name>$(P)$(R)Out$(O)SrcPulse-SP</pv_name>
+    <x>240</x>
     <y>10</y>
     <width>90</width>
     <height>20</height>
@@ -214,17 +215,17 @@ if (pv0 == "Pulser 0") or (pv0 == "Pulser 1") or (pv0 == "Pulser 2") or (pv0 == 
 else:
     widget.setPropertyValue('background_color', colorCurrent)
 ]]></text>
-        <pv_name>$(P)$(R)Out$(O)-Src-RB</pv_name>
+        <pv_name>$(P)$(R)Out$(O)Src-RB</pv_name>
       </script>
     </scripts>
     <border_alarm_sensitive>false</border_alarm_sensitive>
   </widget>
   <widget type="textupdate" version="2.0.0">
     <name>Text Update_3</name>
-    <pv_name>$(P)$(R)Out$(O)-Src-SP.DESC</pv_name>
+    <pv_name>$(P)$(R)Out$(O)Src-SP.DESC</pv_name>
     <x>10</x>
     <y>10</y>
-    <width>65</width>
+    <width>70</width>
     <font>
       <font family="Source Sans Pro" style="BOLD" size="14.0">
       </font>
@@ -242,8 +243,8 @@ else:
   </widget>
   <widget type="combo" version="2.0.0">
     <name>Menu Button_3</name>
-    <pv_name>$(P)$(R)Out$(O)-Src-DBus-SP</pv_name>
-    <x>440</x>
+    <pv_name>$(P)$(R)Out$(O)SrcDBus-SP</pv_name>
+    <x>450</x>
     <y>10</y>
     <width>80</width>
     <height>20</height>
@@ -278,15 +279,15 @@ if (pv0 == 'DBus 0') or (pv0 == 'DBus 1') or (pv0 == 'DBus 2') or (pv0 == 'DBus 
 	widget.setPropertyValue('background_color', colorVal0)
 else:
 	widget.setPropertyValue('background_color', colorCurrent)]]></text>
-        <pv_name>$(P)$(R)Out$(O)-Src-RB</pv_name>
+        <pv_name>$(P)$(R)Out$(O)Src-RB</pv_name>
       </script>
     </scripts>
     <border_alarm_sensitive>false</border_alarm_sensitive>
   </widget>
   <widget type="combo" version="2.0.0">
     <name>Menu Button_4</name>
-    <pv_name>$(P)$(R)Out$(O)-Src-Scale-SP</pv_name>
-    <x>330</x>
+    <pv_name>$(P)$(R)Out$(O)SrcScale-SP</pv_name>
+    <x>340</x>
     <y>10</y>
     <height>20</height>
     <font>
@@ -321,15 +322,15 @@ if (pv0 == 'Prescaler 0') or (pv0 == 'Prescaler 1') or (pv0 == 'Prescaler 2') or
 else:
 	widget.setPropertyValue('background_color', colorCurrent)
 ]]></text>
-        <pv_name>$(P)$(R)Out$(O)-Src-RB</pv_name>
+        <pv_name>$(P)$(R)Out$(O)Src-RB</pv_name>
       </script>
     </scripts>
     <border_alarm_sensitive>false</border_alarm_sensitive>
   </widget>
   <widget type="textentry" version="3.0.0">
     <name>Text Input_6</name>
-    <pv_name>$(P)$(R)Out$(O)-Label-I</pv_name>
-    <x>90</x>
+    <pv_name>$(P)$(R)Out$(O)Label-I</pv_name>
+    <x>100</x>
     <y>10</y>
     <width>120</width>
     <font>
@@ -347,7 +348,7 @@ else:
   </widget>
   <widget type="textupdate" version="2.0.0">
     <name>Text Update_1</name>
-    <pv_name>$(P)$(R)Out$(O)-Src-RB</pv_name>
+    <pv_name>$(P)$(R)Out$(O)Src-RB</pv_name>
     <x>655</x>
     <y>10</y>
     <width>80</width>
@@ -371,9 +372,9 @@ else:
         <description>Write PV</description>
       </action>
     </actions>
-    <pv_name>$(P)$(R)Out$(O)-Src-Scale-SP</pv_name>
+    <pv_name>$(P)$(R)Out$(O)SrcScale-SP</pv_name>
     <text>High</text>
-    <x>530</x>
+    <x>540</x>
     <y>10</y>
     <width>35</width>
     <height>20</height>
@@ -392,9 +393,9 @@ else:
         <description>Write PV</description>
       </action>
     </actions>
-    <pv_name>$(P)$(R)Out$(O)-Src-Scale-SP</pv_name>
+    <pv_name>$(P)$(R)Out$(O)SrcScale-SP</pv_name>
     <text>Low</text>
-    <x>565</x>
+    <x>575</x>
     <y>10</y>
     <width>35</width>
     <height>20</height>
@@ -413,9 +414,9 @@ else:
         <description>Write PV</description>
       </action>
     </actions>
-    <pv_name>$(P)$(R)Out$(O)-Src-Scale-SP</pv_name>
+    <pv_name>$(P)$(R)Out$(O)SrcScale-SP</pv_name>
     <text>Tri.</text>
-    <x>600</x>
+    <x>610</x>
     <y>10</y>
     <width>35</width>
     <height>20</height>

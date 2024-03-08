@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<!--Saved on 2024-03-08 13:19:29 by gabrielfedel-->
+<!--Saved on 2024-03-08 14:51:51 by gabrielfedel-->
 <display version="2.0.0">
   <name>MRF PCIe-EVR-300DC - $(P)$(R)</name>
   <width>1671</width>
@@ -14,88 +14,6 @@
       <color name="PRIMARY-HEADER-BACKGROUND" red="151" green="188" blue="202">
       </color>
     </background_color>
-  </widget>
-  <widget type="group" version="3.0.0">
-    <name>Delay Generators (Pulsers)</name>
-    <x>20</x>
-    <y>280</y>
-    <width>806</width>
-    <height>670</height>
-    <style>3</style>
-    <font>
-      <font family="Source Sans Pro" style="BOLD_ITALIC" size="16.0">
-      </font>
-    </font>
-    <foreground_color>
-      <color name="PRIMARY-DARK" red="31" green="83" blue="102">
-      </color>
-    </foreground_color>
-    <line_color>
-      <color name="PRIMARY-DARK" red="31" green="83" blue="102">
-      </color>
-    </line_color>
-    <widget type="rectangle" version="2.0.0">
-      <name>Group</name>
-      <width>806</width>
-      <height>670</height>
-      <line_width>0</line_width>
-      <line_color>
-        <color name="BLACK-BORDER" red="121" green="121" blue="121">
-        </color>
-      </line_color>
-      <background_color>
-        <color name="GROUP-BACKGROUND" red="200" green="205" blue="201">
-        </color>
-      </background_color>
-      <corner_width>5</corner_width>
-      <corner_height>5</corner_height>
-    </widget>
-    <widget type="label" version="2.0.0">
-      <name>Title</name>
-      <class>HEADER3</class>
-      <text>Delay Generators (Pulsers)</text>
-      <width>806</width>
-      <height>40</height>
-      <font use_class="true">
-        <font name="Header 3" family="Source Sans Pro" style="BOLD_ITALIC" size="18.0">
-        </font>
-      </font>
-      <foreground_color use_class="true">
-        <color name="Text" red="25" green="25" blue="25">
-        </color>
-      </foreground_color>
-      <horizontal_alignment>1</horizontal_alignment>
-      <vertical_alignment>1</vertical_alignment>
-    </widget>
-    <widget type="navtabs" version="2.0.0">
-      <name>Navigation Tabs_2</name>
-      <tabs>
-        <tab>
-          <name>Pulser 0..7</name>
-          <file>_pulsers_0_7.bob</file>
-          <macros>
-          </macros>
-          <group_name></group_name>
-        </tab>
-        <tab>
-          <name>Pulser 8..15</name>
-          <file>_pulsers_8_15.bob</file>
-          <macros>
-          </macros>
-          <group_name></group_name>
-        </tab>
-      </tabs>
-      <x>20</x>
-      <y>40</y>
-      <width>770</width>
-      <height>620</height>
-      <direction>0</direction>
-      <tab_height>25</tab_height>
-      <font>
-        <font family="Source Sans Pro Semibold" style="REGULAR" size="14.0">
-        </font>
-      </font>
-    </widget>
   </widget>
   <widget type="group" version="3.0.0">
     <name>Backplane Outputs</name>
@@ -152,28 +70,28 @@
           <name>Physical Outputs</name>
           <file>_fpoutputs300dc.bob</file>
           <macros>
-            <O0>-RB00</O0>
-            <O1>-RB01</O1>
-            <O10>-RB10</O10>
-            <O11>-RB11</O11>
-            <O12>-RB12</O12>
-            <O13>-RB13</O13>
-            <O14>-RB14</O14>
-            <O2>-RB02</O2>
-            <O3>-RB03</O3>
-            <O4>-RB04</O4>
-            <O5>-RB05</O5>
-            <O6>-RB06</O6>
-            <O7>-RB07</O7>
-            <O8>-RB08</O8>
-            <O9>-RB09</O9>
-            <O15>-RB15</O15>
+            <O0>FPUV0</O0>
+            <O1>FPUV1</O1>
+            <O10>FPUV10</O10>
+            <O11>FPUV11</O11>
+            <O12>FPUV12</O12>
+            <O13>FPUV13</O13>
+            <O14>FPUV14</O14>
+            <O2>FPUV2</O2>
+            <O3>FPUV3</O3>
+            <O4>FPUV4</O4>
+            <O5>FPUV5</O5>
+            <O6>FPUV6</O6>
+            <O7>FPUV7</O7>
+            <O8>FPUV8</O8>
+            <O9>FPUV9</O9>
+            <O15>FPUV15</O15>
           </macros>
           <group_name></group_name>
         </tab>
         <tab>
           <name>Physical Inputs</name>
-          <file>_fpintputs300dc.bob</file>
+          <file>_fpinputs300dc.bob</file>
           <macros>
           </macros>
           <group_name></group_name>
@@ -279,7 +197,7 @@
     </widget>
     <widget type="textupdate" version="2.0.0">
       <name>Text Update_21</name>
-      <pv_name>$(P)$(R)PS-2-Rate-I</pv_name>
+      <pv_name>$(P)$(R)PS2Rate-I</pv_name>
       <x>164</x>
       <y>154</y>
       <width>90</width>
@@ -296,7 +214,7 @@
     </widget>
     <widget type="textupdate" version="2.0.0">
       <name>Text Update_22</name>
-      <pv_name>$(P)$(R)PS-1-Rate-I</pv_name>
+      <pv_name>$(P)$(R)PS1Rate-I</pv_name>
       <x>164</x>
       <y>120</y>
       <width>90</width>
@@ -313,7 +231,7 @@
     </widget>
     <widget type="textupdate" version="2.0.0">
       <name>Text Update_23</name>
-      <pv_name>$(P)$(R)PS-0-Rate-I</pv_name>
+      <pv_name>$(P)$(R)PS0Rate-I</pv_name>
       <x>164</x>
       <y>86</y>
       <width>90</width>
@@ -330,7 +248,7 @@
     </widget>
     <widget type="textentry" version="3.0.0">
       <name>Text Input_4</name>
-      <pv_name>$(P)$(R)PS-0-Div-SP</pv_name>
+      <pv_name>$(P)$(R)PS0Div-SP</pv_name>
       <x>58</x>
       <y>86</y>
       <width>78</width>
@@ -348,7 +266,7 @@
     </widget>
     <widget type="textentry" version="3.0.0">
       <name>Text Input_5</name>
-      <pv_name>$(P)$(R)PS-1-Div-SP</pv_name>
+      <pv_name>$(P)$(R)PS1Div-SP</pv_name>
       <x>58</x>
       <y>120</y>
       <width>78</width>
@@ -366,7 +284,7 @@
     </widget>
     <widget type="textentry" version="3.0.0">
       <name>Text Input_6</name>
-      <pv_name>$(P)$(R)PS-2-Div-SP</pv_name>
+      <pv_name>$(P)$(R)PS2Div-SP</pv_name>
       <x>58</x>
       <y>154</y>
       <width>78</width>
@@ -882,14 +800,14 @@
     </widget>
     <widget type="led" version="2.0.0">
       <name>LED_7</name>
-      <pv_name>$(P)$(R)SoftSeq-0-Enable-RB</pv_name>
+      <pv_name>$(P)$(R)SoftSeq0Enable-RB</pv_name>
       <x>107</x>
       <y>84</y>
       <square>true</square>
     </widget>
     <widget type="led" version="2.0.0">
       <name>LED_8</name>
-      <pv_name>$(P)$(R)SoftSeq-0-Load-RB</pv_name>
+      <pv_name>$(P)$(R)SoftSeq0Load-RB</pv_name>
       <x>50</x>
       <y>84</y>
       <square>true</square>
@@ -1106,7 +1024,7 @@
     </widget>
     <widget type="textupdate" version="2.0.0">
       <name>Text Update_11</name>
-      <pv_name>$(P)$(R)Link-Clk-I</pv_name>
+      <pv_name>$(P)$(R)LinkClk-I</pv_name>
       <x>24</x>
       <y>101</y>
       <width>280</width>
@@ -1299,7 +1217,7 @@
     </widget>
     <widget type="textupdate" version="2.0.0">
       <name>Text Update_6</name>
-      <pv_name>$(P)$(R)Time-Valid-Sts</pv_name>
+      <pv_name>$(P)$(R)TimeValid-Sts</pv_name>
       <x>83</x>
       <y>152</y>
       <width>65</width>
@@ -1334,7 +1252,7 @@
     </widget>
     <widget type="textupdate" version="2.0.0">
       <name>Text Update_17</name>
-      <pv_name>$(P)$(R)Cnt-RxErr-I</pv_name>
+      <pv_name>$(P)$(R)CntRxErr-I</pv_name>
       <x>275</x>
       <y>152</y>
       <width>65</width>
@@ -1350,7 +1268,7 @@
     </widget>
     <widget type="textupdate" version="2.0.0">
       <name>Text Update_18</name>
-      <pv_name>$(P)$(R)Cnt-LinkTimo-I</pv_name>
+      <pv_name>$(P)$(R)CntLinkTimo-I</pv_name>
       <x>275</x>
       <y>50</y>
       <width>65</width>
@@ -1385,7 +1303,7 @@
     </widget>
     <widget type="textupdate" version="2.0.0">
       <name>Text Update_19</name>
-      <pv_name>$(P)$(R)Cnt-HwOflw-I</pv_name>
+      <pv_name>$(P)$(R)CntHwOflw-I</pv_name>
       <x>275</x>
       <y>84</y>
       <width>65</width>
@@ -1401,7 +1319,7 @@
     </widget>
     <widget type="textupdate" version="2.0.0">
       <name>Text Update_20</name>
-      <pv_name>$(P)$(R)Cnt-SwOflw-I</pv_name>
+      <pv_name>$(P)$(R)CntSwOflw-I</pv_name>
       <x>275</x>
       <y>118</y>
       <width>65</width>
@@ -1460,5 +1378,87 @@
     <y>1200</y>
     <width>1</width>
     <height>1</height>
+  </widget>
+  <widget type="group" version="3.0.0">
+    <name>Delay Generators (Pulsers)_1</name>
+    <x>20</x>
+    <y>280</y>
+    <width>806</width>
+    <height>670</height>
+    <style>3</style>
+    <font>
+      <font family="Source Sans Pro" style="BOLD_ITALIC" size="16.0">
+      </font>
+    </font>
+    <foreground_color>
+      <color name="PRIMARY-DARK" red="31" green="83" blue="102">
+      </color>
+    </foreground_color>
+    <line_color>
+      <color name="PRIMARY-DARK" red="31" green="83" blue="102">
+      </color>
+    </line_color>
+    <widget type="rectangle" version="2.0.0">
+      <name>Group</name>
+      <width>806</width>
+      <height>670</height>
+      <line_width>0</line_width>
+      <line_color>
+        <color name="BLACK-BORDER" red="121" green="121" blue="121">
+        </color>
+      </line_color>
+      <background_color>
+        <color name="GROUP-BACKGROUND" red="200" green="205" blue="201">
+        </color>
+      </background_color>
+      <corner_width>5</corner_width>
+      <corner_height>5</corner_height>
+    </widget>
+    <widget type="label" version="2.0.0">
+      <name>Title</name>
+      <class>HEADER3</class>
+      <text>Delay Generators (Pulsers)</text>
+      <width>806</width>
+      <height>40</height>
+      <font use_class="true">
+        <font name="Header 3" family="Source Sans Pro" style="BOLD_ITALIC" size="18.0">
+        </font>
+      </font>
+      <foreground_color use_class="true">
+        <color name="Text" red="25" green="25" blue="25">
+        </color>
+      </foreground_color>
+      <horizontal_alignment>1</horizontal_alignment>
+      <vertical_alignment>1</vertical_alignment>
+    </widget>
+    <widget type="navtabs" version="2.0.0">
+      <name>Navigation Tabs_2</name>
+      <tabs>
+        <tab>
+          <name>Pulser 0..7</name>
+          <file>_pulsers_0_7.bob</file>
+          <macros>
+          </macros>
+          <group_name></group_name>
+        </tab>
+        <tab>
+          <name>Pulser 8..15</name>
+          <file>_pulsers_8_15.bob</file>
+          <macros>
+          </macros>
+          <group_name></group_name>
+        </tab>
+      </tabs>
+      <x>20</x>
+      <y>40</y>
+      <width>770</width>
+      <height>620</height>
+      <direction>0</direction>
+      <tab_height>25</tab_height>
+      <font>
+        <font family="Source Sans Pro Semibold" style="REGULAR" size="14.0">
+        </font>
+      </font>
+    </widget>
   </widget>
 </display>

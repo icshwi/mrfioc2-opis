@@ -11,7 +11,7 @@
   <widget type="embedded" version="2.0.0">
     <name>Embedded Display_0</name>
     <macros>
-      <Q>UnivIn-0</Q>
+      <Q>InFPUV0</Q>
     </macros>
     <file>_evrinput.bob</file>
     <y>65</y>
@@ -26,7 +26,7 @@
   <widget type="embedded" version="2.0.0">
     <name>Embedded Display_1</name>
     <macros>
-      <Q>UnivIn-1</Q>
+      <Q>InFPUV1</Q>
     </macros>
     <file>_evrinput.bob</file>
     <y>110</y>
@@ -41,7 +41,7 @@
   <widget type="embedded" version="2.0.0">
     <name>Embedded Display_2</name>
     <macros>
-      <Q>UnivIn-2</Q>
+      <Q>InFPUV2</Q>
     </macros>
     <file>_evrinput.bob</file>
     <y>155</y>
@@ -56,7 +56,7 @@
   <widget type="embedded" version="2.0.0">
     <name>Embedded Display_3</name>
     <macros>
-      <Q>UnivIn-3</Q>
+      <Q>InFPUV3</Q>
     </macros>
     <file>_evrinput.bob</file>
     <y>200</y>
@@ -85,7 +85,7 @@
   <widget type="embedded" version="2.0.0">
     <name>Embedded Display_4</name>
     <macros>
-      <Q>UnivIn-4</Q>
+      <Q>InFPUV4</Q>
     </macros>
     <file>_evrinput.bob</file>
     <y>245</y>
@@ -100,7 +100,7 @@
   <widget type="embedded" version="2.0.0">
     <name>Embedded Display_5</name>
     <macros>
-      <Q>UnivIn-5</Q>
+      <Q>InFPUV5</Q>
     </macros>
     <file>_evrinput.bob</file>
     <y>290</y>
@@ -115,7 +115,7 @@
   <widget type="embedded" version="2.0.0">
     <name>Embedded Display_6</name>
     <macros>
-      <Q>UnivIn-6</Q>
+      <Q>InFPUV6</Q>
     </macros>
     <file>_evrinput.bob</file>
     <y>335</y>
@@ -130,7 +130,7 @@
   <widget type="embedded" version="2.0.0">
     <name>Embedded Display_7</name>
     <macros>
-      <Q>UnivIn-7</Q>
+      <Q>InFPUV7</Q>
     </macros>
     <file>_evrinput.bob</file>
     <y>380</y>
@@ -145,7 +145,7 @@
   <widget type="embedded" version="2.0.0">
     <name>Embedded Display_8</name>
     <macros>
-      <Q>UnivIn-8</Q>
+      <Q>InFPUV8</Q>
     </macros>
     <file>_evrinput.bob</file>
     <y>425</y>
@@ -160,7 +160,7 @@
   <widget type="embedded" version="2.0.0">
     <name>Embedded Display_9</name>
     <macros>
-      <Q>UnivIn-9</Q>
+      <Q>InFPUV9</Q>
     </macros>
     <file>_evrinput.bob</file>
     <y>470</y>
@@ -175,7 +175,7 @@
   <widget type="embedded" version="2.0.0">
     <name>Embedded Display_10</name>
     <macros>
-      <Q>UnivIn-10</Q>
+      <Q>InFPUV10</Q>
     </macros>
     <file>_evrinput.bob</file>
     <y>515</y>
@@ -190,7 +190,7 @@
   <widget type="embedded" version="2.0.0">
     <name>Embedded Display_11</name>
     <macros>
-      <Q>UnivIn-11</Q>
+      <Q>InFPUV11</Q>
     </macros>
     <file>_evrinput.bob</file>
     <y>560</y>
@@ -205,7 +205,7 @@
   <widget type="embedded" version="2.0.0">
     <name>Embedded Display_12</name>
     <macros>
-      <Q>UnivIn-12</Q>
+      <Q>InFPUV12</Q>
     </macros>
     <file>_evrinput.bob</file>
     <y>605</y>
@@ -220,7 +220,7 @@
   <widget type="embedded" version="2.0.0">
     <name>Embedded Display_13</name>
     <macros>
-      <Q>UnivIn-13</Q>
+      <Q>InFPUV13</Q>
     </macros>
     <file>_evrinput.bob</file>
     <y>650</y>
@@ -235,7 +235,7 @@
   <widget type="embedded" version="2.0.0">
     <name>Embedded Display_14</name>
     <macros>
-      <Q>UnivIn-14</Q>
+      <Q>InFPUV14</Q>
     </macros>
     <file>_evrinput.bob</file>
     <y>695</y>
@@ -250,7 +250,7 @@
   <widget type="embedded" version="2.0.0">
     <name>Embedded Display_15</name>
     <macros>
-      <Q>UnivIn-15</Q>
+      <Q>InFPUV15</Q>
     </macros>
     <file>_evrinput.bob</file>
     <y>740</y>
