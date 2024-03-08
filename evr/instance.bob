@@ -129,7 +129,7 @@
       <name>Action Button ICS Server Room</name>
       <actions>
         <action type="open_display">
-          <file>$(EVR_OPI=../99-Shared/evr-mtca-300u.bob)</file>
+          <file>$(EVR_OPI=evr-mtca-300u.bob)</file>
           <target>tab</target>
           <description>Open Display</description>
         </action>

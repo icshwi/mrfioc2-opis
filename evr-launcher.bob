@@ -49,11 +49,11 @@
             <name>Embedded Display_109</name>
             <macros>
               <EVR>Template</EVR>
-              <EVR_OPI>../99-Shared/evr-mtca-300u.bob</EVR_OPI>
+              <EVR_OPI>evr-mtca-300u.bob</EVR_OPI>
               <P>TDC-090:</P>
               <R>RFS-EVR-101:</R>
             </macros>
-            <file>instance.bob</file>
+            <file>evr/instance.bob</file>
             <x>9</x>
             <y>264</y>
             <width>990</width>
@@ -64,11 +64,11 @@
             <name>Embedded Display_110</name>
             <macros>
               <EVR>OCTOPUS</EVR>
-              <EVR_OPI>../99-Shared/evr-mtca-300u.bob</EVR_OPI>
+              <EVR_OPI>evr-mtca-300u.bob</EVR_OPI>
               <P>OCTOPUS-010:</P>
               <R>RFS-EVR-101:</R>
             </macros>
-            <file>instance.bob</file>
+            <file>evr/instance.bob</file>
             <x>9</x>
             <y>39</y>
             <width>990</width>
@@ -79,11 +79,11 @@
             <name>Embedded Display_111</name>
             <macros>
               <EVR>LION</EVR>
-              <EVR_OPI>../99-Shared/evr-mtca-300u.bob</EVR_OPI>
+              <EVR_OPI>evr-mtca-300u.bob</EVR_OPI>
               <P>LION-010:</P>
               <R>RFS-EVR-101:</R>
             </macros>
-            <file>instance.bob</file>
+            <file>evr/instance.bob</file>
             <x>9</x>
             <y>84</y>
             <width>990</width>
@@ -94,11 +94,11 @@
             <name>Embedded Display_112</name>
             <macros>
               <EVR>TIGER</EVR>
-              <EVR_OPI>../99-Shared/evr-mtca-300u.bob</EVR_OPI>
+              <EVR_OPI>evr-mtca-300u.bob</EVR_OPI>
               <P>TIGER-010:</P>
               <R>RFS-EVR-101:</R>
             </macros>
-            <file>instance.bob</file>
+            <file>evr/instance.bob</file>
             <x>9</x>
             <y>129</y>
             <width>990</width>
@@ -109,11 +109,11 @@
             <name>Embedded Display_113</name>
             <macros>
               <EVR>OCTOPUS</EVR>
-              <EVR_OPI>../99-Shared/evr-mtca-300u.bob</EVR_OPI>
+              <EVR_OPI>evr-mtca-300u.bob</EVR_OPI>
               <P>OCTOPUS-010:</P>
               <R>RFS-EVR-102:</R>
             </macros>
-            <file>instance.bob</file>
+            <file>evr/instance.bob</file>
             <x>9</x>
             <y>174</y>
             <width>990</width>
@@ -124,11 +124,11 @@
             <name>Embedded Display_114</name>
             <macros>
               <EVR>Template</EVR>
-              <EVR_OPI>../99-Shared/evr-mtca-300u.bob</EVR_OPI>
+              <EVR_OPI>evr-mtca-300u.bob</EVR_OPI>
               <P>LabS-ICS:</P>
               <R>Ctrl-EVR-421:</R>
             </macros>
-            <file>instance.bob</file>
+            <file>evr/instance.bob</file>
             <x>9</x>
             <y>309</y>
             <width>990</width>
@@ -139,11 +139,11 @@
             <name>Embedded Display_115</name>
             <macros>
               <EVR>Template</EVR>
-              <EVR_OPI>../99-Shared/evr-mtca-300u.bob</EVR_OPI>
+              <EVR_OPI>evr-mtca-300u.bob</EVR_OPI>
               <P>TDC-060:</P>
               <R>Ctrl-EVR-101:</R>
             </macros>
-            <file>instance.bob</file>
+            <file>evr/instance.bob</file>
             <x>9</x>
             <y>399</y>
             <width>990</width>
@@ -154,11 +154,11 @@
             <name>Embedded Display_116</name>
             <macros>
               <EVR>Template</EVR>
-              <EVR_OPI>../99-Shared/evr-mtca-300u.bob</EVR_OPI>
+              <EVR_OPI>evr-mtca-300u.bob</EVR_OPI>
               <P>TDC-060:</P>
               <R>Ctrl-EVR-102:</R>
             </macros>
-            <file>instance.bob</file>
+            <file>evr/instance.bob</file>
             <x>9</x>
             <y>444</y>
             <width>990</width>
@@ -169,11 +169,11 @@
             <name>Embedded Display_117</name>
             <macros>
               <EVR>Template</EVR>
-              <EVR_OPI>../99-Shared/evr-mtca-300u.bob</EVR_OPI>
+              <EVR_OPI>evr-mtca-300u.bob</EVR_OPI>
               <P>LAB-010RFC:</P>
               <R>RFS-EVR-101:</R>
             </macros>
-            <file>instance.bob</file>
+            <file>evr/instance.bob</file>
             <x>9</x>
             <y>354</y>
             <width>990</width>
@@ -184,11 +184,11 @@
             <name>Embedded Display_118</name>
             <macros>
               <EVR>Template</EVR>
-              <EVR_OPI>../99-Shared/evr-mtca-300u.bob</EVR_OPI>
+              <EVR_OPI>evr-mtca-300u.bob</EVR_OPI>
               <P>TDC-090:</P>
               <R>RFS-EVR-101:</R>
             </macros>
-            <file>instance.bob</file>
+            <file>evr/instance.bob</file>
             <x>9</x>
             <y>489</y>
             <width>990</width>
@@ -199,11 +199,11 @@
             <name>Embedded Display_119</name>
             <macros>
               <EVR>Template</EVR>
-              <EVR_OPI>../99-Shared/evr-mtca-300u.bob</EVR_OPI>
+              <EVR_OPI>evr-mtca-300u.bob</EVR_OPI>
               <P>LAB:</P>
               <R>Ctrl-EVR-999:</R>
             </macros>
-            <file>instance.bob</file>
+            <file>evr/instance.bob</file>
             <x>9</x>
             <y>534</y>
             <width>990</width>
@@ -214,11 +214,11 @@
             <name>Embedded Display_120</name>
             <macros>
               <EVR>Template</EVR>
-              <EVR_OPI>../99-Shared/evr-mtca-300u.bob</EVR_OPI>
+              <EVR_OPI>evr-mtca-300u.bob</EVR_OPI>
               <P>LabS-ICS:</P>
               <R>Ctrl-EVR-411:</R>
             </macros>
-            <file>instance.bob</file>
+            <file>evr/instance.bob</file>
             <x>9</x>
             <y>579</y>
             <width>990</width>
@@ -229,11 +229,11 @@
             <name>Embedded Display_121</name>
             <macros>
               <EVR>Template</EVR>
-              <EVR_OPI>../99-Shared/evr-mtca-300u.bob</EVR_OPI>
+              <EVR_OPI>evr-mtca-300u.bob</EVR_OPI>
               <P>LAB-099RFC:</P>
               <R>RFS-EVR-101:</R>
             </macros>
-            <file>instance.bob</file>
+            <file>evr/instance.bob</file>
             <x>9</x>
             <y>624</y>
             <width>990</width>
@@ -244,11 +244,11 @@
             <name>Embedded Display_124</name>
             <macros>
               <EVR>Template</EVR>
-              <EVR_OPI>../99-Shared/evr-mtca-300u.bob</EVR_OPI>
+              <EVR_OPI>evr-mtca-300u.bob</EVR_OPI>
               <P>LAB-010RFC:</P>
               <R>RFS-EVR-102:</R>
             </macros>
-            <file>instance.bob</file>
+            <file>evr/instance.bob</file>
             <x>9</x>
             <y>669</y>
             <width>990</width>
@@ -259,11 +259,11 @@
             <name>Embedded Display_126</name>
             <macros>
               <EVR>Template</EVR>
-              <EVR_OPI>../99-Shared/evr-mtca-300u.bob</EVR_OPI>
+              <EVR_OPI>evr-mtca-300u.bob</EVR_OPI>
               <P>LAB:</P>
               <R>APTMTEST::</R>
             </macros>
-            <file>instance.bob</file>
+            <file>evr/instance.bob</file>
             <x>9</x>
             <y>714</y>
             <width>990</width>
@@ -274,11 +274,11 @@
             <name>Embedded Display_132</name>
             <macros>
               <EVR>Template</EVR>
-              <EVR_OPI>../99-Shared/evr-mtca-300u.bob</EVR_OPI>
+              <EVR_OPI>evr-mtca-300u.bob</EVR_OPI>
               <P>LabS-ICS:</P>
               <R>Ctrl-EVR-142:</R>
             </macros>
-            <file>instance.bob</file>
+            <file>evr/instance.bob</file>
             <x>9</x>
             <y>804</y>
             <width>990</width>
@@ -289,11 +289,11 @@
             <name>Embedded Display_133</name>
             <macros>
               <EVR>Template</EVR>
-              <EVR_OPI>../99-Shared/evr-mtca-300u.bob</EVR_OPI>
+              <EVR_OPI>evr-mtca-300u.bob</EVR_OPI>
               <P>LAB-ICS:</P>
               <R>RFS-EVR-101:</R>
             </macros>
-            <file>instance.bob</file>
+            <file>evr/instance.bob</file>
             <x>9</x>
             <y>759</y>
             <width>990</width>
@@ -304,11 +304,11 @@
             <name>Embedded Display_137</name>
             <macros>
               <EVR>Template</EVR>
-              <EVR_OPI>../99-Shared/evr-mtca-300u.bob</EVR_OPI>
+              <EVR_OPI>evr-mtca-300u.bob</EVR_OPI>
               <P>B02-TDC:</P>
               <R>TDLRF-EVR-1:</R>
             </macros>
-            <file>instance.bob</file>
+            <file>evr/instance.bob</file>
             <x>9</x>
             <y>849</y>
             <width>990</width>
@@ -319,11 +319,11 @@
             <name>Embedded Display_138</name>
             <macros>
               <EVR>Template</EVR>
-              <EVR_OPI>../99-Shared/evr-mtca-300u.bob</EVR_OPI>
+              <EVR_OPI>evr-mtca-300u.bob</EVR_OPI>
               <P>B02-TDC:</P>
               <R>TDLBI-EVR-1:</R>
             </macros>
-            <file>instance.bob</file>
+            <file>evr/instance.bob</file>
             <x>9</x>
             <y>894</y>
             <width>990</width>
@@ -334,11 +334,11 @@
             <name>Embedded Display_139</name>
             <macros>
               <EVR>Template</EVR>
-              <EVR_OPI>../99-Shared/evr-mtca-300u.bob</EVR_OPI>
+              <EVR_OPI>evr-mtca-300u.bob</EVR_OPI>
               <P>B02-TDC:</P>
               <R>TDLNI-EVR-1:</R>
             </macros>
-            <file>instance.bob</file>
+            <file>evr/instance.bob</file>
             <x>9</x>
             <y>939</y>
             <width>990</width>
@@ -349,11 +349,11 @@
             <name>Embedded Display_141</name>
             <macros>
               <EVR>Template</EVR>
-              <EVR_OPI>../99-Shared/evr-mtca-300u.bob</EVR_OPI>
+              <EVR_OPI>evr-mtca-300u.bob</EVR_OPI>
               <P>LAB-BCM08:</P>
               <R>Ctrl-EVR-101:</R>
             </macros>
-            <file>instance.bob</file>
+            <file>evr/instance.bob</file>
             <x>9</x>
             <y>984</y>
             <width>990</width>
@@ -364,11 +364,11 @@
             <name>Embedded Display_146</name>
             <macros>
               <EVR>Template</EVR>
-              <EVR_OPI>../99-Shared/evr-pcie-300dc.bob</EVR_OPI>
+              <EVR_OPI>evr-pcie-300dc.bob</EVR_OPI>
               <P>LabS-Utgard-VIP:</P>
               <R>TS-EVR-3:</R>
             </macros>
-            <file>instance.bob</file>
+            <file>evr/instance.bob</file>
             <x>9</x>
             <y>1029</y>
             <width>990</width>
@@ -379,11 +379,11 @@
             <name>Embedded Display_147</name>
             <macros>
               <EVR>Template</EVR>
-              <EVR_OPI>../99-Shared/evr-pcie-300dc.bob</EVR_OPI>
+              <EVR_OPI>evr-pcie-300dc.bob</EVR_OPI>
               <P>B02-IPC:</P>
               <R>Ctrl-EVR-101:</R>
             </macros>
-            <file>instance.bob</file>
+            <file>evr/instance.bob</file>
             <x>9</x>
             <y>1074</y>
             <width>990</width>
@@ -394,11 +394,11 @@
             <name>Embedded Display_148</name>
             <macros>
               <EVR>Template</EVR>
-              <EVR_OPI>../99-Shared/evr-pcie-300dc.bob</EVR_OPI>
+              <EVR_OPI>evr-pcie-300dc.bob</EVR_OPI>
               <P>LabS-NIDO:</P>
               <R>Ctrl-EVR-01:</R>
             </macros>
-            <file>instance.bob</file>
+            <file>evr/instance.bob</file>
             <x>9</x>
             <y>1119</y>
             <width>990</width>
@@ -409,11 +409,11 @@
             <name>Embedded Display_149</name>
             <macros>
               <EVR>Template</EVR>
-              <EVR_OPI>../99-Shared/evr-mtca-300u.bob</EVR_OPI>
+              <EVR_OPI>evr-mtca-300u.bob</EVR_OPI>
               <P>PBI-nBLM05:</P>
               <R>Ctrl-EVR-101:</R>
             </macros>
-            <file>instance.bob</file>
+            <file>evr/instance.bob</file>
             <x>9</x>
             <y>1164</y>
             <width>990</width>
@@ -424,11 +424,11 @@
             <name>Embedded Display_150</name>
             <macros>
               <EVR>Template</EVR>
-              <EVR_OPI>../99-Shared/evr-mtca-300u.bob</EVR_OPI>
+              <EVR_OPI>evr-mtca-300u.bob</EVR_OPI>
               <P>PBI-nBLM06:</P>
               <R>Ctrl-EVR-101:</R>
             </macros>
-            <file>instance.bob</file>
+            <file>evr/instance.bob</file>
             <x>9</x>
             <y>1209</y>
             <width>990</width>
@@ -439,11 +439,11 @@
             <name>Embedded Display_151</name>
             <macros>
               <EVR>Template</EVR>
-              <EVR_OPI>../99-Shared/evr-mtca-300u.bob</EVR_OPI>
+              <EVR_OPI>evr-mtca-300u.bob</EVR_OPI>
               <P>PBI-nBLM07:</P>
               <R>Ctrl-EVR-101:</R>
             </macros>
-            <file>instance.bob</file>
+            <file>evr/instance.bob</file>
             <x>9</x>
             <y>1254</y>
             <width>990</width>
@@ -454,11 +454,11 @@
             <name>Embedded Display_153</name>
             <macros>
               <EVR>OCTOPUS</EVR>
-              <EVR_OPI>../99-Shared/evr-mtca-300u.bob</EVR_OPI>
+              <EVR_OPI>evr-mtca-300u.bob</EVR_OPI>
               <P>LabS-BEAR:</P>
               <R>Ctrl-EVR-101:</R>
             </macros>
-            <file>instance.bob</file>
+            <file>evr/instance.bob</file>
             <x>9</x>
             <y>219</y>
             <width>990</width>
