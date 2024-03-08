@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<!--Saved on 2024-03-08 14:49:49 by gabrielfedel-->
+<!--Saved on 2024-03-08 15:59:32 by gabrielfedel-->
 <display version="2.0.0">
   <name>EVR Input</name>
   <width>735</width>
@@ -10,7 +10,7 @@
   <widget type="textentry" version="3.0.0">
     <name>Text Input</name>
     <pv_name>$(P)$(R)$(Q)CodeExt-SP</pv_name>
-    <x>490</x>
+    <x>500</x>
     <y>10</y>
     <width>50</width>
     <font>
@@ -28,7 +28,7 @@
   <widget type="textentry" version="3.0.0">
     <name>Text Input_1</name>
     <pv_name>$(P)$(R)$(Q)CodeBack-SP</pv_name>
-    <x>665</x>
+    <x>675</x>
     <y>10</y>
     <width>50</width>
     <font>
@@ -46,7 +46,7 @@
   <widget type="combo" version="2.0.0">
     <name>Menu Button</name>
     <pv_name>$(P)$(R)$(Q)TrigExt-Sel</pv_name>
-    <x>399</x>
+    <x>409</x>
     <y>10</y>
     <width>80</width>
     <height>20</height>
@@ -59,7 +59,7 @@
   <widget type="combo" version="2.0.0">
     <name>Menu Button_1</name>
     <pv_name>$(P)$(R)$(Q)TrigBack-Sel</pv_name>
-    <x>574</x>
+    <x>584</x>
     <y>10</y>
     <width>80</width>
     <height>20</height>
@@ -72,7 +72,7 @@
   <widget type="combo" version="2.0.0">
     <name>Menu Button_2</name>
     <pv_name>$(P)$(R)$(Q)Lvl-Sel</pv_name>
-    <x>80</x>
+    <x>90</x>
     <y>10</y>
     <width>110</width>
     <height>20</height>
@@ -89,7 +89,7 @@
   <widget type="combo" version="2.0.0">
     <name>Menu Button_3</name>
     <pv_name>$(P)$(R)$(Q)Edge-Sel</pv_name>
-    <x>223</x>
+    <x>233</x>
     <y>10</y>
     <width>120</width>
     <height>20</height>

@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<!--Saved on 2024-02-08 16:23:27 by gabrielfedel-->
+<!--Saved on 2024-03-08 15:58:50 by gabrielfedel-->
 <display version="2.0.0">
   <name>FP_Outputs300dc</name>
   <width>745</width>
@@ -10,9 +10,9 @@
   </background_color>
   <widget type="rectangle" version="2.0.0">
     <name>Rectangle_1</name>
-    <x>220</x>
+    <x>230</x>
     <y>5</y>
-    <width>426</width>
+    <width>416</width>
     <height>735</height>
     <line_width>0</line_width>
     <line_color>
