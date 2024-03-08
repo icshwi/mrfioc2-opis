@@ -1,8 +1,9 @@
 <?xml version="1.0" encoding="UTF-8"?>
+<!--Saved on 2024-03-08 11:28:46 by gabrielfedel-->
 <display version="2.0.0">
   <name>FP_Outputs300dc</name>
   <width>745</width>
-  <height>740</height>
+  <height>780</height>
   <background_color>
     <color name="GROUP-BACKGROUND" red="200" green="205" blue="201">
     </color>
@@ -339,6 +340,21 @@
     </macros>
     <file>_evroutput300dc.bob</file>
     <y>695</y>
+    <width>745</width>
+    <height>40</height>
+    <resize>2</resize>
+    <border_color>
+      <color name="WHITE" red="255" green="255" blue="255">
+      </color>
+    </border_color>
+  </widget>
+  <widget type="embedded" version="2.0.0">
+    <name>Embedded Display_15</name>
+    <macros>
+      <O>$(O15)</O>
+    </macros>
+    <file>_evroutput300dc.bob</file>
+    <y>740</y>
     <width>745</width>
     <height>40</height>
     <resize>2</resize>
