@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<!--Saved on 2024-03-08 14:51:51 by gabrielfedel-->
+<!--Saved on 2024-03-13 09:44:53 by gabrielfedel-->
 <display version="2.0.0">
   <name>MRF PCIe-EVR-300DC - $(P)$(R)</name>
   <width>1671</width>
@@ -916,21 +916,33 @@
       </actions>
       <tooltip>$(actions)</tooltip>
     </widget>
-    <widget type="label" version="2.0.0">
-      <name>Label</name>
-      <text>Not exist</text>
-      <x>50</x>
-      <y>116</y>
-      <width>104</width>
-      <vertical_alignment>1</vertical_alignment>
+    <widget type="led" version="2.0.0">
+      <name>LED_9</name>
+      <pv_name>$(P)$(R)SoftSeq1Load-RB</pv_name>
+      <x>51</x>
+      <y>120</y>
+      <square>true</square>
     </widget>
-    <widget type="label" version="2.0.0">
-      <name>Label_1</name>
-      <text>Not exist</text>
-      <x>50</x>
-      <y>149</y>
-      <width>104</width>
-      <vertical_alignment>1</vertical_alignment>
+    <widget type="led" version="2.0.0">
+      <name>LED_10</name>
+      <pv_name>$(P)$(R)SoftSeq1Enable-RB</pv_name>
+      <x>108</x>
+      <y>120</y>
+      <square>true</square>
+    </widget>
+    <widget type="led" version="2.0.0">
+      <name>LED_11</name>
+      <pv_name>$(P)$(R)SoftSeq2Load-RB</pv_name>
+      <x>52</x>
+      <y>152</y>
+      <square>true</square>
+    </widget>
+    <widget type="led" version="2.0.0">
+      <name>LED_12</name>
+      <pv_name>$(P)$(R)SoftSeq2Enable-RB</pv_name>
+      <x>109</x>
+      <y>152</y>
+      <square>true</square>
     </widget>
   </widget>
   <widget type="group" version="3.0.0">
