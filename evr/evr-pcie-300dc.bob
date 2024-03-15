@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<!--Saved on 2024-03-13 09:44:53 by gabrielfedel-->
+<!--Saved on 2024-03-15 15:56:28 by gabrielfedel-->
 <display version="2.0.0">
   <name>MRF PCIe-EVR-300DC - $(P)$(R)</name>
   <width>1671</width>
@@ -1456,6 +1456,13 @@
         <tab>
           <name>Pulser 8..15</name>
           <file>_pulsers_8_15.bob</file>
+          <macros>
+          </macros>
+          <group_name></group_name>
+        </tab>
+        <tab>
+          <name>Pulser 16..23</name>
+          <file>_pulsers_16_23.bob</file>
           <macros>
           </macros>
           <group_name></group_name>
