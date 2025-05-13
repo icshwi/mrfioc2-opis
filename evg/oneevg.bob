@@ -1,0 +1,117 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!--Saved on 2023-07-28 11:10:52 by gabrielfedel-->
+<display version="2.0.0">
+  <name>Display</name>
+  <width>990</width>
+  <height>45</height>
+  <widget type="group" version="2.0.0">
+    <name>Diagnostics</name>
+    <width>990</width>
+    <height>45</height>
+    <style>3</style>
+    <transparent>true</transparent>
+    <widget type="rectangle" version="2.0.0">
+      <name>Rectangle_Group_2</name>
+      <width>990</width>
+      <height>45</height>
+      <line_width>0</line_width>
+      <line_color>
+        <color name="GROUP-BORDER" red="150" green="155" blue="151">
+        </color>
+      </line_color>
+      <background_color>
+        <color name="GROUP-BACKGROUND" red="200" green="205" blue="201">
+        </color>
+      </background_color>
+      <corner_width>5</corner_width>
+      <corner_height>5</corner_height>
+    </widget>
+    <widget type="label" version="2.0.0">
+      <name>Label_4</name>
+      <text>$(SYS)-$(D)</text>
+      <x>10</x>
+      <y>10</y>
+      <width>210</width>
+      <height>25</height>
+      <font>
+        <font name="Default Bold" family="Source Sans Pro" style="BOLD" size="16.0">
+        </font>
+      </font>
+      <vertical_alignment>1</vertical_alignment>
+    </widget>
+    <widget type="led" version="2.0.0">
+      <name>Text Update_1</name>
+      <pv_name>$(SYS)-$(D):EvtClk-Pll-Sts</pv_name>
+      <x>380</x>
+      <y>10</y>
+      <width>25</width>
+      <height>25</height>
+      <font>
+        <font family="Source Sans Pro" style="REGULAR" size="14.0">
+        </font>
+      </font>
+      <actions>
+      </actions>
+    </widget>
+    <widget type="textupdate" version="2.0.0">
+      <name>Text Update_22</name>
+      <pv_name>$(SYS)-$(D):EvtClk-Source-Sel</pv_name>
+      <x>550</x>
+      <y>10</y>
+      <width>240</width>
+      <height>25</height>
+      <horizontal_alignment>1</horizontal_alignment>
+      <vertical_alignment>1</vertical_alignment>
+      <wrap_words>false</wrap_words>
+      <actions>
+      </actions>
+      <border_color>
+        <color name="BLACK-BORDER" red="121" green="121" blue="121">
+        </color>
+      </border_color>
+    </widget>
+    <widget type="action_button" version="3.0.0">
+      <name>Action Button_9</name>
+      <actions>
+        <action type="open_display">
+          <file>evm-mtca-300.bob</file>
+          <target>tab</target>
+          <description>Open Display</description>
+        </action>
+      </actions>
+      <text>Open OPI</text>
+      <x>820</x>
+      <y>10</y>
+      <width>130</width>
+      <tooltip>$(actions)</tooltip>
+    </widget>
+    <widget type="led" version="2.0.0">
+      <name>Text Update_9</name>
+      <pv_name>$(SYS)-$(D):FCT-Link-8-Sts</pv_name>
+      <x>480</x>
+      <y>10</y>
+      <width>25</width>
+      <height>25</height>
+      <font>
+        <font family="Source Sans Pro" style="REGULAR" size="14.0">
+        </font>
+      </font>
+      <actions>
+      </actions>
+    </widget>
+    <widget type="led" version="2.0.0">
+      <name>Text Update_10</name>
+      <pv_name>$(SYS)-$(D):Enable-RB</pv_name>
+      <x>280</x>
+      <y>10</y>
+      <width>25</width>
+      <height>25</height>
+      <font>
+        <font family="Source Sans Pro" style="REGULAR" size="14.0">
+        </font>
+      </font>
+      <actions>
+      </actions>
+    </widget>
+  </widget>
+</display>
