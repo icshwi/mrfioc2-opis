@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<!--Saved on 2024-09-05 14:39:35 by gabrielfedel-->
+<!--Saved on 2025-04-24 09:57:00 by gabrielfedel-->
 <display version="2.0.0">
   <name>EVR IOC Operator Interface Launcher</name>
   <width>3130</width>
@@ -224,8 +224,8 @@
             <macros>
               <EVR>Template</EVR>
               <EVR_OPI>evr-pcie-300dc.bob</EVR_OPI>
-              <P>B02-IPC:</P>
-              <R>Ctrl-EVR-102:</R>
+              <P>B02-IPC2:</P>
+              <R>Ctrl-EVR-101:</R>
             </macros>
             <file>evr/instance.bob</file>
             <x>9</x>
@@ -335,6 +335,141 @@
             <file>evr/instance.bob</file>
             <x>9</x>
             <y>419</y>
+            <width>990</width>
+            <height>45</height>
+            <resize>2</resize>
+          </widget>
+          <widget type="embedded" version="2.0.0">
+            <name>Embedded Display_154</name>
+            <macros>
+              <EVR>Template</EVR>
+              <EVR_OPI>evr-pcie-300dc.bob</EVR_OPI>
+              <P>B02-IPC1:</P>
+              <R>Ctrl-EVR-001:</R>
+            </macros>
+            <file>evr/instance.bob</file>
+            <x>9</x>
+            <y>459</y>
+            <width>990</width>
+            <height>45</height>
+            <resize>2</resize>
+          </widget>
+          <widget type="embedded" version="2.0.0">
+            <name>Embedded Display_155</name>
+            <macros>
+              <EVR>Template</EVR>
+              <EVR_OPI>evr-pcie-300dc.bob</EVR_OPI>
+              <P>LOKI-ChpSy3:</P>
+              <R>Ctrl-EVR-001:</R>
+            </macros>
+            <file>evr/instance.bob</file>
+            <x>9</x>
+            <y>519</y>
+            <width>990</width>
+            <height>45</height>
+            <resize>2</resize>
+          </widget>
+          <widget type="embedded" version="2.0.0">
+            <name>Embedded Display_118</name>
+            <macros>
+              <EVR>Template</EVR>
+              <EVR_OPI>evr-mtca-300u.bob</EVR_OPI>
+              <P>B02-TDC:</P>
+              <R>TDLNI-EVR-1:</R>
+            </macros>
+            <file>evr/instance.bob</file>
+            <x>9</x>
+            <y>589</y>
+            <width>990</width>
+            <height>45</height>
+            <resize>2</resize>
+          </widget>
+          <widget type="embedded" version="2.0.0">
+            <name>Embedded Display_119</name>
+            <macros>
+              <EVR>Template</EVR>
+              <EVR_OPI>evr-mtca-300u.bob</EVR_OPI>
+              <P>TDL-FBIS:</P>
+              <R>Ctrl-EVR-1:</R>
+            </macros>
+            <file>evr/instance.bob</file>
+            <x>9</x>
+            <y>639</y>
+            <width>990</width>
+            <height>45</height>
+            <resize>2</resize>
+          </widget>
+          <widget type="embedded" version="2.0.0">
+            <name>Embedded Display_120</name>
+            <macros>
+              <EVR>Template</EVR>
+              <EVR_OPI>evr-mtca-300u.bob</EVR_OPI>
+              <P>B02-TDC:</P>
+              <R>TDLRF-EVG-1:D-</R>
+            </macros>
+            <file>evr/instance.bob</file>
+            <x>9</x>
+            <y>709</y>
+            <width>990</width>
+            <height>45</height>
+            <resize>2</resize>
+          </widget>
+          <widget type="embedded" version="2.0.0">
+            <name>Embedded Display_121</name>
+            <macros>
+              <EVR>Template</EVR>
+              <EVR_OPI>evr-mtca-300u.bob</EVR_OPI>
+              <P>B02-TDC:</P>
+              <R>TDLRF-EVG-1:U-</R>
+            </macros>
+            <file>evr/instance.bob</file>
+            <x>9</x>
+            <y>749</y>
+            <width>990</width>
+            <height>45</height>
+            <resize>2</resize>
+          </widget>
+          <widget type="embedded" version="2.0.0">
+            <name>Embedded Display_122</name>
+            <macros>
+              <EVR>Template</EVR>
+              <EVR_OPI>evr-mtca-300u.bob</EVR_OPI>
+              <P>TD-M:</P>
+              <R>Ctrl-EVR-1:</R>
+            </macros>
+            <file>evr/instance.bob</file>
+            <x>9</x>
+            <y>809</y>
+            <width>990</width>
+            <height>45</height>
+            <resize>2</resize>
+          </widget>
+          <widget type="embedded" version="2.0.0">
+            <name>Embedded Display_124</name>
+            <macros>
+              <EVR>Template</EVR>
+              <EVR_OPI>evr-mtca-300u.bob</EVR_OPI>
+              <P>TDC-060:</P>
+              <R>Ctrl-EVR-102:</R>
+            </macros>
+            <file>evr/instance.bob</file>
+            <x>39</x>
+            <y>909</y>
+            <width>990</width>
+            <height>45</height>
+            <resize>2</resize>
+          </widget>
+          <widget type="embedded" version="2.0.0">
+            <name>Embedded Display_156</name>
+            <macros>
+              <EVR>Template</EVR>
+              <EVR_OPI>evr-pcie-300dc.bob</EVR_OPI>
+              <P>TBL-DtCmn:</P>
+              <R>Ctrl-EVR-001:</R>
+            </macros>
+            <file>evr/instance.bob</file>
+            <x>19</x>
+            <y>989</y>
             <width>990</width>
             <height>45</height>
             <resize>2</resize>
