@@ -1,0 +1,160 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!--Saved on 2025-05-13 13:30:08 by gabrielfedel-->
+<display version="2.0.0">
+  <name>EVR Instance</name>
+  <width>710</width>
+  <height>45</height>
+  <widget type="group" version="3.0.0">
+    <name>Diagnostics</name>
+    <width>710</width>
+    <height>45</height>
+    <style>3</style>
+    <transparent>true</transparent>
+    <widget type="rectangle" version="2.0.0">
+      <name>Rectangle_Group_2</name>
+      <width>710</width>
+      <height>45</height>
+      <line_width>0</line_width>
+      <line_color>
+        <color name="GROUP-BORDER" red="150" green="155" blue="151">
+        </color>
+      </line_color>
+      <background_color>
+        <color name="GROUP-BACKGROUND" red="200" green="205" blue="201">
+        </color>
+      </background_color>
+      <corner_width>5</corner_width>
+      <corner_height>5</corner_height>
+    </widget>
+    <widget type="label" version="2.0.0">
+      <name>Label_4</name>
+      <text>$(P)$(R)</text>
+      <x>10</x>
+      <y>10</y>
+      <width>210</width>
+      <height>25</height>
+      <font>
+        <font name="Default Bold" family="Source Sans Pro" style="BOLD" size="16.0">
+        </font>
+      </font>
+      <vertical_alignment>1</vertical_alignment>
+    </widget>
+    <widget type="led" version="2.0.0">
+      <name>Text Update_1</name>
+      <pv_name>$(P)$(R)Ena-Sel</pv_name>
+      <x>440</x>
+      <y>10</y>
+      <width>25</width>
+      <height>25</height>
+      <font>
+        <font family="Source Sans Pro" style="REGULAR" size="14.0">
+        </font>
+      </font>
+      <actions>
+      </actions>
+    </widget>
+    <widget type="led" version="2.0.0">
+      <name>Text Update_2</name>
+      <pv_name>$(P)$(R)Link-Sts</pv_name>
+      <x>480</x>
+      <y>10</y>
+      <width>25</width>
+      <height>25</height>
+      <font>
+        <font family="Source Sans Pro" style="REGULAR" size="14.0">
+        </font>
+      </font>
+      <actions>
+      </actions>
+    </widget>
+    <widget type="led" version="2.0.0">
+      <name>Text Update_3</name>
+      <pv_name>$(P)$(R)Pll-Sts</pv_name>
+      <x>520</x>
+      <y>10</y>
+      <width>25</width>
+      <height>25</height>
+      <font>
+        <font family="Source Sans Pro" style="REGULAR" size="14.0">
+        </font>
+      </font>
+      <actions>
+      </actions>
+    </widget>
+    <widget type="led" version="2.0.0">
+      <name>Text Update_6</name>
+      <pv_name>$(P)$(R)TimeValid-Sts</pv_name>
+      <x>560</x>
+      <y>10</y>
+      <width>25</width>
+      <height>25</height>
+      <font>
+        <font family="Source Sans Pro" style="REGULAR" size="14.0">
+        </font>
+      </font>
+      <actions>
+      </actions>
+    </widget>
+    <widget type="textupdate" version="2.0.0">
+      <name>Text Update_21</name>
+      <pv_name>$(P)$(R)DCID-I</pv_name>
+      <x>200</x>
+      <y>10</y>
+      <width>50</width>
+      <height>25</height>
+      <horizontal_alignment>1</horizontal_alignment>
+      <vertical_alignment>1</vertical_alignment>
+      <wrap_words>false</wrap_words>
+      <actions>
+      </actions>
+    </widget>
+    <widget type="textupdate" version="2.0.0">
+      <name>Text Update_22</name>
+      <pv_name>$(P)$(R)DCID-I</pv_name>
+      <x>270</x>
+      <y>10</y>
+      <width>150</width>
+      <height>25</height>
+      <format>10</format>
+      <horizontal_alignment>1</horizontal_alignment>
+      <vertical_alignment>1</vertical_alignment>
+      <wrap_words>false</wrap_words>
+      <actions>
+      </actions>
+    </widget>
+    <widget type="led" version="2.0.0">
+      <name>Text Update_7</name>
+      <pv_name>$(P)$(R)DCLckDat-Sts</pv_name>
+      <x>600</x>
+      <y>10</y>
+      <width>25</width>
+      <height>25</height>
+      <font>
+        <font family="Source Sans Pro" style="REGULAR" size="14.0">
+        </font>
+      </font>
+      <actions>
+      </actions>
+    </widget>
+    <widget type="action_button" version="3.0.0">
+      <name>Action Button ICS Server Room</name>
+      <actions>
+        <action type="open_display">
+          <description>Open Display</description>
+          <file>$(EVR_OPI=evr-mtca-300u.bob)</file>
+          <target>tab</target>
+        </action>
+      </actions>
+      <text>OPI</text>
+      <x>640</x>
+      <y>10</y>
+      <width>55</width>
+      <height>25</height>
+      <font>
+        <font family="Source Sans Pro Semibold" style="REGULAR" size="16.0">
+        </font>
+      </font>
+      <tooltip>$(actions)</tooltip>
+    </widget>
+  </widget>
+</display>
