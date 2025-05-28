@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!--Saved on 2025-05-28 09:19:45 by gabrielfedel-->
+<display version="2.0.0">
+  <name>Display</name>
+  <width>740</width>
+  <height>85</height>
+  <widget type="embedded" version="2.0.0">
+    <name>Embedded Display_11</name>
+    <macros>
+      <SYS>TD</SYS>
+      <D>$(N):Ctrl-EVM-1</D>
+    </macros>
+    <file>oneevg.bob</file>
+    <width>740</width>
+    <height>50</height>
+  </widget>
+  <widget type="embedded" version="2.0.0">
+    <name>Embedded Display_14</name>
+    <macros>
+      <SYS>TD</SYS>
+      <D>$(N):Ctrl-EVM-2</D>
+    </macros>
+    <file>oneevg.bob</file>
+    <y>40</y>
+    <width>740</width>
+    <height>50</height>
+  </widget>
+</display>
