@@ -1,5 +1,4 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<!--Saved on 2024-03-15 15:56:28 by gabrielfedel-->
 <display version="2.0.0">
   <name>MRF PCIe-EVR-300DC - $(P)$(R)</name>
   <width>1671</width>
@@ -121,7 +120,7 @@
   <widget type="label" version="2.0.0">
     <name>Label_24</name>
     <class>TITLE</class>
-    <text>  PCIe-EVR-300DC [$(EVR)]</text>
+    <text>  PCIe-EVR-300DC [$(P)$(R)]</text>
     <x use_class="true">20</x>
     <y use_class="true">0</y>
     <width>1135</width>
@@ -147,9 +146,9 @@
     <name>Action Button</name>
     <actions>
       <action type="open_display">
+        <description>Open Display</description>
         <file>evr-expert.bob</file>
         <target>tab</target>
-        <description>Open Display</description>
       </action>
     </actions>
     <text>Expert</text>
@@ -848,12 +847,12 @@
       <wrap_words>false</wrap_words>
       <actions>
         <action type="open_display">
+          <description>Open Display</description>
           <file>old/evg-seq.bob</file>
           <macros>
             <SS>SoftSeq2</SS>
           </macros>
           <target>replace</target>
-          <description>Open Display</description>
         </action>
       </actions>
       <tooltip>$(actions)</tooltip>
@@ -877,12 +876,12 @@
       <wrap_words>false</wrap_words>
       <actions>
         <action type="open_display">
+          <description>Open Display</description>
           <file>old/evg-seq.bob</file>
           <macros>
             <SS>SoftSeq1</SS>
           </macros>
           <target>replace</target>
-          <description>Open Display</description>
         </action>
       </actions>
       <tooltip>$(actions)</tooltip>
@@ -906,12 +905,12 @@
       <wrap_words>false</wrap_words>
       <actions>
         <action type="open_display">
+          <description>Open Display</description>
           <file>old/evg-seq.bob</file>
           <macros>
             <SS>SoftSeq0</SS>
           </macros>
           <target>replace</target>
-          <description>Open Display</description>
         </action>
       </actions>
       <tooltip>$(actions)</tooltip>

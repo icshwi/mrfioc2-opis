@@ -26,7 +26,7 @@
       </color>
     </background_color>
   </widget>
-  <widget type="group" version="2.0.0">
+  <widget type="group" version="3.0.0">
     <name>Global</name>
     <x>650</x>
     <y>70</y>
@@ -41,6 +41,10 @@
       <color name="PRIMARY-DARK" red="31" green="83" blue="102">
       </color>
     </foreground_color>
+    <line_color>
+      <color name="PRIMARY-DARK" red="31" green="83" blue="102">
+      </color>
+    </line_color>
     <transparent>true</transparent>
     <actions>
     </actions>
@@ -313,7 +317,7 @@
       </border_color>
     </widget>
   </widget>
-  <widget type="group" version="2.0.0">
+  <widget type="group" version="3.0.0">
     <name>SFP</name>
     <x>305</x>
     <y>515</y>
@@ -328,6 +332,10 @@
       <color name="PRIMARY-DARK" red="31" green="83" blue="102">
       </color>
     </foreground_color>
+    <line_color>
+      <color name="PRIMARY-DARK" red="31" green="83" blue="102">
+      </color>
+    </line_color>
     <transparent>true</transparent>
     <actions>
     </actions>
@@ -648,7 +656,7 @@
       </actions>
     </widget>
   </widget>
-  <widget type="group" version="2.0.0">
+  <widget type="group" version="3.0.0">
     <name>Event Monitors</name>
     <x>305</x>
     <y>70</y>
@@ -663,6 +671,10 @@
       <color name="PRIMARY-DARK" red="31" green="83" blue="102">
       </color>
     </foreground_color>
+    <line_color>
+      <color name="PRIMARY-DARK" red="31" green="83" blue="102">
+      </color>
+    </line_color>
     <transparent>true</transparent>
     <actions>
     </actions>
@@ -1023,7 +1035,7 @@
       <horizontal_alignment>2</horizontal_alignment>
     </widget>
   </widget>
-  <widget type="group" version="2.0.0">
+  <widget type="group" version="3.0.0">
     <name>Mappings</name>
     <x>20</x>
     <y>780</y>
@@ -1038,6 +1050,10 @@
       <color name="PRIMARY-DARK" red="31" green="83" blue="102">
       </color>
     </foreground_color>
+    <line_color>
+      <color name="PRIMARY-DARK" red="31" green="83" blue="102">
+      </color>
+    </line_color>
     <transparent>true</transparent>
     <actions>
     </actions>
@@ -1158,7 +1174,7 @@
       </border_color>
     </widget>
   </widget>
-  <widget type="group" version="2.0.0">
+  <widget type="group" version="3.0.0">
     <name>Delay Compensation</name>
     <x>650</x>
     <y>495</y>
@@ -1173,6 +1189,10 @@
       <color name="PRIMARY-DARK" red="31" green="83" blue="102">
       </color>
     </foreground_color>
+    <line_color>
+      <color name="PRIMARY-DARK" red="31" green="83" blue="102">
+      </color>
+    </line_color>
     <transparent>true</transparent>
     <actions>
     </actions>
@@ -1487,7 +1507,7 @@
       </actions>
     </widget>
   </widget>
-  <widget type="group" version="2.0.0">
+  <widget type="group" version="3.0.0">
     <name>Software Event</name>
     <x>20</x>
     <y>625</y>
@@ -1502,6 +1522,10 @@
       <color name="PRIMARY-DARK" red="31" green="83" blue="102">
       </color>
     </foreground_color>
+    <line_color>
+      <color name="PRIMARY-DARK" red="31" green="83" blue="102">
+      </color>
+    </line_color>
     <transparent>true</transparent>
     <actions>
     </actions>
@@ -1616,7 +1640,7 @@
   <widget type="label" version="2.0.0">
     <name>Label_24</name>
     <class>TITLE</class>
-    <text>  PCIe-EVR-300DC [$(EVR)]</text>
+    <text>  PCIe-EVR-300DC [$(P)$(R)]</text>
     <x use_class="true">20</x>
     <y use_class="true">0</y>
     <width>650</width>
@@ -1638,7 +1662,7 @@
     <vertical_alignment use_class="true">1</vertical_alignment>
     <wrap_words use_class="true">false</wrap_words>
   </widget>
-  <widget type="group" version="2.0.0">
+  <widget type="group" version="3.0.0">
     <name>Sequencers</name>
     <x>945</x>
     <y>70</y>
@@ -1653,6 +1677,10 @@
       <color name="PRIMARY-DARK" red="31" green="83" blue="102">
       </color>
     </foreground_color>
+    <line_color>
+      <color name="PRIMARY-DARK" red="31" green="83" blue="102">
+      </color>
+    </line_color>
     <transparent>true</transparent>
     <actions>
     </actions>
@@ -1728,7 +1756,7 @@
       <vertical_alignment>1</vertical_alignment>
     </widget>
   </widget>
-  <widget type="group" version="2.0.0">
+  <widget type="group" version="3.0.0">
     <name>Status</name>
     <x>20</x>
     <y>70</y>
@@ -1743,6 +1771,10 @@
       <color name="PRIMARY-DARK" red="31" green="83" blue="102">
       </color>
     </foreground_color>
+    <line_color>
+      <color name="PRIMARY-DARK" red="31" green="83" blue="102">
+      </color>
+    </line_color>
     <transparent>true</transparent>
     <actions>
     </actions>
@@ -2024,7 +2056,7 @@
       <name>Label_13</name>
       <text>Sw Version:</text>
       <x>10</x>
-      <y>395</y>
+      <y>368</y>
       <foreground_color>
         <color red="0" green="0" blue="0">
         </color>
@@ -2046,7 +2078,7 @@
       <name>Text Update_13</name>
       <pv_name>$(P)$(R)SwVer-I</pv_name>
       <x>120</x>
-      <y>395</y>
+      <y>368</y>
       <width>130</width>
       <height>25</height>
       <horizontal_alignment>1</horizontal_alignment>
@@ -2059,7 +2091,7 @@
       <name>Label_14</name>
       <text>HW Model:</text>
       <x>10</x>
-      <y>435</y>
+      <y>410</y>
       <foreground_color>
         <color red="0" green="0" blue="0">
         </color>
@@ -2081,7 +2113,7 @@
       <name>Text Update_14</name>
       <pv_name>$(P)$(R)HwType-I</pv_name>
       <x>120</x>
-      <y>435</y>
+      <y>410</y>
       <width>130</width>
       <height>25</height>
       <horizontal_alignment>1</horizontal_alignment>
@@ -2124,6 +2156,42 @@
         <color red="0" green="128" blue="255">
         </color>
       </border_color>
+    </widget>
+    <widget type="label" version="2.0.0">
+      <name>Label_28</name>
+      <text>Label</text>
+      <x>10</x>
+      <y>445</y>
+      <foreground_color>
+        <color red="0" green="0" blue="0">
+        </color>
+      </foreground_color>
+      <background_color>
+        <color red="255" green="255" blue="255">
+        </color>
+      </background_color>
+      <horizontal_alignment>2</horizontal_alignment>
+      <vertical_alignment>1</vertical_alignment>
+      <actions>
+      </actions>
+      <border_color>
+        <color red="0" green="128" blue="255">
+        </color>
+      </border_color>
+    </widget>
+    <widget type="textupdate" version="2.0.0">
+      <name>Text Update_16</name>
+      <pv_name>$(P)$(R)Label-I</pv_name>
+      <x>120</x>
+      <y>445</y>
+      <width>130</width>
+      <height>25</height>
+      <format>6</format>
+      <horizontal_alignment>1</horizontal_alignment>
+      <vertical_alignment>1</vertical_alignment>
+      <wrap_words>false</wrap_words>
+      <actions>
+      </actions>
     </widget>
   </widget>
   <widget type="label" version="2.0.0">
