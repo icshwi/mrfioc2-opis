@@ -1,5 +1,4 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<!--Saved on 2024-03-15 14:18:30 by gabrielfedel-->
 <display version="2.0.0">
   <name>MRF EVR-MTCA-300U - $(P)$(R)</name>
   <width>1671</width>
@@ -256,11 +255,18 @@
           </macros>
           <group_name></group_name>
         </tab>
+        <tab>
+          <name>RTM</name>
+          <file>_mtcaRTM.bob</file>
+          <macros>
+          </macros>
+          <group_name></group_name>
+        </tab>
       </tabs>
       <x>20</x>
-      <y>40</y>
+      <y>31</y>
       <width>770</width>
-      <height>470</height>
+      <height>469</height>
       <direction>0</direction>
       <tab_height>25</tab_height>
       <font>
@@ -453,9 +459,9 @@
     <name>Action Button</name>
     <actions>
       <action type="open_display">
+        <description>Open Display</description>
         <file>evr-expert.bob</file>
         <target>tab</target>
-        <description>Open Display</description>
       </action>
     </actions>
     <text>Expert</text>
@@ -1182,12 +1188,12 @@
       <wrap_words>false</wrap_words>
       <actions>
         <action type="open_display">
+          <description>Open Display</description>
           <file>old/evg-seq.bob</file>
           <macros>
             <SS>SoftSeq2</SS>
           </macros>
           <target>replace</target>
-          <description>Open Display</description>
         </action>
       </actions>
       <tooltip>$(actions)</tooltip>
@@ -1211,12 +1217,12 @@
       <wrap_words>false</wrap_words>
       <actions>
         <action type="open_display">
+          <description>Open Display</description>
           <file>old/evg-seq.bob</file>
           <macros>
             <SS>SoftSeq1</SS>
           </macros>
           <target>replace</target>
-          <description>Open Display</description>
         </action>
       </actions>
       <tooltip>$(actions)</tooltip>
@@ -1240,12 +1246,12 @@
       <wrap_words>false</wrap_words>
       <actions>
         <action type="open_display">
+          <description>Open Display</description>
           <file>old/evg-seq.bob</file>
           <macros>
             <SS>SoftSeq0</SS>
           </macros>
           <target>replace</target>
-          <description>Open Display</description>
         </action>
       </actions>
       <tooltip>$(actions)</tooltip>
