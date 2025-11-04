@@ -161,7 +161,7 @@
   </widget>
   <widget type="label" version="2.0.0">
     <name>Label_76</name>
-    <text>Constants</text>
+    <text>Gates</text>
     <x>531</x>
     <y>35</y>
     <width>104</width>

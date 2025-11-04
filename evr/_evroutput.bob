@@ -1,5 +1,4 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<!--Saved on 2024-03-08 15:56:52 by gabrielfedel-->
 <display version="2.0.0">
   <name>EVR Output</name>
   <width>745</width>
@@ -349,67 +348,46 @@ else:
     </actions>
     <border_alarm_sensitive>false</border_alarm_sensitive>
   </widget>
-  <widget type="action_button" version="3.0.0">
-    <name>Action Button</name>
-    <actions>
-      <action type="write_pv">
-        <pv_name>$(pv_name)</pv_name>
-        <value>62</value>
-        <description>Write PV</description>
-      </action>
-    </actions>
-    <pv_name>$(P)$(R)Out$(O)Src-SP</pv_name>
-    <text>High</text>
+  <widget type="combo" version="2.0.0">
+    <name>Menu Button_5</name>
+    <pv_name>$(P)$(R)Out$(O)SrcGate-SP</pv_name>
     <x>530</x>
     <y>10</y>
-    <width>35</width>
     <height>20</height>
     <font>
-      <font family="Source Sans Pro" style="REGULAR" size="12.0">
+      <font family="Source Sans Pro" style="REGULAR" size="14.0">
       </font>
     </font>
-    <border_alarm_sensitive>false</border_alarm_sensitive>
-  </widget>
-  <widget type="action_button" version="3.0.0">
-    <name>Action Button_1</name>
     <actions>
-      <action type="write_pv">
-        <pv_name>$(pv_name)</pv_name>
-        <value>63</value>
-        <description>Write PV</description>
-      </action>
     </actions>
-    <pv_name>$(P)$(R)Out$(O)Src-SP</pv_name>
-    <text>Low</text>
-    <x>565</x>
-    <y>10</y>
-    <width>35</width>
-    <height>20</height>
-    <font>
-      <font family="Source Sans Pro" style="REGULAR" size="12.0">
-      </font>
-    </font>
-    <border_alarm_sensitive>false</border_alarm_sensitive>
-  </widget>
-  <widget type="action_button" version="3.0.0">
-    <name>Action Button_2</name>
-    <actions>
-      <action type="write_pv">
-        <pv_name>$(pv_name)</pv_name>
-        <value>61</value>
-        <description>Write PV</description>
-      </action>
-    </actions>
-    <pv_name>$(P)$(R)Out$(O)Src-SP</pv_name>
-    <text>Tri.</text>
-    <x>600</x>
-    <y>10</y>
-    <width>35</width>
-    <height>20</height>
-    <font>
-      <font family="Source Sans Pro" style="REGULAR" size="12.0">
-      </font>
-    </font>
+    <scripts>
+      <script file="EmbeddedPy">
+        <text><![CDATA[# Embedded python script
+from org.csstudio.display.builder.runtime.script import PVUtil, ScriptUtil
+from org.csstudio.display.builder.model.properties import WidgetColor
+
+## Process variable extraction
+## Use any of the following valid variable names in an expression:
+##     pv0
+##     pvInt0
+##     pvStr0
+##     pvSev0
+##     pvLegacySev0  [DEPRECATED]
+
+pv0 = PVUtil.getString(pvs[0])
+
+## Define Colors
+colorCurrent = WidgetColor(236, 236, 236, 255)
+colorVal0 = WidgetColor(226, 216, 193, 255)
+
+## Script Body
+if (pv0 == 'DBus 0') or (pv0 == 'DBus 1') or (pv0 == 'DBus 2') or (pv0 == 'DBus 3') or (pv0 == 'DBus 4') or (pv0 == 'DBus 5') or (pv0 == 'DBus 6') or (pv0 == 'DBus 7'):
+	widget.setPropertyValue('background_color', colorVal0)
+else:
+	widget.setPropertyValue('background_color', colorCurrent)]]></text>
+        <pv_name>$(P)$(R)Out$(O)Src-RB</pv_name>
+      </script>
+    </scripts>
     <border_alarm_sensitive>false</border_alarm_sensitive>
   </widget>
 </display>
