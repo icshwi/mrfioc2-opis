@@ -1,5 +1,4 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<!--Saved on 2025-03-21 16:40:19 by gabrielfedel-->
 <display version="2.0.0">
   <name>$(TITLE)</name>
   <macros>
@@ -1429,7 +1428,7 @@
           <description>SoftSeq 0</description>
           <file>evg-seq.bob</file>
           <macros>
-            <SS>SoftSeq-0</SS>
+            <SS>SoftSeq0</SS>
           </macros>
           <target>tab</target>
         </action>
@@ -1437,7 +1436,7 @@
           <description>SoftSeq 1</description>
           <file>evg-seq.bob</file>
           <macros>
-            <SS>SoftSeq-1</SS>
+            <SS>SoftSeq1</SS>
           </macros>
           <target>tab</target>
         </action>
@@ -1445,7 +1444,7 @@
           <description>SoftSeq 2</description>
           <file>evg-seq.bob</file>
           <macros>
-            <SS>SoftSeq-2</SS>
+            <SS>SoftSeq2</SS>
           </macros>
           <target>tab</target>
         </action>
@@ -1847,5 +1846,29 @@
       </color>
     </background_color>
     <border_alarm_sensitive>false</border_alarm_sensitive>
+  </widget>
+  <widget type="textupdate" version="2.0.0">
+    <name>Text Update_1</name>
+    <pv_name>$(SYS)-$(D):FwVer-I</pv_name>
+    <x>80</x>
+    <y>650</y>
+    <width>175</width>
+    <height>19</height>
+    <foreground_color>
+      <color red="0" green="0" blue="0">
+      </color>
+    </foreground_color>
+    <background_color>
+      <color red="255" green="255" blue="255">
+      </color>
+    </background_color>
+    <vertical_alignment>1</vertical_alignment>
+    <wrap_words>false</wrap_words>
+    <actions>
+    </actions>
+    <border_color>
+      <color red="0" green="128" blue="255">
+      </color>
+    </border_color>
   </widget>
 </display>

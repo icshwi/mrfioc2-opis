@@ -1,5 +1,4 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<!--Saved on 2023-07-31 09:27:47 by gabrielfedel-->
 <display version="2.0.0">
   <name>$(TITLE)</name>
   <macros>
@@ -11,7 +10,7 @@
   </background_color>
   <actions>
   </actions>
-  <widget type="group" version="2.0.0">
+  <widget type="group" version="3.0.0">
     <name>Title800_1</name>
     <width>559</width>
     <height>32</height>
@@ -20,6 +19,10 @@
       <color red="0" green="128" blue="255">
       </color>
     </foreground_color>
+    <line_color>
+      <color red="0" green="128" blue="255">
+      </color>
+    </line_color>
     <background_color>
       <color red="240" green="240" blue="240">
       </color>
@@ -52,16 +55,20 @@
       </border_color>
     </widget>
   </widget>
-  <widget type="group" version="2.0.0">
+  <widget type="group" version="3.0.0">
     <x>6</x>
     <y>42</y>
     <width>313</width>
     <height>211</height>
     <style>1</style>
     <foreground_color>
-      <color name="LabelBG" red="65" green="105" blue="225">
+      <color name="TabBG" red="224" green="255" blue="255">
       </color>
     </foreground_color>
+    <line_color>
+      <color name="LabelBG" red="65" green="105" blue="225">
+      </color>
+    </line_color>
     <background_color>
       <color name="TabBG" red="224" green="255" blue="255">
       </color>
@@ -264,9 +271,9 @@
       <name>Action Button</name>
       <actions>
         <action type="write_pv">
+          <description>WritePV</description>
           <pv_name>$(pv_name)</pv_name>
           <value>1</value>
-          <description>WritePV</description>
         </action>
       </actions>
       <pv_name>$(SYS)-$(D):$(SS)-Commit-Cmd</pv_name>
@@ -350,9 +357,9 @@
     <name>Action Button</name>
     <actions>
       <action type="write_pv">
+        <description>WritePV</description>
         <pv_name>$(pv_name)</pv_name>
         <value>1</value>
-        <description>WritePV</description>
       </action>
     </actions>
     <pv_name>$(SYS)-$(D):$(SS)-Load-Cmd</pv_name>
@@ -378,9 +385,9 @@
     <name>Action Button_1</name>
     <actions>
       <action type="write_pv">
+        <description>WritePV</description>
         <pv_name>$(pv_name)</pv_name>
         <value>1</value>
-        <description>WritePV</description>
       </action>
     </actions>
     <pv_name>$(SYS)-$(D):$(SS)-Unload-Cmd</pv_name>
@@ -406,9 +413,9 @@
     <name>Action Button_2</name>
     <actions>
       <action type="write_pv">
+        <description>WritePV</description>
         <pv_name>$(pv_name)</pv_name>
         <value>1</value>
-        <description>WritePV</description>
       </action>
     </actions>
     <pv_name>$(SYS)-$(D):$(SS)-Enable-Cmd</pv_name>
@@ -434,9 +441,9 @@
     <name>Action Button_3</name>
     <actions>
       <action type="write_pv">
+        <description>WritePV</description>
         <pv_name>$(pv_name)</pv_name>
         <value>1</value>
-        <description>WritePV</description>
       </action>
     </actions>
     <pv_name>$(SYS)-$(D):$(SS)-Disable-Cmd</pv_name>
@@ -508,9 +515,9 @@
     <name>Action Button_6</name>
     <actions>
       <action type="write_pv">
+        <description>WritePV</description>
         <pv_name>$(pv_name)</pv_name>
         <value>1</value>
-        <description>WritePV</description>
       </action>
     </actions>
     <pv_name>$(SYS)-$(D):$(SS)-SoftTrig-Cmd</pv_name>
@@ -653,9 +660,9 @@
     <name>Action Button_7</name>
     <actions>
       <action type="write_pv">
+        <description>WritePV</description>
         <pv_name>$(pv_name)</pv_name>
         <value>0</value>
-        <description>WritePV</description>
       </action>
     </actions>
     <pv_name>loc://${DID}table_save</pv_name>
@@ -721,9 +728,9 @@
     <name>Action Button_8</name>
     <actions>
       <action type="execute">
+        <description>Append to Table</description>
         <script file="evg-seq-append.py">
         </script>
-        <description>Append to Table</description>
       </action>
     </actions>
     <text>Append</text>
@@ -745,9 +752,9 @@
     <name>Action Button_9</name>
     <actions>
       <action type="write_pv">
+        <description>WritePV</description>
         <pv_name>$(pv_name)</pv_name>
         <value>0</value>
-        <description>WritePV</description>
       </action>
     </actions>
     <pv_name>loc://${DID}table_revert</pv_name>
@@ -769,9 +776,9 @@
     <name>Action Button_10</name>
     <actions>
       <action type="execute">
+        <description>Clear Table</description>
         <script file="evg-seq-clear.py">
         </script>
-        <description>Clear Table</description>
       </action>
     </actions>
     <text>Clear Table</text>
@@ -793,9 +800,9 @@
     <name>Action Button_11</name>
     <actions>
       <action type="write_pv">
+        <description>WritePV</description>
         <pv_name>$(pv_name)</pv_name>
         <value>0</value>
-        <description>WritePV</description>
       </action>
     </actions>
     <pv_name>loc://${DID}table_reload</pv_name>
@@ -815,7 +822,7 @@
   </widget>
   <widget type="table" version="2.0.0">
     <name>Table</name>
-    <pv_name>$(SYS)-$(D):$(SS)-Timestamp-RB</pv_name>
+    <pv_name>$(SYS)-$(D):$(SS)Timestamp-RB</pv_name>
     <x>320</x>
     <y>90</y>
     <width>140</width>
@@ -840,13 +847,13 @@ for element in array:
 	data.append([element])
 
 widget.setValue(data)]]></text>
-        <pv_name>$(SYS)-$(D):$(SS)-Timestamp-RB</pv_name>
+        <pv_name>$(SYS)-$(D):$(SS)Timestamp-RB</pv_name>
       </script>
     </scripts>
   </widget>
   <widget type="table" version="2.0.0">
     <name>Table_1</name>
-    <pv_name>$(SYS)-$(D):$(SS)-EvtCode-RB</pv_name>
+    <pv_name>$(SYS)-$(D):$(SS)EvtCode-RB</pv_name>
     <x>460</x>
     <y>90</y>
     <width>140</width>
@@ -871,7 +878,7 @@ for element in array:
 	data.append([element])
 
 widget.setValue(data)]]></text>
-        <pv_name>$(SYS)-$(D):$(SS)-EvtCode-RB</pv_name>
+        <pv_name>$(SYS)-$(D):$(SS)EvtCode-RB</pv_name>
       </script>
     </scripts>
   </widget>
