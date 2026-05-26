@@ -1,18 +1,17 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<!--Saved on 2025-05-27 16:20:09 by gabrielfedel-->
 <display version="2.0.0">
   <name>Display</name>
-  <width>740</width>
+  <width>820</width>
   <height>45</height>
   <widget type="group" version="3.0.0">
     <name>Diagnostics</name>
-    <width>740</width>
+    <width>820</width>
     <height>45</height>
     <style>3</style>
     <transparent>true</transparent>
     <widget type="rectangle" version="2.0.0">
       <name>Rectangle_Group_2</name>
-      <width>740</width>
+      <width>820</width>
       <height>45</height>
       <line_width>0</line_width>
       <line_color>
@@ -52,21 +51,6 @@
       </font>
       <actions>
       </actions>
-    </widget>
-    <widget type="action_button" version="3.0.0">
-      <name>Action Button_9</name>
-      <actions>
-        <action type="open_display">
-          <description>Open Display</description>
-          <file>evm-mtca-300.bob</file>
-          <target>tab</target>
-        </action>
-      </actions>
-      <text>OPI</text>
-      <x>650</x>
-      <y>6</y>
-      <width>70</width>
-      <tooltip>$(actions)</tooltip>
     </widget>
     <widget type="led" version="2.0.0">
       <name>Text Update_9</name>
@@ -137,6 +121,38 @@
       </font>
       <actions>
       </actions>
+    </widget>
+    <widget type="textupdate" version="2.0.0">
+      <name>Text Update_23</name>
+      <pv_name>$(SYS)-$(D):FCTID-I</pv_name>
+      <x>660</x>
+      <y>10</y>
+      <width>70</width>
+      <height>25</height>
+      <horizontal_alignment>1</horizontal_alignment>
+      <vertical_alignment>1</vertical_alignment>
+      <wrap_words>false</wrap_words>
+      <actions>
+      </actions>
+      <border_color>
+        <color name="BLACK-BORDER" red="121" green="121" blue="121">
+        </color>
+      </border_color>
+    </widget>
+    <widget type="action_button" version="3.0.0">
+      <name>Action Button_9</name>
+      <actions>
+        <action type="open_display">
+          <description>Open Display</description>
+          <file>evm-mtca-300.bob</file>
+          <target>tab</target>
+        </action>
+      </actions>
+      <text>OPI</text>
+      <x>740</x>
+      <y>8</y>
+      <width>70</width>
+      <tooltip>$(actions)</tooltip>
     </widget>
   </widget>
 </display>
