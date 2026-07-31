@@ -120,7 +120,7 @@
   <widget type="label" version="2.0.0">
     <name>Label_24</name>
     <class>TITLE</class>
-    <text>  PCIe-EVR-300DC [$(P)$(R)]</text>
+    <text>  PCIe-EVR-300DC [$(EVR)]</text>
     <x use_class="true">20</x>
     <y use_class="true">0</y>
     <width>1135</width>
