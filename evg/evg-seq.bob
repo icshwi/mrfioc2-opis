@@ -149,7 +149,7 @@
     </widget>
     <widget type="textupdate" version="2.0.0">
       <name>Text Update</name>
-      <pv_name>$(SYS)-$(D):$(SS)-RunMode-RB</pv_name>
+      <pv_name>$(SYS)-$(D):$(SS)RunMode-RB</pv_name>
       <x>18</x>
       <y>35</y>
       <width>80</width>
@@ -172,7 +172,7 @@
     </widget>
     <widget type="combo" version="2.0.0">
       <name>Menu Button</name>
-      <pv_name>$(SYS)-$(D):$(SS)-RunMode-Sel</pv_name>
+      <pv_name>$(SYS)-$(D):$(SS)RunMode-Sel</pv_name>
       <x>18</x>
       <y>54</y>
       <width>80</width>
@@ -189,7 +189,7 @@
     </widget>
     <widget type="textupdate" version="2.0.0">
       <name>Text Update</name>
-      <pv_name>$(SYS)-$(D):$(SS)-TrigSrc-RB</pv_name>
+      <pv_name>$(SYS)-$(D):$(SS)TrigSrc-RB</pv_name>
       <x>18</x>
       <y>103</y>
       <width>80</width>
@@ -212,7 +212,7 @@
     </widget>
     <widget type="combo" version="2.0.0">
       <name>Menu Button</name>
-      <pv_name>$(SYS)-$(D):$(SS)-TrigSrc-0-Sel</pv_name>
+      <pv_name>$(SYS)-$(D):$(SS)TrigSrc0-Sel</pv_name>
       <x>18</x>
       <y>122</y>
       <width>80</width>
@@ -229,7 +229,7 @@
     </widget>
     <widget type="combo" version="2.0.0">
       <name>Menu Button</name>
-      <pv_name>$(SYS)-$(D):$(SS)-TsResolution-Sel</pv_name>
+      <pv_name>$(SYS)-$(D):$(SS)TsResolution-Sel</pv_name>
       <x>143</x>
       <y>54</y>
       <width>80</width>
@@ -246,7 +246,7 @@
     </widget>
     <widget type="textupdate" version="2.0.0">
       <name>Text Update</name>
-      <pv_name>$(SYS)-$(D):$(SS)-Commit-RB</pv_name>
+      <pv_name>$(SYS)-$(D):$(SS)Commit-RB</pv_name>
       <x>143</x>
       <y>103</y>
       <width>80</width>
@@ -276,7 +276,7 @@
           <value>1</value>
         </action>
       </actions>
-      <pv_name>$(SYS)-$(D):$(SS)-Commit-Cmd</pv_name>
+      <pv_name>$(SYS)-$(D):$(SS)Commit-Cmd</pv_name>
       <text>Commit</text>
       <x>143</x>
       <y>122</y>
@@ -297,7 +297,7 @@
     </widget>
     <widget type="textupdate" version="2.0.0">
       <name>Text Update</name>
-      <pv_name>$(SYS)-$(D):$(SS)-TsResolution-RB</pv_name>
+      <pv_name>$(SYS)-$(D):$(SS)TsResolution-RB</pv_name>
       <x>222</x>
       <y>54</y>
       <width>80</width>
@@ -320,7 +320,7 @@
     </widget>
     <widget type="combo" version="2.0.0">
       <name>Menu Button</name>
-      <pv_name>$(SYS)-$(D):$(SS)-TrigSrc-1-Sel</pv_name>
+      <pv_name>$(SYS)-$(D):$(SS)TrigSrc1-Sel</pv_name>
       <x>18</x>
       <y>140</y>
       <width>80</width>
@@ -337,7 +337,7 @@
     </widget>
     <widget type="combo" version="2.0.0">
       <name>Menu Button_1</name>
-      <pv_name>$(SYS)-$(D):$(SS)-TrigSrc-2-Sel</pv_name>
+      <pv_name>$(SYS)-$(D):$(SS)TrigSrc2-Sel</pv_name>
       <x>18</x>
       <y>158</y>
       <width>80</width>
@@ -362,7 +362,7 @@
         <value>1</value>
       </action>
     </actions>
-    <pv_name>$(SYS)-$(D):$(SS)-Load-Cmd</pv_name>
+    <pv_name>$(SYS)-$(D):$(SS)Load-Cmd</pv_name>
     <text>Load</text>
     <x>18</x>
     <y>277</y>
@@ -390,7 +390,7 @@
         <value>1</value>
       </action>
     </actions>
-    <pv_name>$(SYS)-$(D):$(SS)-Unload-Cmd</pv_name>
+    <pv_name>$(SYS)-$(D):$(SS)Unload-Cmd</pv_name>
     <text>Unload</text>
     <x>84</x>
     <y>277</y>
@@ -418,7 +418,7 @@
         <value>1</value>
       </action>
     </actions>
-    <pv_name>$(SYS)-$(D):$(SS)-Enable-Cmd</pv_name>
+    <pv_name>$(SYS)-$(D):$(SS)Enable-Cmd</pv_name>
     <text>Enable</text>
     <x>18</x>
     <y>325</y>
@@ -446,7 +446,7 @@
         <value>1</value>
       </action>
     </actions>
-    <pv_name>$(SYS)-$(D):$(SS)-Disable-Cmd</pv_name>
+    <pv_name>$(SYS)-$(D):$(SS)Disable-Cmd</pv_name>
     <text>Disable</text>
     <x>84</x>
     <y>325</y>
@@ -467,7 +467,7 @@
   </widget>
   <widget type="textupdate" version="2.0.0">
     <name>Text Update</name>
-    <pv_name>$(SYS)-$(D):$(SS)-Load-RB</pv_name>
+    <pv_name>$(SYS)-$(D):$(SS)Load-RB</pv_name>
     <x>18</x>
     <y>258</y>
     <width>133</width>
@@ -490,7 +490,7 @@
   </widget>
   <widget type="textupdate" version="2.0.0">
     <name>Text Update_1</name>
-    <pv_name>$(SYS)-$(D):$(SS)-Enable-RB</pv_name>
+    <pv_name>$(SYS)-$(D):$(SS)Enable-RB</pv_name>
     <x>18</x>
     <y>307</y>
     <width>133</width>
@@ -520,7 +520,7 @@
         <value>1</value>
       </action>
     </actions>
-    <pv_name>$(SYS)-$(D):$(SS)-SoftTrig-Cmd</pv_name>
+    <pv_name>$(SYS)-$(D):$(SS)SoftTrig-Cmd</pv_name>
     <text>SW Trigger</text>
     <x>186</x>
     <y>258</y>
@@ -541,7 +541,7 @@
   </widget>
   <widget type="textupdate" version="2.0.0">
     <name>Text Update_2</name>
-    <pv_name>$(SYS)-$(D):$(SS)-NumOfRuns-I</pv_name>
+    <pv_name>$(SYS)-$(D):$(SS)NumOfRuns-I</pv_name>
     <x>210</x>
     <y>324</y>
     <width>103</width>
@@ -588,7 +588,7 @@
   </widget>
   <widget type="textupdate" version="2.0.0">
     <name>Text Update_3</name>
-    <pv_name>$(SYS)-$(D):$(SS)-Error-RB</pv_name>
+    <pv_name>$(SYS)-$(D):$(SS)Error-RB</pv_name>
     <x>12</x>
     <y>360</y>
     <width>307</width>
@@ -611,7 +611,7 @@
   </widget>
   <widget type="textupdate" version="2.0.0">
     <name>Text Update_4</name>
-    <pv_name>$(SYS)-$(D):$(SS)-NumOfStarts-I</pv_name>
+    <pv_name>$(SYS)-$(D):$(SS)NumOfStarts-I</pv_name>
     <x>210</x>
     <y>300</y>
     <width>103</width>

@@ -436,7 +436,7 @@
     <widget type="embedded" version="2.0.0">
       <name>Linking Container_1</name>
       <macros>
-        <N>-3</N>
+        <N>3</N>
       </macros>
       <file>_evg_mxc.bob</file>
       <x>6</x>
@@ -454,7 +454,7 @@
     <widget type="embedded" version="2.0.0">
       <name>Linking Container</name>
       <macros>
-        <N>-4</N>
+        <N>4</N>
       </macros>
       <file>_evg_mxc.bob</file>
       <x>6</x>
@@ -472,7 +472,7 @@
     <widget type="embedded" version="2.0.0">
       <name>Linking Container_1</name>
       <macros>
-        <N>-5</N>
+        <N>5</N>
       </macros>
       <file>_evg_mxc.bob</file>
       <x>6</x>
@@ -979,7 +979,7 @@
     </widget>
     <widget type="combo" version="2.0.0">
       <name>Menu Button</name>
-      <pv_name>$(SYS)-$(D):Dbus-0-Src-Sel</pv_name>
+      <pv_name>$(SYS)-$(D):Dbus0Src-Sel</pv_name>
       <x>69</x>
       <y>32</y>
       <width>70</width>
@@ -996,7 +996,7 @@
     </widget>
     <widget type="combo" version="2.0.0">
       <name>Menu Button</name>
-      <pv_name>$(SYS)-$(D):Dbus-1-Src-Sel</pv_name>
+      <pv_name>$(SYS)-$(D):Dbus1Src-Sel</pv_name>
       <x>69</x>
       <y>55</y>
       <width>70</width>
@@ -1013,7 +1013,7 @@
     </widget>
     <widget type="combo" version="2.0.0">
       <name>Menu Button</name>
-      <pv_name>$(SYS)-$(D):Dbus-2-Src-Sel</pv_name>
+      <pv_name>$(SYS)-$(D):Dbus2Src-Sel</pv_name>
       <x>69</x>
       <y>79</y>
       <width>70</width>
@@ -1030,7 +1030,7 @@
     </widget>
     <widget type="combo" version="2.0.0">
       <name>Menu Button</name>
-      <pv_name>$(SYS)-$(D):Dbus-3-Src-Sel</pv_name>
+      <pv_name>$(SYS)-$(D):Dbus3Src-Sel</pv_name>
       <x>69</x>
       <y>103</y>
       <width>70</width>
@@ -1047,7 +1047,7 @@
     </widget>
     <widget type="combo" version="2.0.0">
       <name>Menu Button</name>
-      <pv_name>$(SYS)-$(D):Dbus-4-Src-Sel</pv_name>
+      <pv_name>$(SYS)-$(D):Dbus4Src-Sel</pv_name>
       <x>69</x>
       <y>126</y>
       <width>70</width>
@@ -1064,7 +1064,7 @@
     </widget>
     <widget type="combo" version="2.0.0">
       <name>Menu Button_1</name>
-      <pv_name>$(SYS)-$(D):Dbus-5-Src-Sel</pv_name>
+      <pv_name>$(SYS)-$(D):Dbus5Src-Sel</pv_name>
       <x>69</x>
       <y>149</y>
       <width>70</width>
@@ -1081,7 +1081,7 @@
     </widget>
     <widget type="combo" version="2.0.0">
       <name>Menu Button_2</name>
-      <pv_name>$(SYS)-$(D):Dbus-6-Src-Sel</pv_name>
+      <pv_name>$(SYS)-$(D):Dbus6Src-Sel</pv_name>
       <x>69</x>
       <y>173</y>
       <width>70</width>
@@ -1098,7 +1098,7 @@
     </widget>
     <widget type="combo" version="2.0.0">
       <name>Menu Button_3</name>
-      <pv_name>$(SYS)-$(D):Dbus-7-Src-Sel</pv_name>
+      <pv_name>$(SYS)-$(D):Dbus7Src-Sel</pv_name>
       <x>69</x>
       <y>197</y>
       <width>70</width>
