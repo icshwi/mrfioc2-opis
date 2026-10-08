@@ -22,7 +22,7 @@
     <height use_class="true">50</height>
     <line_width use_class="true">0</line_width>
     <background_color use_class="true">
-      <color name="PRIMARY-HEADER-BACKGROUND" red="151" green="188" blue="202">
+      <color name="Standard_Title_Bar" red="151" green="188" blue="202">
       </color>
     </background_color>
   </widget>
@@ -1640,17 +1640,17 @@
   <widget type="label" version="2.0.0">
     <name>Label_24</name>
     <class>TITLE</class>
-    <text>  PCIe-EVR-300DC [$(P)$(R)]</text>
+    <text>$(MODEL=mTCA-EVR-300U) [$(P)$(R)]</text>
     <x use_class="true">20</x>
     <y use_class="true">0</y>
-    <width>650</width>
+    <width>1020</width>
     <height use_class="true">50</height>
     <font use_class="true">
-      <font name="Header 1" family="Source Sans Pro" style="BOLD_ITALIC" size="36.0">
+      <font name="_ESS Title" family="Source Sans Pro" style="BOLD_ITALIC" size="36.0">
       </font>
     </font>
     <foreground_color use_class="true">
-      <color name="HEADER-TEXT" red="0" green="0" blue="0">
+      <color name="Black" red="0" green="0" blue="0">
       </color>
     </foreground_color>
     <background_color>
@@ -1710,6 +1710,14 @@
             <SS>SoftSeq0</SS>
           </macros>
           <group_name></group_name>
+          <selected_color>
+            <color red="236" green="236" blue="236">
+            </color>
+          </selected_color>
+          <deselected_color>
+            <color red="200" green="200" blue="200">
+            </color>
+          </deselected_color>
         </tab>
         <tab>
           <name>Sequencer 1</name>
@@ -1718,6 +1726,14 @@
             <SS>SoftSeq1</SS>
           </macros>
           <group_name></group_name>
+          <selected_color>
+            <color red="236" green="236" blue="236">
+            </color>
+          </selected_color>
+          <deselected_color>
+            <color red="200" green="200" blue="200">
+            </color>
+          </deselected_color>
         </tab>
         <tab>
           <name>Sequencer 2</name>
@@ -1726,6 +1742,14 @@
             <SS>SoftSeq2</SS>
           </macros>
           <group_name></group_name>
+          <selected_color>
+            <color red="236" green="236" blue="236">
+            </color>
+          </selected_color>
+          <deselected_color>
+            <color red="200" green="200" blue="200">
+            </color>
+          </deselected_color>
         </tab>
       </tabs>
       <x>19</x>
@@ -1744,14 +1768,10 @@
       <text>Sequencer</text>
       <width>919</width>
       <height>40</height>
-      <font use_class="true">
+      <font>
         <font name="Header 3" family="Source Sans Pro" style="BOLD_ITALIC" size="18.0">
         </font>
       </font>
-      <foreground_color use_class="true">
-        <color name="Text" red="25" green="25" blue="25">
-        </color>
-      </foreground_color>
       <horizontal_alignment>1</horizontal_alignment>
       <vertical_alignment>1</vertical_alignment>
     </widget>

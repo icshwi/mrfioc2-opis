@@ -1,5 +1,4 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<!--Saved on 2025-05-13 14:11:59 by gabrielfedel-->
 <display version="2.0.0">
   <name>EVR Instance</name>
   <width>990</width>
@@ -100,7 +99,7 @@
       <pv_name>$(P)$(R)HwType-I</pv_name>
       <x>220</x>
       <y>10</y>
-      <width>130</width>
+      <width>150</width>
       <height>25</height>
       <horizontal_alignment>1</horizontal_alignment>
       <vertical_alignment>1</vertical_alignment>
@@ -161,7 +160,7 @@
     </widget>
     <widget type="textupdate" version="2.0.0">
       <name>Text Update_23</name>
-      <pv_name>$(P)$(R)DCID-I</pv_name>
+      <pv_name>$(P)$(R)FwVer-I</pv_name>
       <x>580</x>
       <y>10</y>
       <width>60</width>
@@ -175,6 +174,14 @@
         <color name="BLACK-BORDER" red="121" green="121" blue="121">
         </color>
       </border_color>
+    </widget>
+    <widget type="label" version="2.0.0">
+      <name>Label</name>
+      <text>$(S=)</text>
+      <x>350</x>
+      <y>10</y>
+      <width>20</width>
+      <height>30</height>
     </widget>
   </widget>
 </display>
