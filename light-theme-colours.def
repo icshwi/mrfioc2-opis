@@ -1,0 +1,53 @@
+######################################################
+# Named colors
+#
+# Format:
+#   NameOfColor = red, green, blue [, alpha ] | PreviouslyDefinedNameOfColor
+# with red, green, blue, alpha values in 0..255 range.
+#
+# Whenever possible, use named colors in displays
+# instead of arbitrary red/green/blue values.
+######################################################
+
+# ------- Phoebus Standard Colors ----------------
+
+ActiveText                          = 254, 194, 81
+Background                          = 220,225,221
+Button_Background                   = 236,236,236
+DISCONNECTED                        = 105, 77, 164
+Grid                                	= 169,169,169
+INVALID                             = 176, 118, 255
+MAJOR                               = 255, 31, 26 
+MINOR                               = 255, 235, 17
+OK			 	    = 65, 229, 65
+Read_Background                     = 230,235,232
+Text                                = 25,25,25
+Transparent                         = 255,255,255,0
+Write_Background                    = 224,217,202
+
+
+
+# ------- ESS 'Interface' colors ----------------
+
+Standard_Title_Bar                  = 151,188,202
+MPS_Title_Bar                       = 224,105,158
+PSS_Title_Bar                       = 218,110,0
+Group_Background                    = 200,205,201
+Group_Outline                       = 150,155,151
+Kill_Switch_Background              = 255,116,108
+Black                               = 0,0,0
+Dark_Gray                           = 84,86,85
+White                               = 255,255,255
+
+
+# ------- Leds and Symbols ----------------
+
+On			 	    = OK
+Off			 	    = 112, 115, 114
+GRAY                                = 173, 178, 174
+Led_Outline                         = 0, 0, 0, 128
+OK-DARK                             = 59, 204, 59
+MASKED                       	    = 255, 175, 81
+BLUE                        	    = 81, 232, 255
+
+

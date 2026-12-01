@@ -1,0 +1,91 @@
+// Named font definitions
+//
+// Entries in this file are read in sequence.
+// A later entry in the file can override
+// an earlier entry in the file.
+//
+// In a production setup, this file may be constructed
+// by concatenating a generic file with a more specific file,
+// and the specific entries would then override generic entries
+// of the same name.
+//
+// Format:
+//
+//   NamedFont['(' OS ')'] = Family '-' Style '-' Size | '@' PreviouslyDefinedNamedFont
+//
+// Family: Font family name "Liberation Sans", "Liberation Mono", "Liberation Serif"
+//  Style: "regular", "bold", "italic", "bold italic"
+//   Size: Font height in pixels
+//     OS: "windows", "linux", "macosx"
+//
+// Leading/trailing spaces around each element are OK, but if the font family
+// is "Liberation Sans", it has to be typed with just that one space between
+// "Liberation" and "Sans"
+//
+// The ESS version of display builder includes the following fonts
+//   - Source Code Pro
+//   - Source Sans Pro
+//
+// Their use is encouraged because the resulting displays
+// will always render correctly.
+// When using other fonts, for example "Arial" on Windows,
+// the font might not be available to a display builder
+// runtime that is executing on Mac OS or Linux.
+//
+
+// Named font definitions
+//
+// Entries in this file are read in sequence.
+// A later entry in the file can override
+// an earlier entry in the file.
+//
+// In a production setup, this file may be constructed
+// by concatenating a generic file with a more specific file,
+// and the specific entries would then override generic entries
+// of the same name.
+//
+// Format:
+//
+//   NamedFont['(' OS ')'] = Family '-' Style '-' Size | '@' PreviouslyDefinedNamedFont
+//
+// Family: Font family name "Liberation Sans", "Liberation Mono", "Liberation Serif"
+//  Style: "regular", "bold", "italic", "bold italic"
+//   Size: Font height in pixels
+//     OS: "windows", "linux", "macosx"
+//
+// Leading/trailing spaces around each element are OK, but if the font family
+// is "Liberation Sans", it has to be typed with just that one space between
+// "Liberation" and "Sans"
+//
+// The ESS version of display builder includes the following fonts
+//   - Source Code Pro
+//   - Source Sans Pro
+//
+// Their use is encouraged because the resulting displays
+// will always render correctly.
+// When using other fonts, for example "Arial" on Windows,
+// the font might not be available to a display builder
+// runtime that is executing on Mac OS or Linux.
+//
+
+
+
+// ------- ESS fonts ----------------
+_ESS Header 1		= Source Sans Pro - Bold Italic - 36
+_ESS Header 2		= Source Sans Pro - Bold 	- 21
+_ESS Header 3		= Source Sans Pro - Bold 	- 18
+_ESS Default Bold	= Source Sans Pro - Bold 	- 16
+_ESS Default Semibold	= Source Sans Pro Semibold - Regular - 16
+_ESS Default		= Source Sans Pro - Regular 	- 16
+_ESS Comment        	= Source Sans Pro - Italic 	- 16
+_ESS Fineprint		= Source Sans Pro - Regular 	- 14
+
+
+// ------- Predefined ----------------
+Default      = Source Sans Pro  - regular     - 16
+Default Bold = Source Sans Pro  - bold        - 16
+Header 1     = Source Sans Pro  - bold italic - 36 
+Header 2     = Source Sans Pro  - bold italic - 21
+Header 3     = Source Sans Pro  - bold italic - 18
+Comment      = Source Sans Pro  - italic      - 16
+Fine Print   = Source Sans Pro  - regular     - 14
